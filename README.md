@@ -1,40 +1,16 @@
-# I didn't visit them on the weekend, so they visited me...
-I can't say I was a studious kid, but when my maths grade dropped from an A to a C, I knew there was no way my mom was going to let me spend the summer at home that year. I was freshly 17 and felt like I knew more than anyone else, not numbers, apparently.
+# I met a man at a gas station. A few days later, I found out he couldn't have been there.
+Once I worked as a taxi driver in a small town. It wasn't a particularly exciting job, but I actually liked it. I knew most of the other drivers, and we had this little unofficial meeting spot at a gas station just outside the town center. Whenever things got slow, we'd park our cars there, grab some coffee, smoke a cigarette, and talk about whatever was going on in our lives. Work, family, annoying passengers, the usual stuff.
 
-My older brother had this tutor when he was in my grade, a middle-aged man who would look at you sternly if you did anything but study when he was in the room, though he had a soft spot for me since I got along well with his daughters and was occasionally his assistant when it came to teaching the younger girls.
+I usually worked during the day, but sometimes I'd take night shifts because they paid better. Anyone who's worked nights knows how exhausting they can get, especially when there's barely any traffic and you're just driving around waiting for another booking. This happened one night in August. It was around 3 AM, and I was struggling to keep my eyes open. My fuel was running low too, so I decided to stop at our usual gas station, fill up the tank, get some coffee, and take a break before heading back out.
 
-My father employed a personal driver for my younger brother and me, as the tutoring was basically on the other side of town, at a minimum of an hour to and from. As we drove there, we would come across a total of three graveyards: a small one some streets down from my house, the second around 15 minutes into the drive and the third a few streets away from the tutor. Now, where I am from, we have a culture in which whenever you visit the deceased, we spread rose petals over their graves and burn incense before reciting religious text; because of this, at the entrance of every graveyard there is a small flower shop that sells rose petals and incense, hitting every visitor with the fresh, flowery smell. I remember always feeling awkward whenever we did visit, though, since most of the people we visited on rare occasions were people I barely even remembered, but I always greeted them, like a sort of hello, per say.
+When I pulled in, I noticed another car parked a little farther away from the pumps. It was a gray Chevrolet. I didn't recognize it, but that wasn't unusual. There were plenty of drivers in town I didn't know personally, and the guy had parked in pretty much the same spot where my friends and I usually hung out. I went inside, bought a coffee and a pack of cigarettes, and came back out. The driver was standing next to his car, so I figured I'd say hello. 
 
-This habit grew with me as I climbed the ladder into adulthood; every time we passed a graveyard, I would find myself whispering a greeting to all its residents.
+"Hey, man. How's your night going?" He smiled and said it was going alright. We started chatting, just making small talk about work and how quiet the roads were. He seemed like a completely normal guy, maybe in his thirties or forties. Nothing about him struck me as strange. At some point, he asked if he could have a cigarette. I gave him one, and we stood there smoking together.
 
-The days soon turned to weeks; the smell of roses grew stronger, fresher, and it would hit me like a wave if I so much as looked towards them. This never happened with any others we came across and my brother never seemed to notice the scent when I pointed it out to him.
+Then he said something that I didn't really think much about at the time. "Pretty cold out here, isn't it?" I remember looking at him, a little confused. It was August, and the weather had been warm all evening. I was standing there in a T-shirt and felt perfectly comfortable. "Not really," I said. "Feels pretty warm to me." He looked at me for a second and replied, "Well, for you, I guess."
 
-I remember as the summer came to an end, my mother told us we could take the last weekend off and prepare for the coming school day. At the time, the thought didn't even cross my mind that I would probably never visit the graveyards or greet them ever again. The only thing in my mind was the excitement of reuniting with friends and my outfit for the new school year.
+I laughed a little because I thought he was just joking. Maybe he was sick or something. I didn't ask. We talked for another couple of minutes before I finished my cigarette, said I'd see him around, and got back into my car. He nodded and wished me a good night. That was it. Just a completely ordinary conversation at a gas station.
 
-I still remember it as clearly as if it were yesterday.
+A few days later, I was scrolling through local news on my phone when I came across an article about a fatal car accident. A driver had lost control of his vehicle and crashed. He'd died at the scene. There was a photo of the wrecked car. A gray Chevrolet. I stared at the picture for what felt like forever. I couldn't remember the license plate from that night, but I recognized the car. The same model, the same color. Even the wheels looked familiar.
 
-I woke up, the clock blaring the numbers 3.24 am at me as I squinted out the window to be met with the pitch-dark outside.
-
-Then I smelt it, the roses.
-
-It was so strong it felt like someone had put them right under my nose. I looked around the pitch-darkness of my room; I had not received any bouquets, nor did I own any perfume that had this strong of a rosy smell. I decided to get a glass of water, not joining the dots that were so clearly drawn out in front of me. I heard murmurs out in the lounge as I made my way downstairs to the kitchen; both my parents, dressed in their pyjamas, stood wide-eyed and statuesque as they stared into the camera monitors that gave a clear view of the street outside our gate.
-
-It was almost like a parade. It felt like thousands of people had gathered and were crossing the outside of the garage, stopping momentarily at our gate before walking away, only to be replaced by another. My father looked at me, stunned as I watched the scene unfold.
-
-I can never forget the shiver crawling down my spine when he told me there was no one outside when he checked.
-
-My heart raced as I rushed upstairs, bursting onto the terrace. I peered over the railing, greeted only by the empty street, yet the sound of shuffling lingered like a whisper in the wind. A cool breeze cascaded past me, carrying the thick scent of roses, fresh and dewy, as if they had just been plucked from a garden.
-
-I looked towards the empty gravel and whispered a greeting.
-
-The shuffling stopped. As if it were waiting for something more.
-
-I instinctively apologised for not being able to visit; the words left my mouth before I could even comprehend what was happening. The silence was filled with the sounds of crickets and ongoing traffic all at once.
-
-I met my parents on the stairs; they both looked confused, rewinding the footage, saying, 'They just vanished.' I never told them who I thought they were.
-
-I remember climbing back into bed, the crowd of people, the shuffling, the sudden smell of roses sifting through the night air, ringing through my head as I stayed up till the sun lit the sky a bright yellow-blue.
-
-I remember finding rose petals near the gate as we left for school the next morning. I remember the rose bush that began to grow right outside our front gate where our visitors softly waited for a greeting that never came.
-
-We still have the bush; my mother had it moved inside the house as part of our garden, where, all year round, it gives the most beautifully vibrant red roses I have ever seen.
+Then I checked when the accident had happened. It was in the evening, several hours before I'd stopped at the gas station.I never told the other drivers what happened. I knew how ridiculous it sounded, and I wasn't even sure what I believed myself. Sometimes I still think about that conversation.
