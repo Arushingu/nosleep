@@ -1,256 +1,662 @@
-# Our Friend Nick
-I’ve been trying to write this for four months, but each time I decide to start writing, I wind up shaking so hard it becomes difficult to type. But I need to get this out of my mind. I need it to be real and be out there.
+# The Man that was Raised as Livestock Keeps Asking for his Mother
+Where it all started: https://www.reddit.com/r/nosleep/s/3aTVJJnyAm
 
-I am writing this from my room at the \[————\] Mental Institute. I know exactly how I got here; I remember the twenty-fifth of June as clearly as if it was yesterday. I have told my story over two dozen times to doctors and psychologists and psychiatrists and anyone else who asks, but they don’t believe me, so I’ve stopped talking altogether. Why waste my time when my words fall on deaf ears?
+The first word I heard Seventeen say was “Mother.”
 
-Five months ago, I bought a house in the Mon Valley. It was not my first choice of place to live, but the house was cheap. I worked from home, anyway. The man who sold it to me, Luke, explained that the house belonged to his mother, but she passed about a year ago and he’d been sitting on the house unable to decide what to do with it. Luke looked to be in his mid-forties and told me he lived with his family out in Pittsburgh, and if I happened to find anything of his that the movers failed to find, I should give him a call. He was a nice man.
+I was sitting on the floor of his hospital room when it happened. He had his forehead pressed into my palm, and I was running my fingers through his hair. His eyes were closed, his breathing had slowed, and for the first time since we’d pulled him out of that slaughterhouse, he looked comfortable.
 
-As I was moving in, I decided to put some of my boxes of winter clothes up in the attic. The attic was an odd shape as the house was quite old and the floor plan was dotted with small rooms and closets. After putting some of my stuff into the main room, I decided to explore what else was up there. There was a door that led into a smaller storage space, and within that space was one of those small doors. In truth, I don’t know the purpose of them; the house I grew up in was modern and didn’t have an attic. I pulled the chain to turn on the overhead, then knelt down and tried the handle. The door creaked open with a billow of dust, and I coughed as it coated my lungs.
+Then someone walked past the door, and everything changed.
 
-Inside the small space was a cardboard box labeled in black lettering “Our Friend Nick”. I pulled the box towards me and slid off the lid. Inside was a messy collection of photographs and a notebook. Immediately, I recognized one of the men in the top photo: it was Luke, but he looked about twenty years younger. Each photo was dated on the back and said who was in the picture. Some went as early as the mid-90s. I grabbed a photograph of Luke and another guy and turned it around.
+He jerked his head up. His eyes followed the footsteps into the hallway, and he made the humming noise I’d heard at Coldwater. His mouth barely opened. The sounds came out low and breathy, one after another.
 
-*Luke & Nick, November 5th, 2009*
+“Hmm. Hmm. Hmm.”
 
-Once I knew which man was Nick, I saw him in almost every photo. There was one of him sitting on a couch with a girl (labeled as Danielle) lying beside him, one of him picking up another guy (labeled as Joey) and carrying him like a princess. He looked like a fun guy to hang out with; he always had a sort-of-goofy smile on his face. Another thing I noticed about the pictures is that he was often drawing on any piece of paper he could get his hands on. In one picture, he shows his drawing off to the camera and it’s a sketch of a naked woman in a lewd position. If you ignored the subject of his drawing, he was actually quite talented.
+I asked whether he was looking for somebody. He studied my face, then opened his mouth and forced out a word.
 
-At the bottom of the box, folded in on itself, was a newspaper clipping. As I unfolded it, it became very clear to me why this box of happy memories was hidden away. It was an obituary for Nick. According to the paper, he went missing the night of the twenty-fourth of June, 2010, and was found a day later in the woods. They said it was a drug overdose. I felt a wave of sadness rush over me. I didn’t know the guy, but after looking through the photos, I almost felt like I did. He was only thirty, only two years older than me.
+“Mother.”
 
-I put the lid back on the box and took it downstairs with me. I wasn’t sure what to do with it. Luke told me to call him if I found anything of his, but I still hesitated. Nick’s death obviously hit him pretty hard considering where he stashed the box. It was getting late by this point, so I put the box on my kitchen table and planned to sleep on the decision. But before I left the room, I turned back and went over to the box. I took off the lid and grabbed the notebook that I had neglected to look at.
+It was rough and uneven, as though he hadn’t spoken in years. I asked if he was looking for his mother, and his face brightened. He began trembling and grabbed my forearm with both hands, nodding so hard I was afraid he’d hurt his neck.
 
-I changed into my pajamas and sat down on my bed. I pulled the elastic band off the cover of the notebook and opened it to the first page. It looked like a journal, but the handwriting was very difficult to read. The dates of the entries jumped from month to month, until I landed on an entry from June of 2010.
+I didn’t know what to say. He was looking at me with so much hope that I couldn’t bring myself to tell him I had no idea where she was.
 
-*We’re all (illegible) worried about him. Me, Joey, and Danielle met up without him to talk about it. Danielle said he was getting angrier, and one night almost hit her. She said that (illegible) she tells him he doesn’t need to take more than one pill, he tells her, “It’s the only way I get any sleep.” Joey asked her if Nick had had any bad episodes recently, and she said that she’s gotten so used to it (illegible) that it was difficult to decide which episode was bad or not. I told her to keep doing what the doctors said, to lock the bedroom door and windows and to carefully wake Nick up if he got restless. Me and Joey (illegible) that we’d talk to Nick and promised Danielle that we wouldn’t mention this meeting to him.*
+So I told him she was coming.
 
-Sleep didn’t help with the decision. As I drank my morning tea and turned on my laptop to start work, my eyes kept wandering over to the box. I tried to put myself into Luke’s shoes. It’s been over a decade at this point; would he still be so distraught over Nick’s death? I didn’t know; I haven’t lost any close friends. The only death I’ve experienced was my grandfather, whom I barely knew. The box became so distracting that I put it in the closet next to the bathroom.
+Maybe I thought it would calm him down. Maybe I just couldn’t stand his expression. Whatever my reason, I watched him believe me, and I’ve had trouble living with that ever since.
 
-I was finally able to focus. At twelve, I gave myself time to make lunch. While standing at my fridge, trying to decide what to eat, I heard a knock at my door. I’m not the sociable type, so I let some time pass in hopes that whoever it was would go away. But then another knock came, one more rapid than before. I shut the fridge and slowly moved through the kitchen and into the foyer. I went up on my tiptoes and looked out of the front door window.
+He scrambled toward the door before I could stop him. His legs couldn’t support him, so he moved on his hands and knees, dragging one foot behind him. He hummed faster, glancing back every few feet to make sure I was following. He was smiling. There was something awful about seeing a grown man that happy over something I’d said without thinking.
 
-Standing on my porch was a tall man looking to be about thirty and had short spiky brown hair and pale skin. I knew his face instantly.
+A nurse came down the hall with a cart, and Seventeen raised himself onto his knees and reached toward her.
 
-It was Nick.
+“Mother?”
 
-My hand hesitated on the doorknob. I wouldn’t have answered the door if Nick hadn’t seen me and made eye contact. He smiled that sort-of-goofy smile I had seen in so many photographs. I heard his voice through the door.
+She stopped and looked at me. I tried to explain, but Seventeen had already caught the hem of her scrub top.
 
-“Hello! Excuse me!” He called. My hand trembled, but I opened the door.
+She crouched and asked whether he wanted help getting back to bed. He studied her face so intently she stopped talking. Then his smile disappeared. He leaned sideways to look past her into the hallway.
 
-His clothes had gone out of fashion a decade ago, and his shoes were covered in mud. He smelled faintly like cigarettes and had a tattoo of a skeleton on his right forearm. Pictures flashed in my mind: Nick sitting in a white lawn chair with a cigarette hanging out of his mouth; Nick proudly showing off his fresh ink to the camera.
+“Mother?”
 
-“Who are you?” I asked, but I already knew the answer.
+Nobody answered.
 
-“My name is Nick,” He replied. “I don’t know how I got here. Can you help me?”
+He tried to crawl around her, but I caught him under the arms. He fought to get free, twisting toward every door that opened, every pair of shoes that passed. I kept telling him it was okay, although I was the reason he thought somebody was coming.
 
-I just stared at him.
+Eventually he stopped struggling and sank onto the linoleum. He began making a thin, breathless sound. At first I thought he was trying to speak again, but his shoulders started shaking.
 
-“You can’t be,” was all I was able to say. He leaned his hand on the doorframe.
+He was crying.
 
-“What do you want, my ID?” He laughed. I nodded instantly, and he shrugged and fished around in his pants pocket. “Look, my friend’s mom lives here. Can I come inside and use the phone?”
+I sat beside him and reached for his shoulder. He knocked my hand away. When I tried again, he covered his head with both arms and curled against the wall, fingers spread across the back of his skull and elbows pressed together until I couldn’t see his face.
 
-I didn’t give him an answer, but instead snatched up the ID he had produced from his wallet. It was expired by over a decade. His birth year was 1980. As I scanned his ID, he cocked his head.
+A few minutes earlier he’d been leaning into my palm. Now he wouldn’t let me touch him, and I couldn’t tell whether he was angry or afraid he’d done something wrong.
 
-“Hello, did you hear me?” He asked. I handed his ID back to him.
+The nurse called for help. Between the three of us, we got him back to his room. He watched the doorway until someone closed it, then turned toward the wall.
 
-“What year is it?” I asked him bluntly. He laughed, but there was a hint of annoyance in his tone.
+I stayed another twenty minutes. Once, he lifted his head when somebody spoke outside, but when the footsteps passed, he lowered it again. He never looked at me before I left.
 
-“I don’t have time for riddles; my girlfriend is probably worried sick about me.”
+That happened Friday afternoon.
 
-“What year is it?”
+By Friday night, Sam was missing, and I was beginning to understand that the worst thing we’d done at Coldwater Packing might not have been opening that hidden door.
 
-The man sighed.
+It might have been taking Seventeen away.
 
-“It’s 2010. Can I use your phone now?”
+For anyone who didn’t read my first post, my name’s Cal Mercer. I’m thirty-eight, divorced, and I run a small demolition company that’s been two late payments away from going under for most of the past three years.
 
-I stood my ground.
+Last Thursday, my crew and I were doing preliminary work at an abandoned meat-packing plant called Coldwater Packing when we found a room that wasn’t on the building plans.
 
-“This really isn’t funny,” I told him, ignoring the goosebumps forming on my arms. “It’s actually very disrespectful.”
+There were three livestock pens inside. In the last one was a man who’d apparently spent most, if not all, of his life being kept like an animal. He wore a leather wristband with a metal tag stamped 17-B. His hands and knees were covered in thick calluses, and his legs were so badly deformed he couldn’t stand properly.
 
-He was getting impatient. He looked past me into the house, but when he didn’t see what he was looking for, he leaned over to look into the window.
+We got him out, although he fought us almost the entire way.
 
-“Look, can you just tell Barbara that Nick is here and he had another sleepwalking incident, and she should call Danielle? Please?”
+Behind the pens, police found what looked like a caretaker’s living quarters, along with photographs of Seventeen growing up. One showed him as a little boy, asleep against something enormous and pale. Whatever held him had six fingers, and the boy was smiling.
 
-He didn’t sound like he was lying. He looked exactly like Nick; he knew Danielle’s name. If it wasn’t for the obvious, I would have believed him.
+I keep coming back to how relaxed he looked in that photograph. His weight was resting completely against that thing. Whatever it was, he trusted it enough to sleep in its arms.
 
-“Barbara doesn’t live here anymore,” I said. “She died about a year ago. Luke sold me this house. I can call him, if you’d like.”
+The police kept us at Coldwater until late Thursday afternoon. They took statements, photographed our equipment, and made us leave some tools behind while they processed the building.
 
-Nick’s brows furrowed.
+Sam was pissed about the inspection camera. It was borrowed, and neither of us could afford to replace it.
 
-“No, that’s not right. What are you talking about? I just saw her the other day, and she was fine!”
+“It’s fifteen hundred bucks, Cal. I borrowed it from my brother-in-law,” he told me while we loaded the equipment they’d released.
 
-“She’s not here. I live here now.”
+“They’re not keeping it forever.”
 
-Nick started to pace around the small porch. His eyes were frantic, his mouth twisted into a deep frown. I wasn’t sure what to do.
+“That’s easy for you to say. You don’t have to explain to Hector why his camera’s sitting in an evidence locker.”
 
-“I can call Luke,” I told him. He stopped pacing and nodded. I decided to let him inside. He was a skinny guy and I felt that if he tried anything that I could take him. If things got really bad, I had my gun in my nightstand.
+I was sitting on the loading dock, trying to get the smell of that room out of my nose. I hadn’t eaten since breakfast, my back hurt, and I could already picture the county refusing to pay us for the day’s work.
 
-Nick sat at the dining room table. I went into my bedroom and fetched the paper with Luke’s number from my desk. The line rang a few times, then someone answered.
+I snapped at him and asked who gave a shit about a camera when we’d just found a person living in a fucking cage.
 
-“Hello?”
+Sam stood there with a ratchet in one hand and a canvas tool bag in the other.
 
-“Luke?” I asked, keeping my voice low.
+“Yeah, Cal. I was there.”
 
-“Yes, who is this?”
+He went back to loading the truck.
 
-“This is Lucy.”
+I knew I’d been an asshole. Hell, I’d used my personal credit card to fill the truck that morning because our business account was empty. Sam had a family and bills of his own. But instead of apologizing, I sat there feeling sorry for myself until he came back and leaned against the dock beside me.
 
-“Oh, Lucy! How’s the house?”
+“You notice something about those other pens?” he asked.
 
-“Uh, the house is fine. Um, someone is here. He asked for Barbara.”
+I said they were empty, but he shook his head.
 
-“Oh shit. Did he give his name or anything?”
+“The straw was clean. Both troughs had food in them. Somebody changed the bedding recently.”
 
-I paused, pressing my lips tightly together.
+He rubbed at a dark stain on his hand. He’d washed it twice, but whatever it was had worked into the cracks around his knuckles.
 
-“Hello?” Luke said.
+“So where’d the others go?”
 
-“It’s Nick,” I replied very quickly, my words suddenly flowing from my mouth. “I mean, he looks like Nick. He asked for Barbara to call Danielle. He said he had a sleepwalking incident. He thinks it's 2010. I don’t know what to do.” I was so focused on getting the words out that I hadn’t noticed I was crying.
+I didn’t have an answer.
 
-Luke didn’t answer right away; he just listened silently as I sobbed.
+A deputy stood outside the loading bay while another officer stretched crime scene tape across the entrance. Sam watched them for a moment.
 
-“Lucy, I’m about ten minutes away,” He finally spoke. “I’ll be over as fast as I can. Keep him busy; don’t make him angry.”
+“What are we supposed to do if there were children in those other pens?”
 
-“What?” I got no reply other than the call ending.
+“We don’t know anybody else was there.”
 
-I sat on my bed for a second, trying to control my breathing. I wiped the tears from my eyes and took a deep breath.
+“There were three pens, Cal. Two had fresh bedding and food. Somebody was taking care of something in there.”
 
-I left the bedroom and returned to the kitchen. Nick was still at the dining room table, but now he was hunched over, and his left hand moved quickly. As I approached, I saw that he was drawing. It was a woman with horns and a forked tongue extended between her pointer and middle finger. It was in the same style as the drawing from the photograph.
+“That doesn’t mean there were kids, Sam.”
 
-“Luke will be about ten minutes,” I said, keeping my distance from him. “Would you like some water?”
+He gave me a look I’d seen plenty of times. “Don’t act like I’m stupid because you don’t want to think about it.”
 
-“Sure,” he replied, “I hope you don’t mind, but I took my shoes off.”
+That shut me up.
 
-“Oh, that’s fine.” I handed him a glass of water. “I like your drawing.”
+We waited until they let us leave. I kept looking toward the loading bay, remembering the water in those troughs. There’d been dust on almost everything in the building, but the water had been clear. Somebody had filled them recently.
 
-Nick smiled.
+I hadn’t mentioned that to Sam.
 
-“Thanks. Girls don’t usually like my stuff.”
+He drove the equipment truck, and I followed in my pickup. I called him twice on the way home. The first time he didn’t answer. The second time he said he was almost back at the shop. I thought about apologizing, but somehow ended up asking him to make sure Tyler locked everything up.
 
-I shrugged and looked away. We sat in awkward silence until Nick cleared his throat.
+That’s the sort of thing I do. I recognize when I’ve been an asshole, spend half an hour thinking about it, and avoid doing the one thing that would make it better.
 
-“Uh, can I ask why you asked me what year it was?” He rested his head on his hand.
+My daughter called while I was sitting in the driveway. Nora’s fifteen. She lives with her mother, and lately our conversations have consisted mostly of me promising to show up for things and her pretending she believes me.
 
-I’m not a good liar.
+“Are you okay?” she asked.
 
-“No reason,” I said, keeping my eyes moving. Nick stared at me with narrow eyes.
+Her mother had seen a post about Coldwater on Facebook, with police cars and an ambulance. I told her we’d found somebody and he’d been taken to the hospital.
 
-“No, really,” He pressed.
+“Was he hurt?”
 
-I tried to think of something.
+I started to say he’d be okay, then realized I didn’t know.
 
-“Just making sure you weren’t crazy.” I crossed my arms tightly across my chest. “I’ve had some real nutjobs knock on my door.”
+“He’s getting taken care of.”
 
-Nick slowly nodded.
+She wanted to know what had happened. I told her the police were investigating and I couldn’t discuss it. That was true, although I was grateful for the excuse.
 
-“I see,” He said, pointing his finger and swirling it next to his head. “Well, I’m not crazy. Trust me.”
+After a pause, she asked whether I had to work all weekend.
 
-I wished I could trust him. I wished that I were witnessing a miracle, that somehow Nick had escaped death and returned to life as if nothing had happened the night he went missing.
+“I don’t think so. Why?”
 
-“Can I ask you a question now?” I asked.
+“Nothing. Just asking.”
 
-“Sure.”
+I knew that tone. She’d wanted to ask me something and changed her mind. I offered to do something with her Saturday, and she said she’d let me know. We talked about school for another minute before she said she had homework.
 
-“Sorry if this seems weird, but what’s the last thing you remember before you wound up on my porch?”
+Afterward, I sat in the driveway thinking about how easily I’d managed to disappoint her without actually doing anything wrong that day.
 
-Nick waved his hand.
+I showered until the water went cold. Beneath the rotten-meat smell of Coldwater had been something sour and almost sweet, like spoiled milk, and I couldn’t get it out of my nose. I washed my hair twice, then put everything I’d worn that day in a garbage bag outside.
 
-“That’s not weird; I’m so used to that question by now. Well, not that exact question. I sleepwalk, a lot. Okay, uh, last thing I remember. I think I was in my living room. My girlfriend was sick, so I was sleeping on the couch. I remember turning off the TV, then taking some of my meds. And, uh, then I was standing in front of your house.”
+That night, I dreamed I was back in the room with the pens. The first two were empty. Seventeen sat in the third with his back to me, humming. I called his name, and he turned around.
 
-“Your girlfriend Danielle?”
+He had a woman’s face.
 
-“Yeah, do you know her?”
+I woke around four with my heart pounding and didn’t get much sleep afterward.
 
-“No, I don’t”
+Friday morning, Detective Vale called and asked whether I’d visit the hospital. Seventeen had been getting agitated whenever the staff tried to move him from the floor onto the bed. He retreated from medical equipment and covered his head when people approached. Someone on his care team thought seeing a familiar face might help.
 
-“Oh, shame.”
+I wasn’t thrilled about going back, but I kept thinking about how frightened he’d been when we took him out of the plant. Vale said a social worker would be there and nobody expected me to do anything except talk to him.
 
-The awkward silence returned, but then I saw a car pull into the driveway. Luke exited the car and hurried up the steps to the porch. I walked over to the door and opened it before he even had a chance to knock. He looked pale as a ghost; his lip trembled.
+When I arrived, he was sitting on a blanket beside the hospital bed. Someone had given him gray sweatpants and an oversized T-shirt. His hair had been washed, and his fingers were bandaged.
 
-“Lucy,” He started, “Is he still here?”
+Without the dirt and leather band, he looked different. Not normal, exactly, but less like a figure from the slaughterhouse and more like a terribly neglected man. I could see the gray in his beard and the deep creases beside his eyes. He was older than I’d realized.
 
-“Yes,” I said, letting him inside.
+The nurse said he’d hardly eaten. He’d drink from a cup if somebody held it for him, but when she’d offered him a spoon, he’d dropped it and crawled under the bed.
 
-Luke stomped through the foyer and reared up like he was going to do something, but he stopped dead in his tracks as his eyes landed on Nick.
+I crouched a few feet away and said hello. He watched me before moving closer, sniffing my fingers and pressing the top of his head into my palm.
 
-“Whoa, Luke!” Nick exclaimed, “What’s up with you? You look like shit, man.”
+I didn’t know what else to do, so I scratched his hair.
 
-Luke just stood there. I slinked past him and stood by the kitchen island. I wanted an explanation.
+That’s how I ended up sitting on the floor when he spoke.
 
-Luke suddenly ran up to Nick and grabbed him by the collar and lifted him out of the chair.
+After what happened with his mother, I left the hospital feeling worse than when I arrived. A nurse assured me he’d settle down. I kept seeing the way he’d covered his head when I tried to comfort him.
 
-“Who the hell are you, and what do you think you’re doing?” He yelled into Nick’s face.
+Vale was waiting near the elevators. She’d heard what happened from the social worker, and I told her about the word he’d used.
 
-“Hey, chill out, it was just another incident,” Nick explained.
+“He understood me. He thought I was going to bring her.”
 
-“Who are you?”
+“What exactly did you tell him?”
 
-I almost plugged my ears with how loud Luke yelled.
+When I admitted I’d said his mother was coming, Vale frowned.
 
-“I’m your friend.” Nick’s voice was innocent and soft. Luke slid his hands from Nick’s collar to his shoulders.
+“Cal, we don’t know who his mother is.”
 
-“Nick,” Luke whispered, then pulled the other man into a tight hug.
+“I know that now.”
 
-“Seriously, dude, what’s up with you?” Nick asked, his voice muffled.
+“No. I mean we don’t know whether the person he calls his mother is related to him. We don’t even know if that’s what he means by the word.”
 
-“The years have been rough.”
+I asked whether they’d identified anyone from the photographs. She said not yet, but there were some things she wanted me to see. Investigators were trying to map modifications to the building, and my crew had been through areas that weren’t on the drawings.
 
-Nick looked at me, confused.
+She asked me to stop by the county’s temporary investigation office. I had nothing waiting at the shop except bills and customers asking when their jobs would be done, so I agreed.
 
-“Did you let Danielle know? I’m sure she’s worried.”
+The office was fifteen minutes from the hospital. Vale took me into a conference room where another investigator had spread old construction plans across the table. Someone had left two cups of coffee near the window, and the room smelled of burnt coffee and overheated carpet.
 
-Luke let go of Nick.
+Vale explained that some alterations at Coldwater were relatively recent, but others were old enough that nobody could tell whether they’d been part of the original construction. She wanted help identifying equipment and passageways that weren’t shown on the plans.
 
-“Danielle’s gone,” Luke said.
+Before we started, she showed me several photographs from the room behind the pens. She asked whether I recognized any machinery or background details.
+
+One showed Seventeen as a little boy on a stained mattress. His hair was unevenly cut, he held a plastic cup in both hands, and a number had been written on the wall behind him.
+
+Another showed a child standing in a doorway. I couldn’t tell whether it was a boy or girl. The child wore an oversized hospital gown, with a band around one wrist. One hand was raised slightly, as if someone out of frame had told the child to wait.
+
+The third photograph bothered me most.
+
+An elderly woman sat against a concrete wall with her knees pulled to her chest. She wore a nightgown, and her hair covered most of her face. I thought she was sleeping until I noticed her hands pressed tightly against her ears. Beside her was a metal bowl, and a folded blanket lay just beyond her reach.
+
+I asked whether they’d found her. Vale said they hadn’t identified her, then turned the photograph over. There were letters, numbers, and a date on the back. Similar markings appeared on the other photographs, but investigators didn’t know what they meant.
+
+One of the records recovered nearby mentioned an individual identified as 09-A. The entry was filed beneath a heading that read “Maternal Contact.”
+
+I asked if that meant they’d found Seventeen’s mother.
+
+“It means somebody associated 09-A with maternal contact,” Vale said. “We don’t know anything more than that.”
+
+She let me look at a photocopy while the other investigator checked the plans. Most of it was columns of abbreviations. Some entries recorded meals. Others listed periods of separation, corrections, and something called affection privileges.
+
+I asked about the last one.
+
+“We’re still working through the terminology.”
+
+I read what I could. Somebody had recorded how long Seventeen could be separated from his assigned caretaker before he stopped eating or began calling out. There were times written beside those entries, sometimes down to the minute. In another column were measurements of how quickly he settled when physical contact was restored.
+
+One entry described affection being withheld after “noncompliance.” A number beside it showed how long the punishment had lasted.
+
+The paperwork reminded me of something I’d read about training dogs. You rewarded a behavior you wanted repeated. Whoever wrote these notes hadn’t treated Seventeen’s distress as something to comfort. They’d treated it as a useful result.
+
+I remembered him pushing his head into my palm at the hospital. I’d scratched his hair because he seemed to like it. Somebody else had been keeping track of how long they could deny him that touch before he’d do whatever they wanted.
+
+Vale said there was no proof the individual listed in the records was his biological mother. They didn’t know who or what had been photographed holding him as a child, or whether 09-A had ever cared for him directly.
+
+I thought about him crying at the hospital door. Maybe he wanted the person listed in the records. Maybe he wanted whatever had those six fingers. For all I knew, he’d never met the woman who gave birth to him.
+
+I was staring at the photograph of the little boy when Vale asked whether I was all right. I said I was, and she folded the papers away.
+
+Then she showed me the building plans.
+
+I recognized the old refrigeration section, the corridor where we’d worked, and the hidden room. Vale pointed to another space behind one of the large refrigeration units, several rooms from the pens. Investigators had found a reinforced access point that seemed to lead beneath the processing floor.
+
+I asked whether there was a basement.
+
+“Possibly. We haven’t determined the extent of it.”
+
+The floor was unstable, and part of the area still had live electrical service. They were bringing in structural and utility specialists before going any farther. That made sense. I’ve seen a rotten floor drop out from under a man who thought he was standing on solid concrete.
+
+“You’re telling me there’s another part of that building nobody’s been inside?”
+
+“Not yet.”
+
+“And you think somebody else might be down there?”
+
+“We have to consider it.”
+
+The access point had been concealed behind machinery. It wasn’t on the drawings, and there were fresh marks on the floor nearby, as though something heavy had been moved through the area. They couldn’t tell what, or when.
+
+I remembered the new wiring we’d found, the lights burning in that corridor, and warm air coming through the hidden door. Somebody had spent money keeping Coldwater running long after it closed.
+
+I’d walked through the place complaining about the stink and making jokes with the guys. Now I wondered whether somebody had been beneath our feet the whole time, close enough to hear us.
+
+Before leaving, I asked whether the building was secured. Vale said officers were controlling access, and neither Sam nor I was to go near it. I promised we wouldn’t, and I meant it.
+
+When I got home, Nora had texted about lunch at the little Italian place near the museum on Saturday. I said yes, then sat on my couch going through the photographs from Coldwater.
+
+Most showed ordinary demolition problems: rusted machinery, damaged supports, electrical panels somebody had repaired badly. I stopped on one Tyler had sent to our crew’s group chat Thursday morning.
+
+Sam stood under an overhead meat track with his hands on his hips. Behind him, a large machine sat against a concrete wall. Close to the floor, partly hidden by the machine, was a rectangular metal grate.
+
+I zoomed in. The grate was painted the same dirty gray as the wall. Most of the paint had chipped, exposing a dark stain beneath it, but the screws looked new. The machine’s feet had left pale scrape marks on the concrete, as if it had been moved recently.
+
+It was close to the area Vale had shown me on the plan.
+
+I sent Sam the photo and asked if he’d noticed the grate. Five minutes later he replied that he’d seen it Thursday. When I asked what it was, he said probably a vent.
+
+I mentioned the passage Vale had found beneath the processing floor.
+
+Several minutes passed before he answered.
+
+I know.
+
+I asked what he meant. When he didn’t respond, I called. Straight to voicemail. I tried again and stared at his last text. Sam wasn’t a cryptic-message kind of guy. He was more likely to call and explain something for twenty minutes when two would’ve done.
+
+I considered driving to his house, but Nora called before I made up my mind.
+
+She was working on a photography project for school. Her assignment was abandoned places: boarded-up storefronts, old houses, businesses with sun-faded signs. She’d been taking pictures with her mother and had found a house with furniture visible through the front window.
+
+“There’s a coffee mug on the table and pictures on the walls,” she said. “It’s weird because it looks like somebody should still be living there.”
+
+I pictured the room behind the pens. The lamp, the rug, the blanket folded over the chair. Somebody had made a home in that building, or something close enough to one.
+
+Nora stopped talking. “Dad? Are you even listening?”
+
+I apologized. She asked if I had to work Saturday. I said no and offered to pick her up for lunch. She agreed, provided I didn’t get busy and forget.
+
+“I won’t.”
+
+“Promise?”
+
+“I promise, Nora.”
+
+There was a little pause before she said she’d see me tomorrow. She sounded almost surprised that we’d made a plan.
+
+After we hung up, I made a sandwich and tried to watch television. I kept checking my phone. Sam had read my last message, but he hadn’t replied.
+
+At 10:47, just as I was about to call his wife, he finally rang. I remember the time because I looked at the clock and thought he was about to give me shit for calling him so late.
+
+I answered by calling him an asshole, which usually would’ve made him laugh.
+
+This time he didn’t.
+
+“Cal? Something’s wrong.”
+
+His voice was quiet and strained. Behind it was an echo and a steady, hollow dripping, like water falling into a metal sink.
+
+I asked where he was.
+
+“Listen to me for a second.”
+
+“Sam. Where?”
+
+“Coldwater.”
+
+I stood so quickly I nearly knocked over my drink.
+
+“What the hell are you doing? That’s a fucking crime scene.”
+
+“I know. Just listen, okay?”
+
+He sounded scared enough that I stopped yelling.
+
+He asked if I remembered the grate in Tyler’s picture. I did. During our exterior inspection Thursday, Sam had noticed an old drainage culvert on the creek side of the property. Brush and a retaining wall almost concealed it. A metal grate covered the opening, and the screws looked newer than the surrounding concrete.
+
+He thought it might connect to the system inside the building. When I’d told him about Vale’s discovery, he’d gone back to look.
+
+He’d parked along an overgrown service road near the creek, well away from the police cars at the main gate, and followed the bank to the culvert. Somebody had cut through its grate and attached it again with newer hardware. Behind it was a maintenance passage running beneath the loading dock.
+
+I asked if he was still outside.
+
+He hesitated.
+
+“Sam. Tell me you didn’t go in.”
+
+“I wasn’t going to. I just wanted to look, but I heard something.”
 
 “What?”
 
-“After they found your body, she couldn’t take it. You meant the world to her.”
+“Somebody crying.”
 
-Nick took a step back, his eyes darting from Luke to me.
+I went into the kitchen to find my keys.
 
-“What the hell are you talking about?” He asked. Luke didn’t answer. “What the fuck do you mean, Luke? ‘Found my body ’? I’m right here! This isn’t funny. Danielle’s sick; I promised I would take care of her.”
+He’d heard the noise through the grate. At first he thought it was a cat, but then somebody called for help. He’d dialed 911, and the dispatcher told him to stay outside and wait for officers. He agreed.
 
-Luke tried to hold on to Nick, but he pushed his friend’s hands away. He turned his attention to me.
+Then he heard the voice again.
 
-“Are you in on this?” He growled, pointing a finger at me. “What the hell, dude? What’s wrong with you?”
+“It sounded like a little kid, Cal. They kept saying they wanted to go home.”
 
-He started towards me, but Luke moved in front of me.
+I closed my eyes. “Jesus Christ, Sam.”
 
-“We’re not messing with you,” He tried. “Nick, just sit back down, and I can explain.”
+“I thought if I could find them, I’d tell the cops exactly where to go.”
 
-As Luke tried to grab Nick, Nick swung around and stabbed Luke in the arm with his pencil.
+He’d removed the grate and crawled inside. The culvert widened beneath the dock, with electrical conduits and old pipes sagging from the ceiling. At the end was a hatch partially concealed behind a rusted panel.
 
-“Get away from me!” Nick screamed, but Luke still tried to grab him. I backed away, feeling lightheaded at the sight of blood trailing down Luke’s arm.
+He opened it, heard the crying more clearly, and climbed through. Instead of another drainage pipe, he’d found a passage leading farther beneath the plant.
 
-“Nick, please,” Luke pleaded, “Let me explain.”
+“Did you find whoever it was?” I asked.
 
-Nick clutched his head, then placed his hands out in front of him. I couldn’t discern the emotion in his eyes. Without a word, he grabbed Luke’s throat and squeezed. Luke flailed around, trying to make Nick let go. But he didn’t.
+“No. I followed the sound, but it kept getting farther away. I thought I was going the right direction.”
 
-I ran into my bedroom and shut the door and locked it. I grabbed the gun from my nightstand and held it in my sweaty hands and fumbled for my phone. I heard thuds and grunting coming from the kitchen, all intermixed with a noise that didn’t sound human. My eyes welled with tears, then my stomach lurched.
+He’d gone through several corridors. Some were blocked by pipes or old machinery. Others opened into rooms full of equipment he didn’t recognize. He’d assumed the passages connected in a loop.
 
-My phone was in the kitchen.
+They didn’t.
 
-A loud crash echoed through the house. I held back the urge to vomit. My breathing quickened. Sweat rolled down my back. I never took my eyes off the door.
+Now he couldn’t find the hatch.
 
-“Hey, you in there?” I heard Nick’s voice just outside. He tried the handle. I shut my eyes, begging for it to be over.
+I told him to retrace his footprints. He’d tried, but water covered parts of the floor, and every corridor looked the same. He said he was going to call 911 again, but he’d called me first because I knew the building.
 
-“Hey, you in there?” He repeated, “Who was that man? That wasn’t Luke. Why are you doing this to me?” He started pounding on the door; his voice grew louder. “You hear me? Where’s Barbara? Where’s Luke? Where’s Danielle?”
+“Those rooms aren’t on the plans, Sam. I don’t know what’s down there.”
 
-I stifled back sobs as Nick screamed. He gave up forming words and just wailed. Swirling through his voice was something terrible, like an animal on the verge of death. I was afraid to move. As he pounded on the door, I heard metallic creaking and the snapping of wood. His voice grew louder.
+“I know. I just…”
 
-“Danielle!” He screamed, sounding as if he was tearing his vocal cords, “Danielle!”
+He stopped talking. Beneath his breathing I heard water dripping, each drop carrying a longer echo than before. He’d been moving farther into the building while we spoke.
 
-The wood around the doorknob splintered. Then, there was a sharp sound and the door flew open. I didn’t hesitate. I pointed my gun and shot.
+“What if it’s somebody’s kid?” he asked.
 
-Nick fell to the floor, blood pooling around his head. I ran past him, heading straight to the door.
+I thought about the photographs Vale had shown me. The little boy against that enormous pale figure, the child in the doorway, the elderly woman with her hands over her ears.
 
-I just kept running. My vision was blurry with tears. I don’t really remember what happened after that. I think I passed out. I was taken to a hospital.
+Sam had a daughter too. Lily was eight, and he’d always worried about everything from what she ate to whether the bus driver checked the back seats. Once he’d driven almost forty minutes home during a job because Lily called to say she’d forgotten her stuffed rabbit before a sleepover.
 
-I told the police what happened. They explained over and over that they only found one body in my house. They tried to pin it on me. I kept trying to explain that it wasn’t me; it was Nick!
+I understood why he’d gone inside. I also wanted to shake him.
 
-He was there, I swear to God, he was there. I shot him.
+“You’re not helping anybody if you get trapped down there.”
 
-I’ve been here ever since. I’ve been playing nice with them recently so they’d get me what I want. I’m nowhere close to being let out, but they’ve loosened their grip on me.
+“I thought I could get them out before somebody came back.”
 
-I got a letter the other day; I think it’s the reason I’ve been able to write this all down. It was sent by a man named Joey. It was a sketchbook. I could tell by the style that it was Nick’s. But there weren’t any ladies with forked tongues within the pages. They were odd drawings: bodies with limbs protruding from places they don’t belong, trees bent and twisted into symbols I didn’t understand, eyes falling to the sky like rain and splattering onto the ground.
+“Before who came back?”
 
-I recognize the scenes. Ever since the incident, I’ve started sleepwalking. I don’t sleep much anymore. I don’t want to be in that hellish place and hear those garbled voices screaming at me.
+“I don’t know. Whoever’s keeping them here.”
 
-I’m afraid that one day I’ll wake up and be standing outside my house.
+I told him to stop moving. I was going to contact Vale, and he needed to stay wherever he was until the police found him. He agreed, but he was breathing harder now, and I doubted he’d heard half of what I’d said.
+
+Then he went quiet.
+
+“Sam?”
+
+“Wait.”
+
+A faint noise came through the speaker. I thought it was interference until it came again, a small, wet hitching sound, like somebody trying to cry without being heard.
+
+It sounded like a child.
+
+Sam whispered that it was the same noise he’d heard at the grate. I told him not to follow it, but his boots were already scraping over concrete. The crying grew louder as he approached.
+
+“Hey,” he called. “I’m not going to hurt you. I’m here to help.”
+
+The crying stopped immediately.
+
+Something clanged, and Sam swore. He’d found another room, he said, with a reinforced door and a little window like the ones we’d seen upstairs. I told him not to touch it, but he was already looking through the glass.
+
+“There’s a woman in here.”
+
+I asked if she was hurt. He couldn’t tell. She was sitting against a wall with her legs tucked beneath her, and she hadn’t moved since he’d approached.
+
+“Can she see you?”
+
+“I think so.”
+
+He raised his voice and told her the police were coming. I heard a faint rustling, but no answer. When he asked whether she’d been calling for help, something scraped against the other side of the door.
+
+“Cal?”
+
+“Yeah?”
+
+“She’s wearing one of those bands.”
+
+My mouth went dry. He said it was on her wrist, just like Seventeen’s, but he couldn’t see the number. Her head was tilted at an uncomfortable angle, and she wasn’t attempting to stand or come closer to the glass.
+
+I told him to back away and tell the police where he’d found her. Whatever condition she was in, he couldn’t help her alone.
+
+He didn’t respond.
+
+“Sam, are you listening?”
+
+“Something’s wrong with her.”
+
+By then I’d reached my truck. I stood beside the driver’s door, gripping the phone so tightly my fingers ached.
+
+“What do you mean?”
+
+“She’s smiling.”
+
+“Maybe she’s relieved somebody found her.”
+
+“No, Cal. She’s not looking at me.”
+
+“Then what is she looking at?”
+
+I heard his shoes shift on the concrete before he answered.
+
+“The hall behind me.”
+
+There was a metallic click, followed by a dragging noise. Sam turned. For a few seconds I heard only the steady dripping of water and his breathing.
+
+“There’s somebody down here,” he whispered.
+
+“Can you see them?”
+
+“Not really. My flashlight won’t reach.”
+
+Then I heard it too.
+
+At first I thought something heavy was being dragged along the floor. There was a hard slap against concrete, a scrape, then another impact farther along. Whatever was moving didn’t seem to use both sides of its body in the same way.
+
+Sam said something under his breath. He’d moved the phone away from his mouth, and I could barely make it out.
+
+“Jesus Christ.”
+
+I climbed into the truck and told him to get the fuck out. He didn’t answer. His breathing was coming through his open mouth, and the noises were getting closer. I could distinguish each movement now: a hard impact, a dragging scrape, a pause, then another.
+
+Sam took several steps backward.
+
+Then the woman laughed.
+
+It was a short, airy sound that I heard clearly through the phone. There was something almost relieved about it, like she’d recognized whoever was approaching. I don’t know why that frightened me more than if she’d screamed.
+
+A second later, Sam shouted for something to stay back.
+
+Something hit metal hard enough to make me pull the phone away from my ear. I heard him stumble, followed by scraping and several rapid impacts against the floor. Then he was running. His boots struck concrete, his breath broke into sharp gasps, and whatever followed him made those same uneven noises, only faster.
+
+“Cal!”
+
+I told him I was there. I asked where he was, whether he could see an exit, whether he could find somewhere to shut a door. He couldn’t seem to hear me.
+
+I’d known Sam for eleven years. I’d seen him break his wrist, take a wrench to the face, and fall through rotten flooring into a basement full of sewage. He’d almost lost two fingers in a hydraulic lift accident and still joked with the paramedics. Even when he got scared, he usually had something smart to say afterward.
+
+There was nothing like that in his voice now.
+
+Another crash came through the speaker. Something heavy hit the floor, and I heard Sam scrambling to get up. His boots or hands slipped repeatedly against something wet. Then he said four words that I’ve heard in my sleep ever since.
+
+“What the fuck are you?”
+
+He screamed.
+
+I’ve heard men scream when they’ve been badly injured. I know the sound someone makes when a machine catches a hand or a floor gives way beneath them. This was different. It sounded as though Sam had seen something so far outside his understanding that he couldn’t do anything except scream at it.
+
+Then he stopped.
+
+There was a dull thud, a brief scrape, and silence.
+
+I got out of my truck without realizing I’d moved. I stood with the driver’s door open, calling his name and telling him I was coming. I begged him to make any noise at all so I’d know he was alive.
+
+Water kept dripping somewhere in that underground room. I could hear it falling in the distance, but Sam didn’t answer.
+
+Then something made a wet tapping noise much closer to the phone. There was a scrape against concrete and the sound of something shifting its weight.
+
+The footsteps returned.
+
+They came more slowly this time, with that same hard impact and softer drag. They approached until whatever made them seemed to be standing directly beside Sam’s phone.
+
+I stopped talking because I wanted to hear what was happening. Some stupid part of me still hoped he’d fallen and somebody had come to help him.
+
+Something breathed into the microphone.
+
+It wasn’t Sam.
+
+The breaths were wet and irregular, with a little click between them. Every few seconds something brushed against the phone. I heard a scratch that reminded me of a fingernail moving across its plastic case.
+
+Then came a sound I recognized.
+
+“Hmm. Hmm. Hmm.”
+
+The humming stopped for a moment, then started again. I’d heard it in the slaughterhouse when we tried to get Seventeen outside, and at the hospital when he thought his mother was coming.
+
+I told myself it could be something mechanical. There was still power in parts of Coldwater. Pipes could knock. Old motors could whine. I knew none of those things made sense, but I needed there to be some other explanation.
+
+Another sound came through the speaker, deeper and louder. It might have been a voice, but I couldn’t make out any words. It was close enough to distort the microphone, and beneath it I heard a faint vibration, almost like a motor running somewhere in the room.
+
+The humming stopped immediately.
+
+There was a pause, followed by a wet, rattling breath. Then someone began making a quiet, reassuring noise.
+
+It was the sort of soft murmur you’d use to calm a frightened animal. It rose and fell in an affectionate rhythm. Whoever made it sounded patient, almost tender, as though whatever had just happened to Sam was finished and there was no reason for anyone to be upset anymore.
+
+I stood beside the truck listening to that sound until I realized I’d been holding my breath.
+
+I called Sam’s name once more, but nobody answered. A moment later the line went dead.
+
+I called him back twice and got voicemail both times. My hands shook so badly I nearly dropped the phone dialing 911.
+
+I told the dispatcher my friend was trapped beneath Coldwater Packing. I described the creek-side culvert, the hatch beneath the loading dock, the woman behind a locked door. I told her something had approached him and I’d heard him scream before the call ended.
+
+She said officers had been dispatched after Sam’s earlier call and asked whether he’d been attacked.
+
+“I think so.”
+
+“Did you hear another person?”
+
+I thought about that photograph, the huge pale hand across the sleeping boy, and its six fingers.
+
+“I don’t know.”
+
+She asked where I was. I told her I was at home, about fifteen minutes from Coldwater. She told me to stay there and promised officers would contact me as soon as they knew more.
+
+I said okay, then got into my truck.
+
+I know how stupid that was. I’ve replayed the decision a hundred times, and I still don’t know whether I would’ve done anything differently.
+
+Sam had been with me eleven years. He’d helped me start the company when I couldn’t afford an employee, worked weekends without pay when we were broke, and never complained about the hours we put in trying to keep the business alive.
+
+When my wife left, he showed up with a six-pack and sat on my porch while I complained about things that were mostly my fault. He didn’t offer advice. He just listened. Later, when I moved out, he stood in Nora’s empty bedroom holding a cardboard box she’d left behind and asked if I wanted him to put it in the truck. I told him to leave it. He didn’t ask why.
+
+He was the closest thing I had to a brother. I’d heard him scream, and I wasn’t going to sit at home wondering whether he was dying somewhere I might be able to reach him.
+
+I was about ten minutes down the road when my phone rang.
+
+Sam Ortega.
+
+I glanced at the screen and almost drove off the road. I pulled onto the gravel shoulder and answered before the truck stopped, asking where he was and whether he was hurt.
+
+Nobody answered. There was a little rustling, followed by a dry scraping noise. I told him the police were coming and that he only needed to tell me where he was. Something rubbed against the microphone.
+
+Then came a low exhale, wet and uneven, with a click at the back of the throat. I called Sam’s name again. For a moment I thought I could hear another person breathing farther away.
+
+A few seconds passed before somebody spoke.
+
+At first I thought it might be Sam. The voice was low and rough, and the first attempt came out so strangely that I couldn’t understand it. Whoever was speaking seemed to be struggling with the sounds, as if the mouth making them wasn’t accustomed to forming words.
+
+Then it tried again.
+
+“Good.”
+
+The word stretched oddly, with a pause before the last consonant. I sat gripping the steering wheel, listening to that wet, deliberate breathing.
+
+“Good.”
+
+Something shifted against the phone. I heard a faint scrape, then the careful intake of another breath.
+
+“Good boy.”
+
+It was softer this time. Almost affectionate.
+
+The call ended before I could respond.
+
+I sat on the roadside while cars passed. Somebody honked because my headlights were shining toward the opposite lane, but I barely noticed.
+
+All I could think about was Seventeen leaning into my hand at the hospital, closing his eyes when I scratched his head. I remembered those records too. The feeding schedules. The corrections. The notes about how he responded to affection.
+
+Whoever had kept him knew what made him happy and what frightened him. They’d measured how long they could leave him alone before he started calling out. They knew exactly when to comfort him, and when not to.
+
+The records didn’t describe affection as something a caretaker gave him out of love. They described it as a privilege he could lose.
+
+I wondered how often Seventeen had been frightened or hurt before somebody finally stroked his hair. How many times he’d learned that being good meant getting touched gently instead of punished. And how desperately he must have wanted to see the person who decided which he deserved.
+
+Maybe he really did love whoever raised him. Maybe that person loved him too, in whatever way something capable of those things could understand love.
+
+Or maybe he’d been taught that the person who hurt him was also the only one who could make the hurting stop.
+
+I remembered the woman behind the reinforced door. She’d sat motionless while Sam promised to help her, then smiled at whatever came down the hall. I wondered if she’d been relieved to see it, and what someone would have to do to a person to make her react that way.
+
+There was something else about the second call I couldn’t shake. The voice hadn’t sounded angry or excited. It hadn’t threatened me. It had sounded pleased with somebody, and I couldn’t stop wondering who.
+
+I called Sam again. It went to voicemail. I listened to his recorded greeting without leaving a message, then remembered the loading dock, the borrowed camera, and the way he’d looked at me when I pretended those empty pens didn’t mean anything.
+
+He’d been right to worry. Our last conversation face-to-face had ended with me making him feel like an asshole over fifteen hundred dollars.
+
+I started the truck and drove the rest of the way to Coldwater.
+
+Police cars filled the lot. Officers moved around the loading dock with flashlights, and an ambulance sat near the entrance with its rear doors open. I pulled beside a patrol car and told an officer who I was. He said somebody needed to speak with me, but I wasn’t allowed past the gate.
+
+I kept looking toward the building while he talked. Officers went in and out of the loading bay. Somebody called instructions over a radio. One officer hurried toward the ambulance, and for a second I thought they’d found Sam. But he only spoke to the paramedics before returning to the building.
+
+Nobody brought Sam out.
+
+I explained about the culvert and the hatch. The officer said they already knew, that teams were searching the accessible areas and specialists were on their way to examine the lower levels. I asked whether they’d found the woman behind the door. He wouldn’t tell me. When I asked if anybody had heard someone calling for help, he told me to wait by my truck.
+
+I wanted to grab his shirt and make him understand that Sam might still be alive down there. Instead, I walked away because there wasn’t a damn thing else I could do.
+
+From behind the windshield I watched flashlights move through the broken windows. I knew the upper floors better than most of the people searching them. I could see the rusted loading bays and the old refrigeration units rising above the roof. I knew which doors stuck and where the concrete was cracked.
+
+Sam was somewhere beneath all of it, and I had no idea how to reach him.
+
+I tried his number once more. It rang once, then went to voicemail.
+
+“Hey, it’s Sam. Leave a message.”
+
+I’d heard that recording a thousand times, usually without waiting for the beep. This time I listened to the whole thing.
+
+I told him I was outside and the cops were there. I said I didn’t care what had happened or what he’d done, and I just needed him to let me know he was okay.
+
+Then I sat with the phone against my ear, remembering the day we bought our first equipment truck. Sam had stood in my driveway grinning because we’d somehow convinced a bank to lend money to two guys who barely knew what they were doing. I remembered him bringing baby Lily into the shop and introducing her as our new supervisor. I remembered how often he’d answered when I called, even when I didn’t have anything important to say.
+
+Before I hung up, I added something I should’ve said the day before.
+
+“I’m sorry, brother.”
+
+I waited at the gate while officers disappeared into Coldwater one after another. Every time somebody came out, I looked for Sam behind them. I kept expecting to see him limping toward the ambulance, pissed off and ready to tell me what an idiot he’d been.
+
+I would’ve given anything to hear him complain about that camera again.
+
+Sam never called back.
+
+He still hasn’t.
