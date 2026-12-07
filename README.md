@@ -1,95 +1,286 @@
-# I’m recovering from getting a tooth pulled. Something keeps waking me up.
-I’m sitting here typing this on my phone because I absolutely can’t go back to sleep. I’m afraid of what will happen next if I do. 
+# If you see someone standing in the corner facing away from everyone, don't talk to them, but don't look away. [Part 1]
+*\~6/28/XX\~*  
+there's something in my hair  
+it stays inside and stares  
+out the windows of my lair  
+say my mind it's so unfair  
+whisper me some words that scare  
+for it smiles at despair  
+i've been known to trust my gut  
+when it tells me go upstairs  
+thoughts ignored and feelings squared  
+i see dolls and boxes rare  
+signs you'd only heed in prayer  
+'cept they're upside down and paired  
+with some red i don't repair  
+in my memory or there  
+my pen slows when i go ~~-----~~ i  
+see the witch that corners stare.  
+twitching facial features spare  
+my mind of any peace or care  
+i sprint straight down these attic stairs  
+and find myself inside my hair  
+staring over at my heir  
+\~\~
 
-On Halloween night I went into the ER because my cheek had ballooned to twice its normal size and I was having some pretty severe tooth pain. I won’t bore you with the details except to say that Halloween at a small-town ER was much tamer and much more expensive than I expected. A week later,  I ended up having a tooth yanked because it had rotted down to the nerve. 
+Blinking away dust, I put down my dad's notebook. *What the fuck?* I can't think of a creepier opening entry to what I thought was his travel journal. I turn it over, run my palm across the engraved leather cover, squint. Compasses etched on each corner of the front and back.
 
-I only mention any of this because it’s the reason I’ve been sleeping in a chair in my living room at night. I tried sleeping on the couch, but apparently my head wasn’t elevated enough, because I woke up bleeding from my mouth and nauseated from my antibiotics.
+I see it's filled with dated drawings and scrawls that get sparser and more disorganized as I work my way through, leading up to a final illegible entry about halfway into the journal.
 
-Since then I’ve slept upright just to be safe.
+*\~9/16/XX\~*
 
-It hasn’t been particularly comfortable, but I’ve managed.
+Followed by lines and scratches scattered across the page.
 
-Until tonight.
+I can't make out a single legible word. My eyes skip back to the top of the page.
 
-I was sitting in my chair eating a bowl of yogurt. I was *eating* so that my stomach wouldn’t be empty when I took my midnight dose of meds. I was eating *yogurt* because I had read online that the probiotics would help replace the good bacteria that were inevitably suffering friendly fire at the hands of the antibiotics. 
+*\~9/16/XX\~*
 
-Either way, I felt nauseous. 
+The day before his death.
 
-I had the TV on low, watching one of my favorite YouTube channels. Across the room on the kitchen counter, I could see the manuscript for the novel I’ve been working on. After spending weeks trying to edit it on my computer, I finally decided to shell out the cash to print the whole thing out. I find it so much easier to work with a physical manuscript.
+Flustered and wiping away a tear, I gently place it back in the box I discovered it in and continue sifting through his attic, trying to find his picture set of me, him, and mom from when we first moved to the Midwest, a snapshot of normalcy before his schizophrenia moved in and our family out. Something to put up at the funeral to remember the good parts.
 
-As I sat there, I wondered if working on something active, like editing, would take my mind off the way my stomach was swirling. I doubted it. 
+“Samantha, it's time to go! We have thirty minutes ‘til we gotta be at your uncle's!“ my mom shouts from the hallway below. She refused to come up; I barely convinced her to drive me out to his house in the prairie. But I know he kept pictures from his old Polaroid somewhere.
 
-I was just about to take my medication and try to nod off when something interrupted my otherwise peaceful night.
+After tearing through a few more boxes of notebooks, clothes, and books, I find it. A cracked leather photo case.
 
-Something tapped against the window. 
+I page through photos of my now distant childhood. Fishing pictures fill up half, an early shot of six-year-old me holding up a bluegill like a trophy. Dad's blocky handwriting on the strip underneath: “Sammy's First Catch“. In another, the three of us at the lake, Dad holding the camera at arm's length, everyone crammed into the frame smiling into the summer sun. Except, why is his face blurring? I blink twice-
 
-I turned toward it sharply, and the simple movement made my head feel so heavy that I imagined it dropping off my shoulders and rolling across the floor. Nothing hurt–I was too doped up for that–but the whole world felt tilted, like a cube resting on a single point. 
+*Creak.*
 
-A gust of wind sent a splatter of rain against my window. At first, I was relieved. I told myself the tapping had actually been a combination of rain and wind. But then I saw the curtain move. 
+From the opposite corner of the attic.
 
-I sat up straighter. It shouldn’t be moving. I didn’t have the window open–it’s the middle of November in Washington state–so it couldn’t have been wind that disrupted the fabric. 
+My back tenses.
 
-I blinked. Maybe I imagined it. I watched for a few more seconds. Just as I was about to settle in again, the curtain rustled a second time.
+*Someone's watching me.*
 
-It looked like a balloon inflating slowly beneath the velvet. I watched as the bulge pulled the curtain away from the window. Light slipped past the room-darkening fabric, casting a street-light glow on the wall across from me. 
+I whip my head around.
 
-Something there caught my eye–pulled my gaze from the window to the wall. In the light, there was the shadow of a branch waving lazily.
+Nothing. Just boxes and glimmering dust turning slowly in the sunlight leaking through the attic window. Except... my eyes dart to the far corner, where the sunlight gives up. A patch of darkness. I swear, if I look close enough, I can make out the shape of someone standing very still with their face to the wall -
 
-Only there are no branches outside my window. 
+“Samantha, we're going to be late if we don't leave now!“
 
-My eyes darted back to the curtain, only when I looked, the balloon shape was gone and the curtain–though gapped–was as still as if it had been glued in place. When I turned back to the light on the wall, the shadow of the branch was gone, too.
+“Okay, okay! I'm coming down, just give me a minute!“
 
-Uneasily, I shifted in my chair. I waited a few minutes to see if anything else would happen, and then I closed my eyes, and tried to chalk it all up to the drugs. That’s what you have to do in those situations. You have to just act like there’s an explanation for whatever happened to you and move on. Otherwise you get obsessed. You start seeing things in every little shadow.
+When I look back at the far corner, all I see is dust flickering in and out of shadow and light.
 
-I woke up again in the middle of the night. That’s not uncommon when I sleep in a strange place, but this wasn’t the normal kind of waking up. As I sat straighter and fumbled for my glasses, I was well aware that *something* had woken me up. I’d been in a deep sleep only to be pulled out of it by…what…a sound? A feeling?
+*You're just freaked out by the house*, I reassure myself, before tossing the photo case in my bag and shuffling down the ladder steps to meet my mom, her fingers fidgeting as we leave the deserted countryside house.
 
-I looked around the room. The twinkle lights above my windows bathed everything in a golden glow, but there, with the shock of awakening still fresh, the light no longer felt safe. I could hear my heart beating inside of me. 
+\---
 
-The shadows looked long, warped and stretched in strange ways, doubled up in some places. You know that feeling you get when you’re absolutely sure you’re not alone–when something you can’t quite pinpoint is so off that you aren’t even sure you’re in your own house anymore–maybe not even in your own skin? That’s what I felt then. 
+“It was so great seeing you, Sam,“ my uncle Tommy hugs me goodbye as mom gets in her car, “I'll see you and Kat on Saturday at the wake, but please don't hesitate to call if you need anything. Really, I know my sister well enough to see you're both in need of some love and support.“
 
-I sat motionless and silent, scanning the room with my eyes only, for several moments. My back was to a bookshelf, and I could see the rest of the room clearly. The only corner of the apartment that was obscured was the doorway to the entryway. I must have forgotten to turn on the porchlight, because the entry was a single dark shadow, so solid that it almost looked like a physical shape filling up the room. 
+“Thanks Uncle Tommy, I appreciate it, always good seeing you guys.“
 
-Then, in the darkness, I saw the last thing I wanted to see. 
+As I close the passenger seat door, mom turns to me.
 
-Movement.
+“Any chance you’re still hungry?”
 
-I couldn’t see shapes, or direction, or anything else, but I was so sure that something moved. 
+“After tofu and salad? Please, let’s get a burger.”
 
-*It’s just the meds. You’re just exhausted,* I told myself.
+“Kopp’s?”
 
-Even so, I stared at the entry way for a long time before I finally lost the fight with the pain meds and fell asleep again. 
+“Kopp’s!” We smile at each other for what feels like the first time in a while.
 
-The next last time I woke up, it was to a loud swishing sound. I opened my bleary eyes and blinked, expecting the sound to fade away with my dreams. Instead, it grew louder and more intense. It turned from a faint rustle into something between crusty leaves in the wind, and bird wings beating the air. 
+On our way I stick my hand in my bag to grab my dad’s photo case, but feel a second item nudged up against it. Pulling it out, it’s the travel journal.
 
-The sound was so unfamiliar, and so loud,  and this time I was so positive that it was real that I jumped out of my chair on instinct alone. I spun around, looking for the source of the sound. The sudden movement made me dizzy, and I grabbed the arm of my chair as floaters and fireworks obscured my vision. 
+*I thought I put that back in the box?*
 
-The sound faded to a whisper as my eyes cleared.
+“What’s that honey?”
 
-The shadows all looked normal again. The curtains were still. I turned toward the kitchen. Everything looked fine there too.
+“Oh, uh, nothing, just a journal.”
 
-Except…
+“Oh nice! Where’d you get it?”
 
-I looked up at the counter and realized that my manuscript wasn’t there. The realization that my book was gone set off another realization in me–somewhere deep down, I recognized the sound after all. It was the sound of paper scattering.
+“Ah, uh, a friend from college gave it to me, just been using it as a diary.”
 
-This time, I knew I had to see for myself. I couldn’t just go back to sleep and pretend everything was normal. Slowly, feeling the dread turning my stomach, I walked to the kitchen. The first sheet of paper had floated all the way to the doorway. I stared at the paper by my feet. Then I crossed the threshold into the kitchen, terrified of what I knew I was about to see.
+*Why did I lie about that?*
 
-The floor was plastered with all 158 sheets of paper. It wasn’t like something had simply knocked it over, either (I live alone, and I don’t have any pets, and yet my brain was desperate to find some sort of explanation). No, the paper had been spread out over the entire kitchen in what appeared to be an even layer. The pages were rumpled and creased in places–it looked like a whirlwind had barreled through here and left the paper to settle in its wake.
+“I didn’t know you kept a diary, well, I learn something new about you every day.” She ruffles my hair, then pauses for a second.
 
-That’s when something caught my eye in the sea of identical white papers and black text. In the center of the room rested a single sheet of paper with a blood-red scrawl. I took a step forward. My jelly-legs threatened to collapse underneath me, but I put my hand on the wall and took another step.
+“Did you find the photos you were looking for?”
 
-I knew this page. It was page 315–the last page of my novel. 
+“Mom, you sound like you’d rather I didn’t.”
 
-I approached it upside down. Slowly, heart pounding, I reached down and picked up the paper. 
+“No, no I’m just curious.”
 
-In my hands I held the last paragraph of my story. Beneath that, I had typed the words “THE END” in all caps.
+“Yeah I did, wanna look through them at Kopp's?”
 
-The next words–slashed across the page in handwriting I didn’t recognize–were “is here.”
+Her thumb starts rubbing the stitching on the steering wheel. She reaches up and tilts the rearview mirror toward the back seat, holds it there a second, and tilts it back.
 
-THE END   
-is here
+“Mom?”
 
-I stood there, back to the wall, holding the page in trembling hands for far too long. 
+“Sorry hun, let’s just do it later when we're home, don't wanna get them covered in honey mustard do we?"
 
-I haven’t gone back to sleep. I’m not going to sleep until the sun comes up, and even then I’m not sure I can stomach it. Instead, I’m sitting here, watching YouTube. That paper is sitting next to me, face down on the end table. I’m doing everything I can to block out the thought of it, but watching videos of people eating disgusting things isn’t the distraction I need it to be.
+\---
 
-I’m waiting. I don’t know what I’m waiting for. And I don’t want to find out.
+Walking from the car in the lot I notice the line already snaking past the walled menu boards. At the entrance I have to squeeze my way past a teenage girl in a bright orange jacket, her nose practically pressed to the wall. Must be on her phone.
+
+“You okay?” Mom asks, looking right past the girl.
+
+“Yeah, I’m fine, just these kids and TikTok. It’s like they can’t spend a second without it.”
+
+She frowns a bit, confused. “Huh, well, look at the pot calling the kettle black,” she shoots a wry smile.
+
+After a few minutes in line, we each order cheeseburgers and onion rings then wind our way to a back silver seat.
+
+“Ah, honey, your uncle’s calling, I’m gonna take this outside, just look out for number 47.”
+
+“No worries, I'll hang here.”
+
+Without thinking, I pull out the journal from my bag and open it up on the table. I stare at it for a few seconds before the brimming curiosity forces me to start paging through again.
+
+Some pages have short entries, poems and the like, but I notice most are drawings.
+
+Every drawing is a room, meticulously drawn. A kitchen. A waiting room with rows of chairs. A train station. Our old living room? With the cracked vase above the decorative fireplace. Each room has people, drawn fast, ovals and lines, like he was racing to get them down before they moved. And every drawing has a red circle around one. Some are neat. Some the pen’s broken through the paper he circled them so vigorously. I page through, same thing, one drawing after another.
+
+Around page thirty, things start to get messy-
+
+**DON’T TALK TO THEM**
+
+**DON’T TALK TO THEM**
+
+**DON’T TALK TO THEM**
+
+**DON’T TALK TO THEM**
+
+written all over the pages, etched deep and black into the page above whatever's below, almost as if he's shouting through the page, denser and more erratic as I move through later drawings.
+
+*How didn't I notice this earlier?*
+
+As I’m flipping through more pages, a blue flashcard falls out, like the ones he used to help me study with.
+
+On it, a list.
+
+\~\~\~  
+*1.    Children can see them. I’ve noticed babies staring at them with me.*  
+*2.    If I don’t write the thoughts they put in my head I see them more frequently. KEEP WRITING THE POEMS.*  
+*3.    They don’t talk to you unless you stare for too long.*  
+*4.    DON’T TALK TO THEM. The closest I’ve gotten to a conversation I felt the darkness they inhabit closing in. Can’t remember how I got out, but it’s gotten worse since then.*  
+\~\~\~
+
+I flip it around,
+
+\~\~\~  
+*5.    Once they're gone, you're safe, just don't ------- (illegible, scratched out in black)*  
+*6.    The worst is the sleep paralysis, but as long as I keep looking at it it doesn’t move towards me. I don’t know what happens if it reaches me.*  
+*7.    ---------------- (illegible, scratched out in red so hard it nearly tears through the card)*  
+*8.    It always takes the form of someone else in the room, or someone on your mind. When I’m alone, it’s me.*  
+\~\~\~
+
+I read number 8 again. Then again.
+
+“Sam?”
+
+I slap the journal shut. Mom's sliding back into the booth.
+
+“What's that face? You’re white as a sheet...”
+
+“Nothing. Uh- shit! Our order.”
+
+“Ugh- honey, you stay here, I’ll go check.”
+
+I use the opportunity to slide the flashcard in my wallet and the journal back in my bag.
+
+As I watch my mom walk over to the counter, my eyes drift over to the entrance.
+
+A group of teenagers is crowded around a table by the window, laughing at something on a phone. Five of them. No, six. The sixth is standing where the window meets the wall. Her back to the group. Face to the corner.
+
+Orange jacket.
+
+*What the hell is she still doing there? We ordered like 20 minutes ago.*
+
+From this angle I can see she's not on her phone. Her arms hang straight down at her sides. Weirdo.
+
+I should look away.
+
+Her head twitches. Just a little. Then, tilts. Like she's listening to something inside the wall. She looks so out of place-
+
+“Sam.”
+
+Mom's hand is on my wrist. I jump.
+
+“What are you staring at?” She looks over at the entrance and her smile drops. “Your dad used to do that.”
+
+“Do what?”
+
+She opens her mouth, then closes it. “Let’s eat hun.”
+
+When I look back, the teenagers are still laughing. Five of them again, orange jacket nowhere to be seen.
+
+*You’re tripping Sam, let’s just hang with mom.*
+
+We finish our burgers and walk out to the car, laughing about our double dinner, promising not to tell Uncle Tommy.
+
+As we pull out of the lot, I spare a few glances back to the entrance window, and I swear I can see a hint of orange peeking out at the corner. Mom puts on a podcast and we listen in silence all the way home.
+
+\---
+
+Back home, I set up in my old room. Emptying my bag, I put the photo case on my desk and journal on the nightstand. Then I put it in the drawer. Then, I take it out of the drawer, zip it into my bag, and leave the bag out in the hallway.
+
+*This feels stupid.*
+
+I grab some pajamas from the closet, close it, and fall asleep.
+
+\~
+
+I wake up to moonlight glaring straight at me.
+
+*Man, I thought I would hear more crickets this time of night.*
+
+I hear two taps on the wall.
+
+Someone's standing in the corner.
+
+Orange jacket.
+
+I blink twice, and it’s just mom looking at the now open closet, her back to me.
+
+*Whew.* Looking for a sweater, maybe?
+
+"Mom, what are you-"
+
+She twitches. Not a shiver, a hitch, like a video skipping frames.
+
+I try to sit up.
+
+I can't move.
+
+I try to say her name, but something primal presses my voice back down my throat.
+
+She looks closer than she was just a second ago.
+
+I can't move.
+
+My eyes go to the door. When I look back, she's bigger. Closer. Eclipsing the moonlight. Still facing away.
+
+*Rule six.*
+
+I stare. Strain not to blink. My eyes start to burn.
+
+Her shoulders are shaking. Not like crying. Like laughing with no sound. Without turning around, a whisper leaves her figure
+
+“Sssssaaaaammmmmyyyyyyy”
+
+*Rule three.*
+
+She's so close I could touch her if I could move my hand.
+
+I can't-
+
+The light snaps on.
+
+Mom is in the doorway in her robe, rubbing her eyes.
+
+“Honey? You were calling for me.“
+
+I can move.
+
+I look back towards the corner. Nothing.
+
+“Sorry. Um. Could you turn the heater on? It's so cold in here.“
+
+“Of course, I'll be grabbing some water from the kitchen while I'm at it, do you want a glass?“
+
+I don't answer. I'm looking at the nightstand where I see the journal I thought I stashed, open to a blank page, with a red pen lying across it.
+
+\[Part 2 - Funeral - soon\]
