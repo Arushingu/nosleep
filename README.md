@@ -1,604 +1,202 @@
-# I was the Commanding Officer of a Special Operations Task Force. Apparently, I'd been keeping Patty company.
-[Part 1](https://www.reddit.com/r/nosleep/comments/hab3h6/i_was_the_commanding_officer_of_a_special/?utm_source=share&utm_medium=web2x)| [Part 2](https://www.reddit.com/r/nosleep/s/ZGULrTGt36)| [Part 3](https://www.reddit.com/r/nosleep/comments/hc6q4q/i_was_the_commanding_officer_of_a_special/?utm_source=share&utm_medium=web2x)| [Part 4](https://www.reddit.com/r/nosleep/s/WswvuTim99)| [Part 5](https://www.reddit.com/r/nosleep/s/YtkDH9izXk)| [Part 6](https://www.reddit.com/r/nosleep/s/L9sVvFq4F9)| [Part 7](https://www.reddit.com/r/nosleep/s/86cmAQMn9k)
+# The corner machine
+I moved into my apartment three months ago. It's a small place. One bedroom. A kitchen that's really just a counter and a stove. A bathroom with a shower that never gets hot enough. It's fine. It's mine.
 
-I stood by the window for a little while longer.
+The only problem is the laundry. There's no washer and dryer in the unit. There's no hookup. There's no space. The landlord told me there was a laundromat down the street. He said it was open twenty-four hours. He said it was clean. He said I wouldn't have any problems.
 
-"Oh, there you are, sir!"
+I should have asked what he meant by that.
 
-"Evening, Patty."
+The laundromat is called Spin City. It's on 4th Street, between a liquor store and a place that sells discount furniture. It's not much to look at. Fluorescent lights that buzz. Old machines that shake and rattle. A vending machine that sells detergent and snacks. A bulletin board covered in faded flyers.
 
-"Couldn't sleep?"
+Frank runs the place with his son. They're there during the day. They leave at six and let the customers fend for themselves overnight. The front door stays unlocked. The machines stay running. It's an honor system.
 
-"Yeah. Thought I'd get some fresh air."
+I started going on Tuesday nights. It was the only night I had free. I'd get off work around nine, grab my laundry basket, and walk the three blocks to Spin City. I'd load my clothes, sit in the plastic chair by the window, and scroll through my phone until the cycle finished. Then I'd fold everything and walk home.
 
-"Oh! Would you like some company, sir?"
+It was fine. It was normal. It was exactly what I needed.
 
-"Sure."
+Then I noticed the machine in the corner.
 
-I heard myself laugh.
+It was an old washer. White. Faded. The kind with the dial on top and the lid that lifts up. It was tucked into the back corner, next to the bathroom. It didn't have a number on it. Every other machine had a number. This one didn't.
 
-I hadn't quite appreciated how distinctive my own laughter was until I heard it coming from somewhere outside my quarters.
+I didn't think much of it at first. I figured it was broken. I figured it was out of order. I figured someone would fix it eventually.
 
-I tried to figure out where the two of them were standing, but couldn't see anyone other than Zulu. It hadn't moved.
+But every time I came in, the machine was running. The dial was turned. The water was sloshing. The light on the front panel was blinking.
 
-"Have you had dinner, sir?"
+I asked Frank about it. He looked at me for a long moment when I mentioned the corner machine.
 
-"Yeah."
-
-"That's good. I didn't see you at the cookhouse earlier."
-
-I checked my watch.
-
-2356hrs.
-
-*Right.*
-
-I closed the curtains, put the documents on my desk away and got ready for bed.
-
-The two of them were still talking when I turned the lights off at 2359hrs.
-
-I'd just got comfortable when Patty brought up the incident reports she'd brought me the previous evening.
-
-"Did you manage to go through those reports, sir?"
-
-"Yeah. Thanks for bringing them up before lunch, by the way."
-
-*It was half past five.*
-
-I'd very nearly said that out loud.
-
-"Oh, you're welcome, sir!"
-
-I stared at the ceiling.
-
-For some reason, it bothered me that she hadn't corrected him.
-
-"Did you find what you were looking for, sir?"
-
-"Not really. Had a quick look through them over lunch."
-
-*You couldn't have.*
-
-I'd got as far as sitting up in bed before I realised what I was doing.
-
-*For fuck's sake, Rick.*
-
-"Oh, that's a shame."
-
-"Yeah. Never mind."
-
-I lay back down.
-
-"Sir?"
-
-"Yeah?"
-
-"Are you aware of the time?"
-
-"Oh, shit. I'd better get back."
-
-Patty laughed.
-
-"Your lights are already off, sir."
-
-"Yeah. I turned them off before coming out."
-
-"Oh, I see!"
-
-I pulled the blanket up to my chest.
-
-"Well, goodnight, Patty."
-
-"Goodnight, sir!"
-
-I heard footsteps on the grass coming towards my window.
-
-"Sir, that's the wrong way."
-
-The footsteps stopped.
-
-"Sorry."
-
-"Your quarters are over here, sir."
-
-"Right."
-
-The footsteps grew fainter.
-
-"Would you like me to walk you back?"
-
-"No, it's alright."
-
-"Are you sure, sir?"
-
-"Yeah."
-
-I shut my eyes.
-
-"Have you been out for long, sir?"
-
-"Not very long."
-
-"Have you spoken to any of the men this evening?"
-
-"No."
-
-"Nobody at all, sir?"
-
-"No."
-
-"That's good."
-
-I turned onto my side.
-
-"Can you do any of the others, sir?"
+"That machine doesn't run," he said.
 
 "What?"
 
-"The other men."
+"It's been broken for years. I keep meaning to get rid of it. But it's heavy. It's not worth the effort."
 
-I waited for him to answer her.
+I stared at him. "It's running right now."
 
-"Yes."
+He looked toward the corner. The machine was still. The dial was turned to zero. The light was off.
 
-"Could you show me, please?"
+"It's not running," he said.
 
-"Gooooood evening, sir!"
+I didn't argue. I walked to the corner. The machine was cold. The lid was down. The dial was at zero. I opened the lid. The drum was empty. Dry.
 
-I opened my eyes.
+I went back to my chair. I finished my laundry. I walked home.
 
-That sounded exactly like Emmerson.
+That night, I found a receipt in my coat pocket. Grocery store. Dated three weeks before I moved into the apartment. I didn't remember buying anything. I didn't remember the store. I didn't remember the items. Milk. Bread. A bag of apples. Nothing unusual. Nothing I wouldn't buy.
 
-"Oh! That's quite good. Anyone else, sir?"
+I threw it away.
 
-I heard the voices of several people I didn't recognise. One of them sounded like a young boy.
+The next Tuesday, I came in. The machine was running. Water sloshing. Dial turned. Light blinking. I walked to the corner. I put my hand on the lid. It was warm. I lifted it. The drum was full of clothes.
 
-"Have you spoken to Margaret?" Patty asked.
+I stared at them. They weren't mine. They were someone else's. A blue shirt. A pair of jeans. A small towel. Nothing I recognized.
 
-"No."
+I closed the lid. I backed away. I sat down in my chair. I watched the machine. It finished its cycle. The light stopped blinking. The water drained. The lid clicked open.
 
-That was my voice again.
+Nobody came to take the clothes out.
 
-"Can you do her as well?"
+I waited. I finished my own laundry. I folded my things. I walked home.
 
-He took a little while to answer.
+The next week, the machine was running. The drum was full. Different clothes this time. A red sweater. A pair of socks. A dish towel. Nobody came to collect them.
 
-"Yes."
+I asked Frank about it again.
 
-"Go on, then!"
+"Someone keeps leaving clothes in the corner machine," I said.
 
-"I'd rather not."
+He looked at me. "Did you take anything out?"
 
-"Oh, it'll only take a second, sir."
+I stared at him. "What?"
 
-"Good morning, handsome."
+"Did you take anything out of the machine?"
 
-I sat up.
+"No. Why would I?"
 
-There wasn't a single thing wrong with the way he'd said it. Even the little emphasis Margaret tended to place on *handsome* was there.
+He didn't answer. He just looked at me. Then he turned away.
 
-"Okay! And would you mind using your own voice, sir?"
+I went home.
 
-"I'm quite comfortable with this one."
+I started taking pictures. I'd snap a photo of the machine every Tuesday. The clothes inside. The dial. The light. I kept them on my phone. I showed them to Frank. He looked at the pictures. He looked at me.
 
-He was speaking in my voice again.
+"I don't know what to tell you," he said. "That machine doesn't work."
 
-"Oh, alright."
+I showed the pictures to my neighbor. She said she'd never seen the machine before. She said she used a different laundromat. She said I should probably do the same.
 
-I could hear someone moving about outside.
+I didn't listen.
 
-"I really ought to get going."
+I started going more often. Not just Tuesdays. Wednesdays. Thursdays. I'd sit in the plastic chair and watch the corner machine. It was always running. Always full. Always different clothes. I never saw anyone put them in. I never saw anyone take them out.
 
-"Of course, sir. Just one more thing."
+I started to recognize some of them. A green jacket. A pair of work boots. A child's T-shirt with a cartoon dog on it. They appeared in the machine. They disappeared. They appeared again.
 
-"What?"
+I asked Frank if anyone had reported missing clothes. He said no. He said people lose things all the time. He said it wasn't his problem.
 
-"Could I have a look at you, please?"
+Last Tuesday, I came in. The machine was running. I walked to the corner. I lifted the lid. The drum was full of clothes. My clothes. The shirt I was wearing. The jeans I had on. The socks. Everything.
+
+I looked down at myself. I was still wearing them.
+
+I closed the lid. I backed away. I sat in my chair. I didn't do my laundry. I didn't move. I just watched the machine.
+
+It finished its cycle. The light stopped blinking. The lid clicked open.
+
+Nobody came to take the clothes out.
+
+I walked home. I didn't sleep.
+
+The next morning, I checked my closet. The shirt I'd been wearing was gone. The jeans were gone. The socks were gone. I looked everywhere. They weren't there.
+
+I went back to Spin City. Frank was there. I asked him about the machine. I asked him about the clothes. I asked him if he knew what was happening.
+
+He looked at me. His eyes were tired.
+
+"You're not the first person to ask," he said.
+
+"What do you mean?"
 
 He didn't answer.
 
-"Sir?"
+I walked to the corner. The machine was running. The dial was turned. The light was blinking. I opened the lid. The drum was full of clothes. My clothes. The ones I'd been wearing the night before. The ones that had disappeared from my closet.
 
-"Please."
+I closed the lid. I walked out of the laundromat. I didn't look back.
 
-"It'll only take a moment, sir."
+That was three weeks ago. I haven't been back to Spin City since. I've been washing my clothes in the sink. It's not ideal. It's not clean. But it's better than the alternative.
 
-"I'm sorry."
+Last night, I walked past the laundromat. I don't know why. I was just walking. I looked through the window. The corner machine was running. The light was blinking. The drum was full.
 
-"Oh! Whatever for?"
+I kept walking.
 
-"I'm sorry."
+I ran into my neighbor this morning. She was coming out of her apartment. I asked her if she'd ever used the corner machine at Spin City. She looked at me strangely.
 
-"Come a little closer, please."
+"What corner machine?" she said.
 
-I heard someone take a couple of steps.
+"The one without a number. The one that's always running."
 
-"A little closer, sir."
+She shook her head. "I've never been to Spin City. I do my laundry at home."
 
-I'd been trying to figure out what the fuck was going on outside my quarters when I heard myself speak again.
+"You don't have a washer and dryer."
 
-"Please don't."
+She frowned. "Yes I do. I've had them for years."
 
-"Don't what, sir?"
+I stared at her. "You told me you used a different laundromat."
 
-He didn't answer her.
+She looked at me. Her expression changed. Something flickered in her eyes. Confusion. Concern. Something else.
 
-"Sir?"
+"I've never spoken to you before," she said.
 
-"I'm sorry."
+She walked away.
 
-"Yes, sir. You've said that already."
+I stood in the hallway for a long time. I didn't know what to say. I didn't know what to think.
 
-Patty laughed a little.
+I went back to my apartment. I sat on the couch. I looked at my phone. The pictures were still there. The machine. The clothes. The dial. The light.
 
-"I won't come back."
+I scrolled through them. One by one. They were all the same. The corner machine. Running. Full. Waiting.
 
-"Oh?"
+Then I noticed something. Frank was in every picture. Standing in the background. Watching me. He was wearing the same clothes in every photo. The same blue shirt. The same gray pants. Even though the pictures were taken weeks apart. And in every single one, he was looking directly at me.
 
-"I promise."
+I called Frank. He answered on the second ring.
 
-I'd heard recordings of myself speaking on numerous occasions over the years.
+"Hello?"
 
-I'd never heard myself beg.
+"Frank. It's me. The guy from Spin City."
 
-"Please."
+There was a long pause.
 
-I could hear myself crying.
+"Who?"
 
-What bothered me more was that I could still hear Patty laughing.
+"The guy who's been coming in on Tuesdays. The one who asked about the corner machine."
 
-"Could you keep your voice down a little, sir?"
+Another pause.
 
-The crying stopped.
+"I don't know anyone who matches that description," he said.
 
-"The CO's trying to sleep."
+"You know me. I've been coming for months."
 
-I didn't hear anything else for the rest of the night.
+"I'm sorry," he said. "I don't."
 
-\>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+He hung up.
 
-I waited until my alarm went off before getting out of bed and opening the curtains. There was nobody outside.
+I sat on my couch for a long time. I didn't move. I didn't sleep.
 
-I'd arranged to have a word with Echo Company's OC that morning. Both Harris and Ellis had been given the rest of the previous day off by the medical officer, although neither of them had managed to get much sleep. I asked the OC to send the two of them over to my office later that morning. We went through the remaining statements before he left. Several of the men had reported hearing someone calling out to Harris prior to us withdrawing from the range.
+I went through the pictures again last night. There are more than I remember taking. Some are from Tuesdays. Some from Wednesdays. A few are dated before I moved into the apartment. I don't remember taking those. I don't remember being in the laundromat on those days.
 
-None of them could agree on whose voice it was.
+In the oldest one, I'm standing beside the machine. I'm holding a laundry basket. Behind me is Frank. I'm wearing the blue shirt. The same shade of blue Frank was wearing in every picture. The same one I found inside the machine. The same one that disappeared from my closet.
 
-I was making a note of that when someone knocked on my office door.
+I zoomed in on the basket. There was a small white towel folded over the edge. I recognized it immediately. I'd bought it when I moved into my apartment. I'd been using it every day.
 
-"Come in."
+I went to the bathroom to check. It wasn't there.
 
-"Morning, sir!"
+I returned to the photograph and checked the date. Six months earlier. I'd only bought the towel three months ago.
 
-*Oh, Christ.*
+I sent the photo to my email. I opened it on my laptop. I checked the metadata. The date was there. The time. The location. The device.
 
-"Morning, Patty."
+It was my phone.
 
-"I've got a couple of documents for your signature, sir."
+I checked the other pictures. All of them. Every single one was taken on my phone. Every single one was dated. Every single one had the location. I checked the dates twice. Then I checked the address.
 
-"Right. Put them here."
+I sat there for a while. I didn't know what to do. I'd been taking pictures on my phone for months. But I had a few printouts. I'd printed some of the older ones a few weeks ago. I'd wanted to show Frank. I'd wanted him to see what I was seeing. He'd glanced at them and handed them back. I'd kept them in a drawer. I didn't know why.
 
-She placed them on my desk.
+I got up and found them.
 
-"Did you manage to get some sleep last night?"
+I spread them out on the table. The machine. The clothes. The dial. The light. All the same. All running. All full.
 
-"Not much."
+I looked at the oldest printout. The one with the towel. The one with Frank. The one with the blue shirt.
 
-"Oh, dear."
+Then I noticed the handwriting. Not a digital caption. Not something added through the phone. Handwriting. Actual handwriting. Written on the photograph itself. In the white space at the bottom. In ink.
 
-I looked up at her.
+The handwriting looked familiar. Not similar to mine. Mine.
 
-"Patty, were you outside my quarters again last night?"
-
-"Yes, sir."
-
-"What were you doing out there?"
-
-"I was on my way back to my quarters."
-
-"At midnight?"
-
-She smiled.
-
-"Sorry, sir."
-
-I put my pen down.
-
-"Who were you talking to?"
-
-"Oh! Did you hear us?"
-
-"Yeah."
-
-"I thought it was you at first, sir."
-
-"And then?"
-
-"Well, your lights were off."
-
-I stared at her for a moment.
-
-"Patty, did you get a good look at him?"
-
-"Yes, sir."
-
-"What did he look like?"
-
-"Like you, sir!"
-
-"Exactly like me?"
-
-"Pretty much."
-
-"What happened to him?"
-
-"He left, sir."
-
-I tried recalling what I'd heard immediately after Patty had asked him to keep his voice down.
-
-I couldn't remember hearing any footsteps.
-
-"Why was he crying, Patty?"
-
-"Oh, was he keeping you up?"
-
-"That's not what I asked."
-
-"Sorry, sir."
-
-She glanced down at the documents she'd placed on my desk.
-
-"Would you like me to come back for those later?"
-
-"In a bit, Patty."
-
-"Okay!"
-
-She saluted and made her way towards the door.
-
-"Patty."
-
-"Yes, sir?"
-
-"Don't go wandering around after midnight."
-
-"I'll try not to, sir!"
-
-She smiled at me and left.
-
-I sat there for a little while before picking up my pen again.
-
-\>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
-
-Margaret turned up about half an hour later.
-
-"Good morning, handsome."
-
-"Morning, Margaret."
-
-"Oh, sweetheart. You look dreadful."
-
-"Didn't get much sleep."
-
-"What a shame."
-
-She placed the book she'd borrowed on my coffee table and took a seat.
-
-"Margaret, do you know if Zulu ever leaves the range?"
-
-"Of course."
-
-"He was outside my quarters last night."
-
-"Oh?"
-
-"Does he normally do that?"
-
-"Not ordinarily, no."
-
-I told her about the two voices I'd heard outside my quarters.
-
-"Patty was there?"
-
-"Yeah."
-
-"I see."
-
-"At least, she reckons it was her."
-
-Margaret looked at me.
-
-"Did you answer either of them, Richard?"
-
-"No."
-
-"Good."
-
-I got up and retrieved a can of Coke from the fridge for her.
-
-"Margaret, what would've happened if one of my men had shot Zulu yesterday?"
-
-"Well, there wouldn't have been anything standing between your men and the other one, would there?"
-
-I'd always assumed that particular rule existed because of what Zulu might do to someone who engaged it.
-
-It hadn't occurred to me that the rule might've been put in place for Zulu's benefit.
-
-"Would it actually hurt him?"
-
-"I'd rather you didn't find out, Richard."
-
-"Fair enough."
-
-She opened her drink.
-
-"Did Patty tell you what happened to the other one?"
-
-"Apparently, it left."
-
-"Well, that's nice."
-
-"Margaret?"
-
-"Yes?"
-
-"Have you ever heard one of those things cry?"
-
-She looked up from her drink.
-
-"Yes, Richard."
-
-I waited for her to elaborate.
-
-She didn't.
-
-There was a knock on my office door.
-
-"Come in."
-
-My adjutant informed me that the two corporals I'd requested to see had arrived.
-
-Margaret got up.
-
-"I'll leave you to it, handsome."
-
-"You don't have to go."
-
-"Oh, I've got a couple of things to attend to."
-
-She retrieved her drink and made her way towards the door.
-
-"Try to get some sleep tonight, sweetheart."
-
-"I'll try."
-
-\>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
-
-I spent some time speaking to the two corporals. Harris had been keeping quiet for most of the conversation when he asked me something.
-
-"Sir, did it really sound like me?"
-
-"Yeah."
-
-"Oh."
-
-Ellis glanced at him.
-
-"Tell him what you told me last night."
-
-"It's alright," Harris replied.
-
-I turned towards him.
-
-"What is it, corporal?"
-
-"Sir, when it was screaming yesterday, I could hear myself."
-
-"Yeah. I heard it too."
-
-"No, sir. I mean I could hear myself."
-
-I didn't quite understand what he meant.
-
-"You know when you're speaking, sir? How you can sort of hear your own voice in your head?"
-
-"Yeah."
-
-"It sounded like that."
-
-He touched his throat.
-
-"Even when I covered my ears, sir."
-
-"Have you experienced anything similar since leaving the range?"
-
-"No, sir."
-
-I made a note of it.
-
-"Sir?"
-
-"Yeah?"
-
-"Is there something wrong with me?"
-
-"I've heard something speaking in my voice as well, Harris. You're not the only one."
-
-He looked up.
-
-"Really, sir?"
-
-"Yeah."
-
-Ellis had apparently been blaming himself for waving at the man on the range. I told him I couldn't fault him for thinking it was his buddy. I arranged for the two of them to be excused from training for another day and told them to inform their platoon commander if either of them experienced anything unusual. After they'd left, I added Harris's account to the previous day's incident report.
-
-\>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
-
-I spent part of the afternoon writing up the incident outside my quarters. None of the men on duty that night had reported seeing Zulu anywhere in camp. I made a note of that before going through the conversation I'd overheard.
-
-When I got to the bit about the incident reports, I went down to the registry to check the sign-out register. Patty had drawn the folders at 1715hrs on the day I'd requested them. Her signature was beside the entry. I made a note of the time on the pad I'd brought down with me.
-
-I was halfway back up the stairs to my office before it occurred to me that I'd just gone all the way down to the registry to check whether I'd read a couple of folders over lunch.
-
-I knew perfectly well that I hadn't.
-
-*Fucking hell.*
-
-I went back to my desk and got on with the report.
-
-I was just about done when Patty knocked on my office door again.
-
-"Sir, have you had a chance to sign those documents?"
-
-"Oh, shit. Sorry, Patty."
-
-I retrieved them from the corner of my desk and went through them.
-
-"Busy day, sir?"
-
-"Something like that."
-
-She stood beside my desk whilst I signed the documents.
-
-"Did Margaret drop by today, sir?"
-
-"Yeah."
-
-"Oh!"
-
-I handed her the documents.
-
-"Thanks, sir!"
-
-She glanced at the incident report I'd been writing before making her way towards the door.
-
-"Have a good evening, sir!"
-
-"You too, Patty."
-
-\>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
-
-The next few days were quiet. I was due to go up to the rooftop at 0300hrs the following morning. I was on my way to the cookhouse that evening when I came across Emmerson. He'd been sitting on one of the benches outside my building.
-
-"Gooooood evening, sir!"
-
-I carried on walking.
-
-"I take it you'll be going up to the rooftop tomorrow morning, sir?"
-
-I could hear him walking behind me.
-
-"He's still up there, sir!"
-
-*Christ.*
-
-It'd been nearly a week.
-
-"I went up to see him yesterday, sir."
-
-I hadn't expected that. The last time Margaret had invited him up to the rooftop, he'd been quite reluctant to go.
-
-"I thought I'd better, sir."
-
-He wasn't laughing.
-
-"He's been asking about you, sir."
+Tuesday. He came back again.
