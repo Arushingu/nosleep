@@ -1,202 +1,123 @@
-# The corner machine
-I moved into my apartment three months ago. It's a small place. One bedroom. A kitchen that's really just a counter and a stove. A bathroom with a shower that never gets hot enough. It's fine. It's mine.
+# If you ever look up an old friend's obituary, don't click on it
+It had been a year since Dennis’ service. You know that ride-or-die childhood friend you had? Well, Dennis was mine. He and I were inseparable, but when we got to middle school, Dennis’ parents' divorce hit him like a freight train, and we drifted apart almost immediately.
 
-The only problem is the laundry. There's no washer and dryer in the unit. There's no hookup. There's no space. The landlord told me there was a laundromat down the street. He said it was open twenty-four hours. He said it was clean. He said I wouldn't have any problems.
+Dennis was still a good guy; we’d nod at each other in the hallways all through high school until he got expelled. I went off to school out of state, and besides the occasional Instagram post, I didn’t really think about the guy.
 
-I should have asked what he meant by that.
+That was until the drunk-driving accident and the phone call my mom relayed to me one autumn night.
 
-The laundromat is called Spin City. It's on 4th Street, between a liquor store and a place that sells discount furniture. It's not much to look at. Fluorescent lights that buzz. Old machines that shake and rattle. A vending machine that sells detergent and snacks. A bulletin board covered in faded flyers.
+“The service is Wednesday, honey, if you can make it.”
 
-Frank runs the place with his son. They're there during the day. They leave at six and let the customers fend for themselves overnight. The front door stays unlocked. The machines stay running. It's an honor system.
+“Yeah, Mom, I’ll see what I can do.” I’m not proud to admit it, but after the initial shock, apathy took hold more than anything.
 
-I started going on Tuesday nights. It was the only night I had free. I'd get off work around nine, grab my laundry basket, and walk the three blocks to Spin City. I'd load my clothes, sit in the plastic chair by the window, and scroll through my phone until the cycle finished. Then I'd fold everything and walk home.
+My girlfriend, Rita, had just moved in to start the semester, and Tuesdays were one of our favorite date nights at Miguel's for $2 tacos and $8 margaritas. You really don’t know how good you have it until you leave college. Needless to say, the 6-hour drive, a 12-hour round trip, for someone I barely even knew anymore was not top of mind.
 
-It was fine. It was normal. It was exactly what I needed.
+From what I heard, I missed a shitshow. Mom tried to talk it up, but Anthony, my confidant on Thanksgiving Eve, was more vulgar.
 
-Then I noticed the machine in the corner.
+“Dude, it was bad. Dennis’ mom and dad couldn’t keep it together, not even for the service. Rich (Dennis’ dad) was doing everything he could to show off his young piece of ass while Amy (Dennis’ mom) was still reeling from a hangover. It was good to see some of the guys, but you didn’t miss much.”
 
-It was an old washer. White. Faded. The kind with the dial on top and the lid that lifts up. It was tucked into the back corner, next to the bathroom. It didn't have a number on it. Every other machine had a number. This one didn't.
+“Honey, why don’t you check on Dennis?” Mom had suggested to Rita and me after Christmas Mass a month later, Rita making her first impression on the rest of the family, while we visited my grandpa at the cemetery. I did it begrudgingly; Dennis’ headstone was much newer than the rest, his grass just starting to sprout.
 
-I didn't think much of it at first. I figured it was broken. I figured it was out of order. I figured someone would fix it eventually.
+I didn’t think about any of it much. Rita and I eventually split, her taking the dog while she let me keep the couch. I sulked into graduation, barely getting my degree before settling a few hours closer to home, in a job I hoped was transitional at best, but the job market was abysmal.
 
-But every time I came in, the machine was running. The dial was turned. The water was sloshing. The light on the front panel was blinking.
+It was October before I knew it, a full four months post-grad, when, for some reason, that day, the 3rd, made me think of Dennis. It had been a year. I snooped on Facebook and found Dennis’ mom, Amy. She’d posted that morning: “Missing my little boy extra hard today.” His Instagram had been archived, and his contact on my phone, still sporting an email from before he and I got phones and could only text on iMessage, was all I had of him. I don’t know why, but I looked up his full name and clicked on his obituary.
 
-I asked Frank about it. He looked at me for a long moment when I mentioned the corner machine.
+It didn’t load up right away, but soon I was met with a smiling picture of Dennis at a skate park. I didn’t recognize anyone in the background; again, we didn’t run with the same crew, but I sat there reading his obituary.
 
-"That machine doesn't run," he said.
+Whoever wrote it must not have known Dennis very well. Generic was an understatement.
 
-"What?"
+After skimming over the year he graduated and what car he was driving when he T-boned the tree, the site suddenly glitched. Pop-ups took over my screen. I tried to click the Xs but they were too quick. They jumped all over my screen with just Dennis’ smiling face, the only part of the screen untouched. My computer started making the Windows error sound as other tabs I had opened closed in the browser, and for a split second I coulda sworn, maybe it was just my eyes, Dennis’ face turned ever so slightly, and he seemed to stare right at me as my computer suddenly went black.
 
-"It's been broken for years. I keep meaning to get rid of it. But it's heavy. It's not worth the effort."
+My computer took a minute to start back up, and retracing my steps revealed the website was completely gone. A Google search later, and I was down a rabbit hole about how obituary sites are commonly targeted for malware against unsuspecting elderly people. Nice. I had fallen for the same tricks as a bunch of hapless boomers. Annoyed at myself, I put Dennis out of my mind, but I made sure to download any anti-malware software I could find and concluded that whatever it was did no permanent damage to my computer.
 
-I stared at him. "It's running right now."
+The next day at work was uneventful. My boss rode my ass for some report I had forgotten to do, and Carol, the only coworker my age who just happened to also be an absolute bombshell, dropped the unfortunate detail that her boyfriend from UW wasn’t just a college fling but something really serious.
 
-He looked toward the corner. The machine was still. The dial was turned to zero. The light was off.
+After work, I made my normal slop, ground chicken and rice, and rewarded myself with some COD on my Xbox. I paused a round of Zombies to make peace with my toilet, and when I returned, I heard the peaceful tunes of Minecraft playing on the Xbox, start screen open. My first thought was some kind of intruder.
 
-"It's not running," he said.
+I scanned the entire apartment, kitchen knife in hand. Shower curtain pulled aside. Closet door yanked open. Even the pantry was checked. All clear. I ended up back in front of the TV, picking up the controller as if it were a piece of evidence. It was now split-screen with both players on Creative. I didn’t even know you could play split-screen with two players, but assumed it was some sort of Xbox glitch.
 
-I didn't argue. I walked to the corner. The machine was cold. The lid was down. The dial was at zero. I opened the lid. The drum was empty. Dry.
+Looking back, it was completely asinine to chalk it up to some sort of glitch, and part of me didn’t believe my own lie. I force-powered off my Xbox and retreated back to my bedroom, doomscrolling on my phone until it was time for bed again. I remembered the one hiding spot I’d missed and begrudgingly checked under the bed. All clear. I went to bed that night unnerved but still collected; the next night I wouldn’t be so lucky.
 
-I went back to my chair. I finished my laundry. I walked home.
+After realizing Carol would be nothing but a fantasy, I kept my distance. Bryson, probably the third-youngest person in the office after Carol and me, invited me out for Thursday Night Football, and he and I met at Buffalo Wild Wings after work. Even though he was on the younger side in the office, Bryson was still old at 28 and left me at halftime to go meet his ex-wife to pick up his son for his weekend time.
 
-That night, I found a receipt in my coat pocket. Grocery store. Dated three weeks before I moved into the apartment. I didn't remember buying anything. I didn't remember the store. I didn't remember the items. Milk. Bread. A bag of apples. Nothing unusual. Nothing I wouldn't buy.
+I finished my drink and had better luck than usual with the cute girl behind the bar. I didn’t get her number or anything, but she smiled at me longer than any of her other customers. When I got back to my apartment, I was ready to open the door and collapse on the couch when I stopped in my tracks after I heard a faint beep and humming noise on the other side of my door. I felt my pulse throbbing in my hand as I pressed it against the door. I grabbed my phone, flashlight on, as I pushed open my door to find it dark and seemingly empty. In my living room, which doubled as my TV room and office with my computer setup pushed against one wall, something beeped to life.
 
-I threw it away.
+I turned on the light and saw pieces of paper littering my floor. My printer had been busy, and when I flipped over the pages that fluttered on the floor, I felt my throat close up. It was Dennis. He was flipping off the camera in one and posing on a ski lift in another. He had his arm around a cute, shorter girl sporting a sleeve of tattoos and was shirtless and posing on a beach in another.
 
-The next Tuesday, I came in. The machine was running. Water sloshing. Dial turned. Light blinking. I walked to the corner. I put my hand on the lid. It was warm. I lifted it. The drum was full of clothes.
+I had seen these photos. They were on his archived Instagram, and my printer had printed them over and over and over again.
 
-I stared at them. They weren't mine. They were someone else's. A blue shirt. A pair of jeans. A small towel. Nothing I recognized.
+I forced my printer to shut down, gathering the pages and throwing them in the trash. The malware had clearly been more than harmless, and whoever had hacked my computer was tormenting me with my old friend’s death.
 
-I closed the lid. I backed away. I sat down in my chair. I watched the machine. It finished its cycle. The light stopped blinking. The water drained. The lid clicked open.
+Maybe it was the alcohol, but that night I cried in bed. I thought of Dennis and me, back in Cub Scouts, the same Little League team, even our plans to be world-famous YouTubers. I didn’t necessarily miss him; I didn’t even know him, but the tears fell nonetheless.
 
-Nobody came to take the clothes out.
+I was late to work the next day. Fridays were calm around the office, and after avoiding my boss’ desk and doing my best to make it look like I hadn’t just slipped in, an hour late, I made my way to the IT desk. Tyson liked to keep to himself, but if you got him talking about coding, or hardware, or whatever goes into a computer, he wouldn’t stop.
 
-I waited. I finished my own laundry. I folded my things. I walked home.
+I told Tyson about what had been going on. How I went on a shady website and my computer shut down on itself. Tyson chuckled to himself, very much under the impression my website was some sort of adult website rather than the obituary site I was afraid to mention. He asked me about switching default passwords and updating firmware, and when I pleaded ignorance, he theorized that some sort of hostile agent had taken control of my home network. He advised me to unplug my computer and printer from the socket, and he would stop over on Monday to fix it.
 
-The next week, the machine was running. The drum was full. Different clothes this time. A red sweater. A pair of socks. A dish towel. Nobody came to collect them.
+I thanked him profusely; house calls were well beyond his obligation as a coworker, and I promised to buy him lunch. He waved me off, and I went home that day at peace. Damn. I had forgotten to mention the Xbox glitch too, but figured it was all related. The sun was setting when I got home. My apartment parking lot was emptier than usual. I parked in my assigned spot, #204, and walked up the two small flights of stairs to my apartment door. I remember looking out, noticing the clouds, and assuming it would rain soon.
 
-I asked Frank about it again.
+When I opened the door, my computer screen was already on. Had I forgotten to turn it off? The room smelled musky, like something foul was inside, and I was on guard to be ambushed by the same imaginary intruder from a few days ago.
 
-"Someone keeps leaving clothes in the corner machine," I said.
+I grabbed my phone, ready to call the police, when a video started playing on my computer.
 
-He looked at me. "Did you take anything out?"
+“Hey everyone! This is D-Fox and his boy, uh, K-Crew, and welcome to our Minecraft let’s play series!”
 
-I stared at him. "What?"
+My heart stopped. We never uploaded them, or at least I know I hadn’t. Dennis must have uploaded it years ago without telling me. The screen was on YouTube, the channel a faceless amalgamation of letters and numbers for a username. The video was private, posted 13 years ago. You would think the video would be showing our characters in the game, but no. Instead, it was both me and Dennis, or at least our 9-year-old versions, side by side on the tan shag carpet in his old house, our massive laptops letting our eyes just peek out from the top.
 
-"Did you take anything out of the machine?"
+The room was dark, our faces illuminated in blue by the laptops.
 
-"No. Why would I?"
+“Today we finally defeat the Ender Dragon!” Dennis said enthusiastically. I started laughing in the video. “K-Crew’s excited...” Dennis beamed at the camera, pushing his laptop down, revealing his smile. But his mouth and teeth were too big for a 9-year-old. His mouth took up half his face, almost like it was his adult teeth already. And his smile. It was unnaturally big, uncanny. And there I was next to him, still laughing, slamming my laptop down because I couldn’t stop laughing. My face contorted. Red. Purple. I looked like I was in pain. I tried to click it off. The mouse, it wouldn’t work. I was panicking. My younger self, reaching out towards the camera, begging, beckoning, for anything, for help. I tried to pause it. Nothing. I got down on my knees, ready to unplug it, but it wasn’t right.
 
-He didn't answer. He just looked at me. Then he turned away.
+The printer, the computer, the lamp. All were already dangling, unplugged. I didn’t think. I slammed my palm against my secondary monitor, shattering it against the floor. The video stopped. I grabbed for my phone. It wasn’t in my pocket, not on the desk. I’d had it in my hand a second ago. Where?
 
-I went home.
+Ring, ring, ring.
 
-I started taking pictures. I'd snap a photo of the machine every Tuesday. The clothes inside. The dial. The light. I kept them on my phone. I showed them to Frank. He looked at the pictures. He looked at me.
+It was coming from the kitchen. Had I been in the kitchen already? I wasn’t thinking about my safety; I should have run out of my apartment, but I went for it.
 
-"I don't know what to tell you," he said. "That machine doesn't work."
+Rita.
 
-I showed the pictures to my neighbor. She said she'd never seen the machine before. She said she used a different laundromat. She said I should probably do the same.
+I hadn’t gotten around to changing her contact background, as I saw her kissing my cheek for the first time in months on my phone screen. “Rita?” I was confused.
 
-I didn't listen.
+“I don’t know what kind of sick game you’re playing, but you better stop it before I press charges.”
 
-I started going more often. Not just Tuesdays. Wednesdays. Thursdays. I'd sit in the plastic chair and watch the corner machine. It was always running. Always full. Always different clothes. I never saw anyone put them in. I never saw anyone take them out.
+“Rita, what are you talking about?”
 
-I started to recognize some of them. A green jacket. A pair of work boots. A child's T-shirt with a cartoon dog on it. They appeared in the machine. They disappeared. They appeared again.
+“Don’t do that; this is what I was scared of when we broke up,” she said between tears. “I tried to make it easy, but Becky told me you might be a psycho!”
 
-I asked Frank if anyone had reported missing clothes. He said no. He said people lose things all the time. He said it wasn't his problem.
+“Rita,” I repeated, taking a seat at my kitchen counter, “what the hell are you talking about?”
 
-Last Tuesday, I came in. The machine was running. I walked to the corner. I lifted the lid. The drum was full of clothes. My clothes. The shirt I was wearing. The jeans I had on. The socks. Everything.
+“The box,” Rita tried to compose herself, “the one sent from your hometown. Did you really think I wouldn’t know who sent it?”
 
-I looked down at myself. I was still wearing them.
+I started to panic. “Rita, I didn’t send anything; something…terrifying is happening, and I don’t want you to be involved. Did you already open it?”
 
-I closed the lid. I backed away. I sat in my chair. I didn't do my laundry. I didn't move. I just watched the machine.
+“Yeah. I don’t want pictures of you as a kid and your old jackets and socks. I--I still might have feelings, but we can’t.” I sat in stunned silence. “Pictures are weird, you in school, at the pool, you-.”
 
-It finished its cycle. The light stopped blinking. The lid clicked open.
+“Rita?”
 
-Nobody came to take the clothes out.
+Rita’s voice dropped an octave. “Why is there one of that kid’s headstones?” I nearly jumped out of my skin when I heard the faint humming and beeping of the printer in the other room. Every bone in my body told me not to see what it was, but I couldn’t stop my feet.
 
-I walked home. I didn't sleep.
+“Rita, I think I’m….we are in danger.”
 
-The next morning, I checked my closet. The shirt I'd been wearing was gone. The jeans were gone. The socks were gone. I looked everywhere. They weren't there.
+“What?” I heard a faint knocking from the other side of the phone.
 
-I went back to Spin City. Frank was there. I asked him about the machine. I asked him about the clothes. I asked him if he knew what was happening.
+“Rita, was that you?”
 
-He looked at me. His eyes were tired.
+“The door.”
 
-"You're not the first person to ask," he said.
+“Rita, don’t answer that.”
 
-"What do you mean?"
+“Why am I in danger?” she pleaded. I got to the printer, paper already on the floor.
 
-He didn't answer.
+It was a picture. She was blonde. It was grainy, so it was hard to tell, but her outfit. I knew it. Her back was to the camera. She was standing at a white door, with something I couldn’t quite make out pressed to her ear.
 
-I walked to the corner. The machine was running. The dial was turned. The light was blinking. I opened the lid. The drum was full of clothes. My clothes. The ones I'd been wearing the night before. The ones that had disappeared from my closet.
+A phone.
 
-I closed the lid. I walked out of the laundromat. I didn't look back.
+“Rita, they’re behind you!” I screamed before I heard Rita screaming in terror. Then the phone call dropped.
 
-That was three weeks ago. I haven't been back to Spin City since. I've been washing my clothes in the sink. It's not ideal. It's not clean. But it's better than the alternative.
+I didn’t even know which police to call. I settled on a wellness check where Rita lived, and an hour later, when Rita was reported missing, I’m sure I was the prime suspect in her disappearance.
 
-Last night, I walked past the laundromat. I don't know why. I was just walking. I looked through the window. The corner machine was running. The light was blinking. The drum was full.
+The police said the local force should be here any minute to take me in for questioning and, God willing, protect me from whatever is going on.
 
-I kept walking.
+But that was 16 hours ago, and I haven’t heard from them since. The sun still hasn’t finished setting. For the first fourteen hours, I sat in silence, kitchen knife at the ready, every piece of technology in my house smashed to pieces, besides this phone I’m writing to you on now, waiting to be whisked away by the police, yes, to certain arrest, but also to safety.
 
-I ran into my neighbor this morning. She was coming out of her apartment. I asked her if she'd ever used the corner machine at Spin City. She looked at me strangely.
+It’s been too long. I know now they are not coming. For the last 2 hours, all I can hear is my tortured laughing from the other side of the front door, as whatever is making it seems to be getting closer and [closer](https://www.reddit.com/r/ZJcortez/).
 
-"What corner machine?" she said.
-
-"The one without a number. The one that's always running."
-
-She shook her head. "I've never been to Spin City. I do my laundry at home."
-
-"You don't have a washer and dryer."
-
-She frowned. "Yes I do. I've had them for years."
-
-I stared at her. "You told me you used a different laundromat."
-
-She looked at me. Her expression changed. Something flickered in her eyes. Confusion. Concern. Something else.
-
-"I've never spoken to you before," she said.
-
-She walked away.
-
-I stood in the hallway for a long time. I didn't know what to say. I didn't know what to think.
-
-I went back to my apartment. I sat on the couch. I looked at my phone. The pictures were still there. The machine. The clothes. The dial. The light.
-
-I scrolled through them. One by one. They were all the same. The corner machine. Running. Full. Waiting.
-
-Then I noticed something. Frank was in every picture. Standing in the background. Watching me. He was wearing the same clothes in every photo. The same blue shirt. The same gray pants. Even though the pictures were taken weeks apart. And in every single one, he was looking directly at me.
-
-I called Frank. He answered on the second ring.
-
-"Hello?"
-
-"Frank. It's me. The guy from Spin City."
-
-There was a long pause.
-
-"Who?"
-
-"The guy who's been coming in on Tuesdays. The one who asked about the corner machine."
-
-Another pause.
-
-"I don't know anyone who matches that description," he said.
-
-"You know me. I've been coming for months."
-
-"I'm sorry," he said. "I don't."
-
-He hung up.
-
-I sat on my couch for a long time. I didn't move. I didn't sleep.
-
-I went through the pictures again last night. There are more than I remember taking. Some are from Tuesdays. Some from Wednesdays. A few are dated before I moved into the apartment. I don't remember taking those. I don't remember being in the laundromat on those days.
-
-In the oldest one, I'm standing beside the machine. I'm holding a laundry basket. Behind me is Frank. I'm wearing the blue shirt. The same shade of blue Frank was wearing in every picture. The same one I found inside the machine. The same one that disappeared from my closet.
-
-I zoomed in on the basket. There was a small white towel folded over the edge. I recognized it immediately. I'd bought it when I moved into my apartment. I'd been using it every day.
-
-I went to the bathroom to check. It wasn't there.
-
-I returned to the photograph and checked the date. Six months earlier. I'd only bought the towel three months ago.
-
-I sent the photo to my email. I opened it on my laptop. I checked the metadata. The date was there. The time. The location. The device.
-
-It was my phone.
-
-I checked the other pictures. All of them. Every single one was taken on my phone. Every single one was dated. Every single one had the location. I checked the dates twice. Then I checked the address.
-
-I sat there for a while. I didn't know what to do. I'd been taking pictures on my phone for months. But I had a few printouts. I'd printed some of the older ones a few weeks ago. I'd wanted to show Frank. I'd wanted him to see what I was seeing. He'd glanced at them and handed them back. I'd kept them in a drawer. I didn't know why.
-
-I got up and found them.
-
-I spread them out on the table. The machine. The clothes. The dial. The light. All the same. All running. All full.
-
-I looked at the oldest printout. The one with the towel. The one with Frank. The one with the blue shirt.
-
-Then I noticed the handwriting. Not a digital caption. Not something added through the phone. Handwriting. Actual handwriting. Written on the photograph itself. In the white space at the bottom. In ink.
-
-The handwriting looked familiar. Not similar to mine. Mine.
-
-Tuesday. He came back again.
