@@ -1,123 +1,56 @@
-# If you ever look up an old friend's obituary, don't click on it
-It had been a year since Dennis’ service. You know that ride-or-die childhood friend you had? Well, Dennis was mine. He and I were inseparable, but when we got to middle school, Dennis’ parents' divorce hit him like a freight train, and we drifted apart almost immediately.
+# Our friend was invited to the upper floors.
+I don't know how to explain any of this without making it sound ridiculous, so I'm going to start with the parts that were normal. I'm writing this from a guest room I'm not allowed to leave without permission. The Wi-Fi here is better than it ever was in our apartment, which is the only reason I can post this at all.
 
-Dennis was still a good guy; we’d nod at each other in the hallways all through high school until he got expelled. I went off to school out of state, and besides the occasional Instagram post, I didn’t really think about the guy.
+My three friends and I shared a place in the city. We weren't particularly adventurous people. We had jobs, places to be, people to meet, and the usual problems that come with being young adults sharing a living space. Mira lived two floors down from us. She was part of our little group, although she was probably the most reserved among us, and we'd known her for a few years.
 
-That was until the drunk-driving accident and the phone call my mom relayed to me one autumn night.
+One evening, she told us that someone had invited her to visit. She showed us the card. It was heavy, cream-coloured and completely blank except for an address in the old part of the city and one line printed underneath: "Upper residence. Your visit has been approved." We laughed at first, because we assumed she was joking. When we asked who had sent it, she wouldn't tell us much. She just said it was an opportunity she couldn't refuse. We asked when she'd be back, and she smiled before saying she didn't know. Then she left.
 
-“The service is Wednesday, honey, if you can make it.”
+We didn't hear from her again. At first, we assumed she was busy, but a few days passed, followed by a week, and eventually we started getting worried. Her apartment was empty, her phone didn't work, and nobody seemed to know where she'd gone. We called the number we found on the back of the card, which none of us had noticed at first. A woman answered and told us that Mira's visit had been approved and that everything was fine. That was it. Everything was fine. Then she hung up, and the number never connected again. We went to the police, who took a report and clearly didn't think much of it. After a few more days of getting nowhere, the four of us decided to go to the address ourselves. In hindsight, that was probably the stupidest decision we ever made, but we were young, and one of our closest friends had disappeared. We weren't going to sit around waiting for someone to tell us she was fine.
 
-“Yeah, Mom, I’ll see what I can do.” I’m not proud to admit it, but after the initial shock, apathy took hold more than anything.
+The address was an apartment block I must have walked past a hundred times without noticing. Twelve storeys, grey concrete, a lobby with mailboxes and a dead plant. Nothing about it was strange except the elevator. The panel had buttons from one to twelve, and above them, a column of unlabelled buttons that ran almost to the ceiling. One of my friends pressed the top one. Nothing happened. Then he pressed the one just above twelve, and the doors closed.
 
-My girlfriend, Rita, had just moved in to start the semester, and Tuesdays were one of our favorite date nights at Miguel's for $2 tacos and $8 margaritas. You really don’t know how good you have it until you leave college. Needless to say, the 6-hour drive, a 12-hour round trip, for someone I barely even knew anymore was not top of mind.
+The elevator went up for far longer than it should have. When the doors opened, we weren't on the thirteenth floor of anything. We were looking out at a street. There were apartment complexes, shops and roads, and people going about their lives, but there were trees everywhere. Enormous trees grew through old buildings, their roots breaking through concrete and their vines covering abandoned structures. There was a sky above it. Not a ceiling. A sky.
 
-From what I heard, I missed a shitshow. Mom tried to talk it up, but Anthony, my confidant on Thanksgiving Eve, was more vulgar.
+We stood there for a long time. A woman walking past glanced at us, then at the elevator, and kept going as if people stepped out of it all the time. Later, we learned that the people who lived there called the place the Tower, although I'm not sure that was its actual name. It stretched so far upwards that nobody had ever seen its roof. The building we'd walked into was, as far as I can tell, just one of the doors at the bottom of it.
 
-“Dude, it was bad. Dennis’ mom and dad couldn’t keep it together, not even for the service. Rich (Dennis’ dad) was doing everything he could to show off his young piece of ass while Amy (Dennis’ mom) was still reeling from a hangover. It was good to see some of the guys, but you didn’t miss much.”
+The strange thing about the Tower was that every floor had its own environment. I don't mean different decorations or architecture; I mean entirely different ecosystems. The people we spoke to on that first floor told us that some floors had forests that stretched beyond the horizon, while others had enormous bodies of water, strange vegetation and creatures that looked like something out of a biology textbook written by someone who had never seen Earth. Even the skies were different. Some floors had perfectly ordinary blue skies, others had permanent sunsets, and one floor supposedly had three moons, although I never saw it myself. Nobody knew how many floors existed, and nobody seemed particularly interested in finding out.
 
-“Honey, why don’t you check on Dennis?” Mom had suggested to Rita and me after Christmas Mass a month later, Rita making her first impression on the rest of the family, while we visited my grandpa at the cemetery. I did it begrudgingly; Dennis’ headstone was much newer than the rest, his grass just starting to sprout.
+There were elevators everywhere, and they told us that not every floor was safe. There were stories about people getting into elevators and never coming back. Others returned with injuries, strange illnesses or stories so unbelievable that nobody took them seriously. Most people simply stayed where they lived. The wealthier populations occupied the higher floors, where they had better infrastructure, better facilities and, apparently, considerably more knowledge about the Tower. They rarely interacted with anyone from below. When we showed a man Mira's card, he looked at the words "upper residence" and told us, very politely, to go home.
 
-I didn’t think about any of it much. Rita and I eventually split, her taking the dog while she let me keep the couch. I sulked into graduation, barely getting my degree before settling a few hours closer to home, in a job I hoped was transitional at best, but the job market was abysmal.
+We didn't. We found an elevator that could take us considerably higher. The first few floors were uneventful. We passed through what looked like an industrial district, then a residential area with architecture unlike anything we'd seen before. Eventually, the elevator opened into a forest, and I remember stepping out and just standing there. The trees were enormous, their trunks wider than houses, and their branches disappeared into a sky that looked almost purple. There was a faint smell of rain, and we could hear something moving in the distance. We decided not to stay and continued upwards.
 
-It was October before I knew it, a full four months post-grad, when, for some reason, that day, the 3rd, made me think of Dennis. It had been a year. I snooped on Facebook and found Dennis’ mom, Amy. She’d posted that morning: “Missing my little boy extra hard today.” His Instagram had been archived, and his contact on my phone, still sporting an email from before he and I got phones and could only text on iMessage, was all I had of him. I don’t know why, but I looked up his full name and clicked on his obituary.
+I don't remember the exact number of floors we visited. There were too many, and eventually the floor indicators stopped making much sense. Some elevators had buttons that weren't labelled with numbers, while others had no buttons at all, just a small screen that displayed a destination after the doors closed. We began to realise that the Tower was considerably larger than we'd imagined, and we were nowhere near the top. The first real problem started when we entered a floor that appeared to be abandoned. There were buildings, roads and what looked like an old shopping district, but there wasn't a single person around. The vegetation was strange, too. It wasn't like the overgrown streets on the first floor we'd seen. Thin, pale tendrils covered the walls and ceilings, almost like roots, and they seemed to grow in places where there shouldn't have been enough light or moisture to sustain anything.
 
-It didn’t load up right away, but soon I was met with a smiling picture of Dennis at a skate park. I didn’t recognize anyone in the background; again, we didn’t run with the same crew, but I sat there reading his obituary.
+One of my friends suggested we turn back, but before anyone could respond, we heard a metallic scraping sound coming from somewhere above us. Three slow scrapes, a pause, then three more. At first, I thought it was a person crawling through the ventilation ducts. Then I saw the ceiling bend slightly beneath its weight. Whatever it was, it was large, and it was moving towards us. We started walking faster, but the scraping followed us. When we reached the elevator, the doors wouldn't open. We pressed the button repeatedly, but nothing happened. Then something slammed against the inside of the ventilation shaft, and one of my friends shouted that we needed to run.
 
-Whoever wrote it must not have known Dennis very well. Generic was an understatement.
+We ran through the corridors, looking for another elevator, and I remember the sound of metal tearing behind us. When I looked over my shoulder, I saw something emerge from a ventilation opening. I can't adequately describe it. It had too many limbs, and they didn't seem to bend in the right directions. Its body was pale and narrow, almost skeletal, with a head that seemed too small for its size. It moved incredibly quickly, and whatever noise it made sounded like metal being dragged across concrete. We eventually found a maintenance entrance and climbed inside. The passage was narrow, dark and filled with cables, but at least it gave us somewhere to hide. We crawled for what felt like an eternity, listening to the thing move outside and scrape along the walls. One of my friends was breathing so heavily that I thought he was going to pass out.
 
-After skimming over the year he graduated and what car he was driving when he T-boned the tree, the site suddenly glitched. Pop-ups took over my screen. I tried to click the Xs but they were too quick. They jumped all over my screen with just Dennis’ smiling face, the only part of the screen untouched. My computer started making the Windows error sound as other tabs I had opened closed in the browser, and for a split second I coulda sworn, maybe it was just my eyes, Dennis’ face turned ever so slightly, and he seemed to stare right at me as my computer suddenly went black.
+At one point, the creature stopped directly above us. I could see its limbs through a gap in the ventilation grille, barely moving as it seemed to listen. It stayed there for several seconds before finally moving away. We didn't move until the sound had completely disappeared. Eventually, we reached another elevator shaft and managed to get inside a functioning lift. Nobody spoke for a while. We were terrified, exhausted and completely lost, but we were also closer to the destination. We knew because the elevators had started behaving differently. The floors were cleaner, the architecture was more elaborate, and the people we occasionally encountered wore clothes that looked impossibly expensive. Nobody seemed surprised to see us. They just looked at us with mild curiosity, as if four exhausted men climbing out of a maintenance elevator wasn't particularly unusual.
 
-My computer took a minute to start back up, and retracing my steps revealed the website was completely gone. A Google search later, and I was down a rabbit hole about how obituary sites are commonly targeted for malware against unsuspecting elderly people. Nice. I had fallen for the same tricks as a bunch of hapless boomers. Annoyed at myself, I put Dennis out of my mind, but I made sure to download any anti-malware software I could find and concluded that whatever it was did no permanent damage to my computer.
+Then we reached a floor that was unlike anything we'd seen before. There were no forests, no abandoned buildings and no strange creatures wandering around. Everything was immaculate. The streets were enormous, the buildings impossibly tall, and the sky was a brilliant shade of blue. There were gardens, fountains and structures made from materials I couldn't identify. It felt like an entirely different world, almost as though we'd stepped into a place that had been designed to exist independently of everything below it. We asked someone where we could find the residential estate associated with Mira's invitation. The man glanced at the woman beside him before asking who we were. We explained that we were friends of someone who had recently arrived from below. He didn't ask any more questions. He simply pointed us towards a building at the end of the street.
 
-The next day at work was uneventful. My boss rode my ass for some report I had forgotten to do, and Carol, the only coworker my age who just happened to also be an absolute bombshell, dropped the unfortunate detail that her boyfriend from UW wasn’t just a college fling but something really serious.
+It was an apartment building, technically, although calling it that felt wrong. It was taller than anything back in our city, and the lobby alone was bigger than our entire apartment. We walked through its entrance and were immediately stopped by security. We explained ourselves again, but this time something changed. One of the guards recognised Mira's name. He looked at us for a moment before speaking into a small communication device, and a few minutes later someone came to escort us upstairs. A private elevator took us to the top of the building and opened directly into an apartment that took up the entire floor. We were led past enormous paintings and rooms that looked like they belonged in a museum, and into a living room with windows that filled an entire wall. And there she was. Mira was standing beside a woman who looked human, at least at first glance. She was tall and dressed simply in white, in the kind of plain, expensive clothes that made everything we were wearing look like rags. The guards who had escorted us stopped at the door and wouldn't come any further. None of them looked at her directly.
 
-After work, I made my normal slop, ground chicken and rice, and rewarded myself with some COD on my Xbox. I paused a round of Zombies to make peace with my toilet, and when I returned, I heard the peaceful tunes of Minecraft playing on the Xbox, start screen open. My first thought was some kind of intruder.
+Mira looked at us, and for a moment she seemed genuinely surprised. Then she smiled. We started asking questions immediately. Where had she been? Why hadn't she contacted us? Why had nobody told us where she was? She tried to answer, but the woman beside her raised a hand, and everyone went quiet. She looked directly at us and asked, "These are the friends you told me about?" Mira nodded. The woman smiled, although it wasn't a particularly warm smile, before saying, "How wonderful. I was beginning to think you wouldn't come." We didn't know what to say. One of my friends eventually asked who she was, and Mira looked at us before saying, "This is my mother."
 
-I scanned the entire apartment, kitchen knife in hand. Shower curtain pulled aside. Closet door yanked open. Even the pantry was checked. All clear. I ended up back in front of the TV, picking up the controller as if it were a piece of evidence. It was now split-screen with both players on Creative. I didn’t even know you could play split-screen with two players, but assumed it was some sort of Xbox glitch.
+Nobody spoke. In all the time we'd known Mira, she had never once mentioned her family. We'd always assumed there wasn't one, and none of us had ever thought to ask. The woman approached us and looked at each of us individually, as though inspecting something she'd ordered. Then she said, "You've travelled quite far. I hope the journey wasn't too unpleasant." I wanted to ask her why Mira had been living so far below. I wanted to ask why she hadn't told us who she was. I wanted to ask what that thing in the ventilation system had been. Instead, I asked the only question that seemed important at the time.
 
-Looking back, it was completely asinine to chalk it up to some sort of glitch, and part of me didn’t believe my own lie. I force-powered off my Xbox and retreated back to my bedroom, doomscrolling on my phone until it was time for bed again. I remembered the one hiding spot I’d missed and begrudgingly checked under the bed. All clear. I went to bed that night unnerved but still collected; the next night I wouldn’t be so lucky.
+"Why didn't she come back?"
 
-After realizing Carol would be nothing but a fantasy, I kept my distance. Bryson, probably the third-youngest person in the office after Carol and me, invited me out for Thursday Night Football, and he and I met at Buffalo Wild Wings after work. Even though he was on the younger side in the office, Bryson was still old at 28 and left me at halftime to go meet his ex-wife to pick up his son for his weekend time.
+Her mother looked at Mira, and for the first time since we'd arrived, her expression changed. It wasn't anger or sadness. It was something closer to disappointment. "Because," she said, "there is something you don't understand about the place you call home." She walked towards one of the enormous windows, beyond which I could see the city stretching into the distance. Then, far above us, I noticed something. Another floor. Not a ceiling, not clouds, but another world suspended above ours. She continued, explaining that the few people from our side who ever found their way in always assumed the same thing: that the Tower was something separate, a strange place hidden behind a few elevators in a few old buildings, and that our lives down there had nothing to do with it. She turned towards us and said, "That is not entirely true."
 
-I finished my drink and had better luck than usual with the cute girl behind the bar. I didn’t get her number or anything, but she smiled at me longer than any of her other customers. When I got back to my apartment, I was ready to open the door and collapse on the couch when I stopped in my tracks after I heard a faint beep and humming noise on the other side of my door. I felt my pulse throbbing in my hand as I pressed it against the door. I grabbed my phone, flashlight on, as I pushed open my door to find it dark and seemingly empty. In my living room, which doubled as my TV room and office with my computer setup pushed against one wall, something beeped to life.
+One of my friends asked what she meant, but Mira's mother didn't answer immediately. Instead, she looked at Mira and said, "Tell them." Mira looked at us, and I swear, for the first time since we'd known her, she looked frightened.
 
-I turned on the light and saw pieces of paper littering my floor. My printer had been busy, and when I flipped over the pages that fluttered on the floor, I felt my throat close up. It was Dennis. He was flipping off the camera in one and posing on a ski lift in another. He had his arm around a cute, shorter girl sporting a sleeve of tattoos and was shirtless and posing on a beach in another.
+"Every floor holds up the one above it," she said quietly. "Not the building. The people. The bottom one is yours. Your city. Your street. Our old building. All of it holds this up. Every generation, someone from up here is sent down to live with you, to find out who down there would come looking for them." She swallowed. "The invitation was never for me. It was for whoever followed it."
 
-I had seen these photos. They were on his archived Instagram, and my printer had printed them over and over and over again.
+"You shouldn't have come looking for me," she said.
 
-I forced my printer to shut down, gathering the pages and throwing them in the trash. The malware had clearly been more than harmless, and whoever had hacked my computer was tormenting me with my old friend’s death.
+I remember feeling a chill run down my spine, not because of the creature we'd encountered or because of her mother, but because of the way Mira said it. Our journey hadn't been a rescue mission at all. We'd walked into something that had been waiting for us.
 
-Maybe it was the alcohol, but that night I cried in bed. I thought of Dennis and me, back in Cub Scouts, the same Little League team, even our plans to be world-famous YouTubers. I didn’t necessarily miss him; I didn’t even know him, but the tears fell nonetheless.
+Her mother smiled again. "Well, now that you're here, I suppose there's no point sending you back." I looked towards the entrance. The guards were still standing there, and none of them had moved. Then I noticed something on the wall behind her. It was a map showing the floors of the Tower. There were hundreds of them, perhaps thousands, and at the very top was a section that had been deliberately left blank. I asked what was there. She followed my gaze and remained silent for a moment before replying, "Something even I have never seen."
 
-I was late to work the next day. Fridays were calm around the office, and after avoiding my boss’ desk and doing my best to make it look like I hadn’t just slipped in, an hour late, I made my way to the IT desk. Tyson liked to keep to himself, but if you got him talking about coding, or hardware, or whatever goes into a computer, he wouldn’t stop.
+That was the last conversation we had before being given rooms in the building. We were told that we were guests, that we were safe, and that we were free to explore the floor. There was only one instruction: we were not to use the elevators without permission. When I asked why, the guard escorting us simply said, "Because some floors know when you've arrived."
 
-I told Tyson about what had been going on. How I went on a shady website and my computer shut down on itself. Tyson chuckled to himself, very much under the impression my website was some sort of adult website rather than the obituary site I was afraid to mention. He asked me about switching default passwords and updating firmware, and when I pleaded ignorance, he theorized that some sort of hostile agent had taken control of my home network. He advised me to unplug my computer and printer from the socket, and he would stop over on Monday to fix it.
+I haven't slept properly since. I still haven't found out what happened to the thing that chased us, and I don't know what Mira's mother means to do with us. But last night, while I was lying in bed, I heard something scraping inside the ventilation system. Three slow scrapes, a pause, then three more. I tried convincing myself that it was just the building settling, or some maintenance worker moving through the ducts.
 
-I thanked him profusely; house calls were well beyond his obligation as a coworker, and I promised to buy him lunch. He waved me off, and I went home that day at peace. Damn. I had forgotten to mention the Xbox glitch too, but figured it was all related. The sun was setting when I got home. My apartment parking lot was emptier than usual. I parked in my assigned spot, #204, and walked up the two small flights of stairs to my apartment door. I remember looking out, noticing the clouds, and assuming it would rain soon.
-
-When I opened the door, my computer screen was already on. Had I forgotten to turn it off? The room smelled musky, like something foul was inside, and I was on guard to be ambushed by the same imaginary intruder from a few days ago.
-
-I grabbed my phone, ready to call the police, when a video started playing on my computer.
-
-“Hey everyone! This is D-Fox and his boy, uh, K-Crew, and welcome to our Minecraft let’s play series!”
-
-My heart stopped. We never uploaded them, or at least I know I hadn’t. Dennis must have uploaded it years ago without telling me. The screen was on YouTube, the channel a faceless amalgamation of letters and numbers for a username. The video was private, posted 13 years ago. You would think the video would be showing our characters in the game, but no. Instead, it was both me and Dennis, or at least our 9-year-old versions, side by side on the tan shag carpet in his old house, our massive laptops letting our eyes just peek out from the top.
-
-The room was dark, our faces illuminated in blue by the laptops.
-
-“Today we finally defeat the Ender Dragon!” Dennis said enthusiastically. I started laughing in the video. “K-Crew’s excited...” Dennis beamed at the camera, pushing his laptop down, revealing his smile. But his mouth and teeth were too big for a 9-year-old. His mouth took up half his face, almost like it was his adult teeth already. And his smile. It was unnaturally big, uncanny. And there I was next to him, still laughing, slamming my laptop down because I couldn’t stop laughing. My face contorted. Red. Purple. I looked like I was in pain. I tried to click it off. The mouse, it wouldn’t work. I was panicking. My younger self, reaching out towards the camera, begging, beckoning, for anything, for help. I tried to pause it. Nothing. I got down on my knees, ready to unplug it, but it wasn’t right.
-
-The printer, the computer, the lamp. All were already dangling, unplugged. I didn’t think. I slammed my palm against my secondary monitor, shattering it against the floor. The video stopped. I grabbed for my phone. It wasn’t in my pocket, not on the desk. I’d had it in my hand a second ago. Where?
-
-Ring, ring, ring.
-
-It was coming from the kitchen. Had I been in the kitchen already? I wasn’t thinking about my safety; I should have run out of my apartment, but I went for it.
-
-Rita.
-
-I hadn’t gotten around to changing her contact background, as I saw her kissing my cheek for the first time in months on my phone screen. “Rita?” I was confused.
-
-“I don’t know what kind of sick game you’re playing, but you better stop it before I press charges.”
-
-“Rita, what are you talking about?”
-
-“Don’t do that; this is what I was scared of when we broke up,” she said between tears. “I tried to make it easy, but Becky told me you might be a psycho!”
-
-“Rita,” I repeated, taking a seat at my kitchen counter, “what the hell are you talking about?”
-
-“The box,” Rita tried to compose herself, “the one sent from your hometown. Did you really think I wouldn’t know who sent it?”
-
-I started to panic. “Rita, I didn’t send anything; something…terrifying is happening, and I don’t want you to be involved. Did you already open it?”
-
-“Yeah. I don’t want pictures of you as a kid and your old jackets and socks. I--I still might have feelings, but we can’t.” I sat in stunned silence. “Pictures are weird, you in school, at the pool, you-.”
-
-“Rita?”
-
-Rita’s voice dropped an octave. “Why is there one of that kid’s headstones?” I nearly jumped out of my skin when I heard the faint humming and beeping of the printer in the other room. Every bone in my body told me not to see what it was, but I couldn’t stop my feet.
-
-“Rita, I think I’m….we are in danger.”
-
-“What?” I heard a faint knocking from the other side of the phone.
-
-“Rita, was that you?”
-
-“The door.”
-
-“Rita, don’t answer that.”
-
-“Why am I in danger?” she pleaded. I got to the printer, paper already on the floor.
-
-It was a picture. She was blonde. It was grainy, so it was hard to tell, but her outfit. I knew it. Her back was to the camera. She was standing at a white door, with something I couldn’t quite make out pressed to her ear.
-
-A phone.
-
-“Rita, they’re behind you!” I screamed before I heard Rita screaming in terror. Then the phone call dropped.
-
-I didn’t even know which police to call. I settled on a wellness check where Rita lived, and an hour later, when Rita was reported missing, I’m sure I was the prime suspect in her disappearance.
-
-The police said the local force should be here any minute to take me in for questioning and, God willing, protect me from whatever is going on.
-
-But that was 16 hours ago, and I haven’t heard from them since. The sun still hasn’t finished setting. For the first fourteen hours, I sat in silence, kitchen knife at the ready, every piece of technology in my house smashed to pieces, besides this phone I’m writing to you on now, waiting to be whisked away by the police, yes, to certain arrest, but also to safety.
-
-It’s been too long. I know now they are not coming. For the last 2 hours, all I can hear is my tortured laughing from the other side of the front door, as whatever is making it seems to be getting closer and [closer](https://www.reddit.com/r/ZJcortez/).
-
+This morning, there were thin, pale tendrils growing out from the edges of the vent above my bed.
