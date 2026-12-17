@@ -1,56 +1,258 @@
-# Our friend was invited to the upper floors.
-I don't know how to explain any of this without making it sound ridiculous, so I'm going to start with the parts that were normal. I'm writing this from a guest room I'm not allowed to leave without permission. The Wi-Fi here is better than it ever was in our apartment, which is the only reason I can post this at all.
+# I Work at a Lighthouse. Not Everything We Signal at Sea Is a Ship.
+Ever since my dad left me the lighthouse, I’ve been burdened with doing half as good a job as he did, while putting in twice the work. He was a quiet man, earnest. He tried to do what’s best for his family and what’s best for the lighthouse.
 
-My three friends and I shared a place in the city. We weren't particularly adventurous people. We had jobs, places to be, people to meet, and the usual problems that come with being young adults sharing a living space. Mira lived two floors down from us. She was part of our little group, although she was probably the most reserved among us, and we'd known her for a few years.
+When I was a child, he would teach me the inner workings of the lighthouse. Where you store the oil, where to point the light at sea and when not to do it.
 
-One evening, she told us that someone had invited her to visit. She showed us the card. It was heavy, cream-coloured and completely blank except for an address in the old part of the city and one line printed underneath: "Upper residence. Your visit has been approved." We laughed at first, because we assumed she was joking. When we asked who had sent it, she wouldn't tell us much. She just said it was an opportunity she couldn't refuse. We asked when she'd be back, and she smiled before saying she didn't know. Then she left.
+Unlike other lighthouse keepers, our job here is sacred. At least that’s what my father used to say.
 
-We didn't hear from her again. At first, we assumed she was busy, but a few days passed, followed by a week, and eventually we started getting worried. Her apartment was empty, her phone didn't work, and nobody seemed to know where she'd gone. We called the number we found on the back of the card, which none of us had noticed at first. A woman answered and told us that Mira's visit had been approved and that everything was fine. That was it. Everything was fine. Then she hung up, and the number never connected again. We went to the police, who took a report and clearly didn't think much of it. After a few more days of getting nowhere, the four of us decided to go to the address ourselves. In hindsight, that was probably the stupidest decision we ever made, but we were young, and one of our closest friends had disappeared. We weren't going to sit around waiting for someone to tell us she was fine.
+As the foggy mist permeates the sea, our guiding light will shine the way.
 
-The address was an apartment block I must have walked past a hundred times without noticing. Twelve storeys, grey concrete, a lobby with mailboxes and a dead plant. Nothing about it was strange except the elevator. The panel had buttons from one to twelve, and above them, a column of unlabelled buttons that ran almost to the ceiling. One of my friends pressed the top one. Nothing happened. Then he pressed the one just above twelve, and the doors closed.
+That’s what he used to say, more or less. He thought highly of this job and with good reason. You see we don’t just signal ships to reach land safely.
 
-The elevator went up for far longer than it should have. When the doors opened, we weren't on the thirteenth floor of anything. We were looking out at a street. There were apartment complexes, shops and roads, and people going about their lives, but there were trees everywhere. Enormous trees grew through old buildings, their roots breaking through concrete and their vines covering abandoned structures. There was a sky above it. Not a ceiling. A sky.
+We signal other… things. Things that shouldn’t be. Beings that the sea casts away.
 
-We stood there for a long time. A woman walking past glanced at us, then at the elevator, and kept going as if people stepped out of it all the time. Later, we learned that the people who lived there called the place the Tower, although I'm not sure that was its actual name. It stretched so far upwards that nobody had ever seen its roof. The building we'd walked into was, as far as I can tell, just one of the doors at the bottom of it.
+I was just a boy when I first started seeing what my dad did. His hands red and rough, skin brittle from working all day. I should have suspected something. How can you work near the sea and have your hands so dry?
 
-The strange thing about the Tower was that every floor had its own environment. I don't mean different decorations or architecture; I mean entirely different ecosystems. The people we spoke to on that first floor told us that some floors had forests that stretched beyond the horizon, while others had enormous bodies of water, strange vegetation and creatures that looked like something out of a biology textbook written by someone who had never seen Earth. Even the skies were different. Some floors had perfectly ordinary blue skies, others had permanent sunsets, and one floor supposedly had three moons, although I never saw it myself. Nobody knew how many floors existed, and nobody seemed particularly interested in finding out.
+He would take the oil and put it on the shining light. Cradling it like it was an infant. He would hold it when it was raining and sing it songs to calm it down when there was thunder.
 
-There were elevators everywhere, and they told us that not every floor was safe. There were stories about people getting into elevators and never coming back. Others returned with injuries, strange illnesses or stories so unbelievable that nobody took them seriously. Most people simply stayed where they lived. The wealthier populations occupied the higher floors, where they had better infrastructure, better facilities and, apparently, considerably more knowledge about the Tower. They rarely interacted with anyone from below. When we showed a man Mira's card, he looked at the words "upper residence" and told us, very politely, to go home.
+I used to disregard that as the whimsical consequences of a man afflicted by loneliness. Alternatively, it could be the start of a mental illness.
 
-We didn't. We found an elevator that could take us considerably higher. The first few floors were uneventful. We passed through what looked like an industrial district, then a residential area with architecture unlike anything we'd seen before. Eventually, the elevator opened into a forest, and I remember stepping out and just standing there. The trees were enormous, their trunks wider than houses, and their branches disappeared into a sky that looked almost purple. There was a faint smell of rain, and we could hear something moving in the distance. We decided not to stay and continued upwards.
+But my father diligently and regularly treated the light like it was his second son. I guess I could have been jealous, but the light did feel special to me too. I never resented it. It felt alive.
 
-I don't remember the exact number of floors we visited. There were too many, and eventually the floor indicators stopped making much sense. Some elevators had buttons that weren't labelled with numbers, while others had no buttons at all, just a small screen that displayed a destination after the doors closed. We began to realise that the Tower was considerably larger than we'd imagined, and we were nowhere near the top. The first real problem started when we entered a floor that appeared to be abandoned. There were buildings, roads and what looked like an old shopping district, but there wasn't a single person around. The vegetation was strange, too. It wasn't like the overgrown streets on the first floor we'd seen. Thin, pale tendrils covered the walls and ceilings, almost like roots, and they seemed to grow in places where there shouldn't have been enough light or moisture to sustain anything.
+Besides, I’m not going to be jealous of a bit of light.
 
-One of my friends suggested we turn back, but before anyone could respond, we heard a metallic scraping sound coming from somewhere above us. Three slow scrapes, a pause, then three more. At first, I thought it was a person crawling through the ventilation ducts. Then I saw the ceiling bend slightly beneath its weight. Whatever it was, it was large, and it was moving towards us. We started walking faster, but the scraping followed us. When we reached the elevator, the doors wouldn't open. We pressed the button repeatedly, but nothing happened. Then something slammed against the inside of the ventilation shaft, and one of my friends shouted that we needed to run.
+My father started teaching me the ropes when I was a teenager. Tend to the light, watch the sea. Care about the creatures that live in it. He was adamant about telling me about the impossible dealings that occur in those waters. I didn’t believe him then, but now I do.
 
-We ran through the corridors, looking for another elevator, and I remember the sound of metal tearing behind us. When I looked over my shoulder, I saw something emerge from a ventilation opening. I can't adequately describe it. It had too many limbs, and they didn't seem to bend in the right directions. Its body was pale and narrow, almost skeletal, with a head that seemed too small for its size. It moved incredibly quickly, and whatever noise it made sounded like metal being dragged across concrete. We eventually found a maintenance entrance and climbed inside. The passage was narrow, dark and filled with cables, but at least it gave us somewhere to hide. We crawled for what felt like an eternity, listening to the thing move outside and scrape along the walls. One of my friends was breathing so heavily that I thought he was going to pass out.
+The first thing my father taught me about the sea, were the animals. Playful pods of whales would often cross the lighthouse. Frolicking yet calm, majestic animals that would grace the surface of the water with a spout of water and then dive back down to the dark depths.
 
-At one point, the creature stopped directly above us. I could see its limbs through a gap in the ventilation grille, barely moving as it seemed to listen. It stayed there for several seconds before finally moving away. We didn't move until the sound had completely disappeared. Eventually, we reached another elevator shaft and managed to get inside a functioning lift. Nobody spoke for a while. We were terrified, exhausted and completely lost, but we were also closer to the destination. We knew because the elevators had started behaving differently. The floors were cleaner, the architecture was more elaborate, and the people we occasionally encountered wore clothes that looked impossibly expensive. Nobody seemed surprised to see us. They just looked at us with mild curiosity, as if four exhausted men climbing out of a maintenance elevator wasn't particularly unusual.
+They’re beautiful creatures. They make me feel more attuned with Nature, with my instincts, my purpose.
 
-Then we reached a floor that was unlike anything we'd seen before. There were no forests, no abandoned buildings and no strange creatures wandering around. Everything was immaculate. The streets were enormous, the buildings impossibly tall, and the sky was a brilliant shade of blue. There were gardens, fountains and structures made from materials I couldn't identify. It felt like an entirely different world, almost as though we'd stepped into a place that had been designed to exist independently of everything below it. We asked someone where we could find the residential estate associated with Mira's invitation. The man glanced at the woman beside him before asking who we were. We explained that we were friends of someone who had recently arrived from below. He didn't ask any more questions. He simply pointed us towards a building at the end of the street.
+The first time my father took me to see the whales properly was at night. He said you couldn’t see them during the day, but the lighthouse can shine light on them and that seems to help them somehow.
 
-It was an apartment building, technically, although calling it that felt wrong. It was taller than anything back in our city, and the lobby alone was bigger than our entire apartment. We walked through its entrance and were immediately stopped by security. We explained ourselves again, but this time something changed. One of the guards recognised Mira's name. He looked at us for a moment before speaking into a small communication device, and a few minutes later someone came to escort us upstairs. A private elevator took us to the top of the building and opened directly into an apartment that took up the entire floor. We were led past enormous paintings and rooms that looked like they belonged in a museum, and into a living room with windows that filled an entire wall. And there she was. Mira was standing beside a woman who looked human, at least at first glance. She was tall and dressed simply in white, in the kind of plain, expensive clothes that made everything we were wearing look like rags. The guards who had escorted us stopped at the door and wouldn't come any further. None of them looked at her directly.
+I was probably only fifteen when he finally told me about the thing that follows the whales.
 
-Mira looked at us, and for a moment she seemed genuinely surprised. Then she smiled. We started asking questions immediately. Where had she been? Why hadn't she contacted us? Why had nobody told us where she was? She tried to answer, but the woman beside her raised a hand, and everyone went quiet. She looked directly at us and asked, "These are the friends you told me about?" Mira nodded. The woman smiled, although it wasn't a particularly warm smile, before saying, "How wonderful. I was beginning to think you wouldn't come." We didn't know what to say. One of my friends eventually asked who she was, and Mira looked at us before saying, "This is my mother."
+It was perhaps because of my juvenile mind that at the time I didn’t quite understand the size of that beast. Things seem bigger when you’re a child. Your old house, the toys you used to play with, your room.
 
-Nobody spoke. In all the time we'd known Mira, she had never once mentioned her family. We'd always assumed there wasn't one, and none of us had ever thought to ask. The woman approached us and looked at each of us individually, as though inspecting something she'd ordered. Then she said, "You've travelled quite far. I hope the journey wasn't too unpleasant." I wanted to ask her why Mira had been living so far below. I wanted to ask why she hadn't told us who she was. I wanted to ask what that thing in the ventilation system had been. Instead, I asked the only question that seemed important at the time.
+I don’t know why it was different here.
 
-"Why didn't she come back?"
+The creature that follows the whales cannot really be described in size in human terms. Seeing an island move seems more akin to a description than anything living and breathing. It trails around the whales, always cautiously distant. It doesn’t seem to want to hurt them. It doesn’t seem to care about much else.
 
-Her mother looked at Mira, and for the first time since we'd arrived, her expression changed. It wasn't anger or sadness. It was something closer to disappointment. "Because," she said, "there is something you don't understand about the place you call home." She walked towards one of the enormous windows, beyond which I could see the city stretching into the distance. Then, far above us, I noticed something. Another floor. Not a ceiling, not clouds, but another world suspended above ours. She continued, explaining that the few people from our side who ever found their way in always assumed the same thing: that the Tower was something separate, a strange place hidden behind a few elevators in a few old buildings, and that our lives down there had nothing to do with it. She turned towards us and said, "That is not entirely true."
+It does not like for the light to be pointed directly at it. Like most things at sea, you point it towards the grotto. Both it and the whales then follow the light, and eventually they return to the peaceful place from whence they came.
 
-One of my friends asked what she meant, but Mira's mother didn't answer immediately. Instead, she looked at Mira and said, "Tell them." Mira looked at us, and I swear, for the first time since we'd known her, she looked frightened.
+This passage occurs about once a month.
 
-"Every floor holds up the one above it," she said quietly. "Not the building. The people. The bottom one is yours. Your city. Your street. Our old building. All of it holds this up. Every generation, someone from up here is sent down to live with you, to find out who down there would come looking for them." She swallowed. "The invitation was never for me. It was for whoever followed it."
+There are however some less savory people that occupy this sea. A man in fact, a man from another place. Rage and contempt seem to be his only companions in life. He is an enemy of this place. He was an enemy of my father and now he is mine.
 
-"You shouldn't have come looking for me," she said.
+His name is Ezequiel.
 
-I remember feeling a chill run down my spine, not because of the creature we'd encountered or because of her mother, but because of the way Mira said it. Our journey hadn't been a rescue mission at all. We'd walked into something that had been waiting for us.
+Ezequiel is my father’s white whale. One that he peacefully and diligently stands firm against. Maybe it would be more accurate to call my father Ezequiel’s white whale, since he seems so obsessed with him.
 
-Her mother smiled again. "Well, now that you're here, I suppose there's no point sending you back." I looked towards the entrance. The guards were still standing there, and none of them had moved. Then I noticed something on the wall behind her. It was a map showing the floors of the Tower. There were hundreds of them, perhaps thousands, and at the very top was a section that had been deliberately left blank. I asked what was there. She followed my gaze and remained silent for a moment before replying, "Something even I have never seen."
+He passes near the sea in front of us on his ship. Crowded with people that do not speak a single word. Rare are the times he comes to the lighthouse personally; often are the times he stares at the lighthouse with contempt.
 
-That was the last conversation we had before being given rooms in the building. We were told that we were guests, that we were safe, and that we were free to explore the floor. There was only one instruction: we were not to use the elevators without permission. When I asked why, the guard escorting us simply said, "Because some floors know when you've arrived."
+The few times he does come to the lighthouse in person, he brings with him a stormy sky. A flick of thunder and a squally demeanor.
 
-I haven't slept properly since. I still haven't found out what happened to the thing that chased us, and I don't know what Mira's mother means to do with us. But last night, while I was lying in bed, I heard something scraping inside the ventilation system. Three slow scrapes, a pause, then three more. I tried convincing myself that it was just the building settling, or some maintenance worker moving through the ducts.
+He hates everything we do here.
 
-This morning, there were thin, pale tendrils growing out from the edges of the vent above my bed.
+When he finds my father, he yells at him. The argument is always the same:
+
+“Turn off the light! Let my own ones pass!” Ezequiel demands.
+
+My father refuses. He never turns off the light. Not even during the day.
+
+Ezequiel scoffs and hits my father. He falls on the floor but doesn’t retaliate. I never understood why. My father stands solemnly. His pride was stepped on, yet his face hints at a victory. Ezequiel looks at the top of the lighthouse with anger, and then leaves.
+
+Ezequiel seems incapable of going to the top of the lighthouse himself. He doesn’t seem to be able to get close to the light.
+
+My father, on the other hand, refuses to turn it off.
+
+They’re at a stalemate.
+
+I used to question my father. Question why he relented.
+
+“Why don’t you strike back and defend yourself?” I asked.
+
+“I’m not supposed to. I’m the keeper of the light. My job is to guide, not strike.”
+
+Pulsing rage filled my core.
+
+“But I will not guide that man’s work. And neither will you.” he continued.
+
+Why was he like that? I eventually conceded, maybe it was cowardice on his part, but maybe he knew something.
+
+“What do we do then?” I asked.
+
+“We use the light. We guide others. And we don’t point the light at them.”
+
+This had always been one of father’s rules. One that I didn’t understand.
+
+“Why?” I asked.
+
+He paused, a small smile creeping across his face.
+
+“Because the light is to guide, not to expose. Shining the light on them is an accusation. A judgment of what they are or what they did.” He explained.
+
+“I’m not sure I understand.”
+
+“We don’t judge them, son.”
+
+I pause, still unsure of what he meant.
+
+“Ezequiel gets restless when the Shimmering approaches, he will calm down once it passes. Just have to tend the light”.
+
+The Shimmering. I’d heard about it all my life but my father never allowed me to see it. Only the lighthouse keeper can witness it. I had only heard the noise that precedes the Shimmering. A loud boat siren that is more akin to an angel singing than a horn.
+
+Curiosity won me over.
+
+“What is the Shimmering?”
+
+My father remained silent. He seemed reluctant.
+
+“It’s a ship. A large white ship, full of people.”
+
+I’d heard that before.
+
+“Yes, you told me this. But what is it? What is it for?”
+
+“Well… it’s….”
+
+He stopped for a moment and then smiled.
+
+“It’s where good people go when they’re done.”
+
+“Done with what?”
+
+He put a hand on my shoulder as if to say one day I’d understand. I was left confused. Vague words and cryptic ideas were always his favorite. My father was quite right. Most of his lessons insisted upon the same idea. A sin that one is to avoid.
+
+Do not cast the light on them. Not a flicker.
+
+My father wasn’t lying. He never did. The manifestations out at sea do not like the light. It’s a tool, that can be used to help, or to harm.
+
+It was during one of my first times working the lighthouse that I truly understood that lesson.
+
+It was a foggy afternoon when my father put me in charge of guiding the lighthouse. I was alone, I was cold and I wasn’t focused. The misty fog made the sea conceal itself in pale white, but even that wasn’t enough to hide a small boat that slowly and steadily passed through the water.
+
+A single small boat, with a woman wearing all white came into view. Meek, small and unimposing. A bizarre sight that made the hair on my arms stand straight and made me shiver in the depths of my being.
+
+She wasn’t human. Just another thing cast away from the sea.
+
+I was naive. I was young. And I wasn’t focused. The light strayed, I didn’t hold it properly and it drifted from the water to the woman’s face. She shielded her face from the light, seemingly more indifferent than I expected. I quickly corrected my error and pointed the light away again, trying to absolve my sin by casting a direction for her to follow. But I was too late.
+
+Her face contorted. Angry soulless eyes grew darker and more pronounced as she looked directly at me. I was miles away from her, but I felt her gaze pierce my essence. I took my eyes off her for a second, and that was enough to make her disappear from the small boat she was traveling on.
+
+The next few moments are not my proudest. I cried, I soiled myself and I had to be taken to the hospital.
+
+The woman vanished but only for a moment. Without warning or mercy, something grabbed my legs and started pulling me from the top of the lighthouse through the spiral staircase that led outside. At first, I was confused, there was no one in the lighthouse besides me and my father. I realized it wasn’t a person pulling me, but I had no chance to fight back when it started dragging me down the stairwell.
+
+I’ve been up these steps countless times. My life is quite boring, so when I was a child, I counted them on a whim, so I know exactly how many steps it takes to get to the top of the lighthouse.
+
+199 steps. 199 steps that battered my body as my assailant dragged me down mercilessly.
+
+Each stony step hit me with force. I felt all of them. Every little indentation and flaw on their rocky surface that had worn down with time.
+
+They stung, hit and scraped my body. My head, my back, and every limb were bruised and battered. I was a ragdoll or a child’s toy sent down the stairs against my will.
+
+It didn’t take long for my body to instinctively try to grab on to whatever it could, but it was to no avail. In my brief moments of lucidity, I tried to look at my assailant.
+
+Long, thin stretched-out arms grabbed on steadily to my legs. Arms so long that I saw no end to them, not even elbows. The stairwell didn’t curve sharply, so I should be able to see who was around the bend. But I couldn’t see who was grabbing me, their limbs stretched out further than what was visible.
+
+So, I was taken. Kicking and screaming, pulled against my will, closer and closer to the ground, and to the ocean.
+
+Those seconds felt like hours. The arms were relentless, they didn’t break contact. It didn’t matter how much I screamed, how much I begged. I couldn’t see a face, but I knew who it was.
+
+She didn’t care. I asked forgiveness for illuminating her face, but she didn’t care.
+
+I yelled as I was pulled from the lighthouse and was about to be pulled into the sea. And I lost my breath when I finally felt the hands loosen their grip and let me go. They went back to the misty sea, leaving me only a few inches from dropping down into the water.
+
+I think I was catatonic on the ground for a few seconds, before I heard my father cry out as he came to my aid.
+
+We didn’t discuss that incident for years to come. He was right. The things the sea casts are to be treated with care. One mistake almost cost me my life. If I am to do a good job, I had to take this role seriously.
+
+I had to respect the light, the creatures, the Shimmering. Hell, I even had to respect Ezequiel. They are tortured souls from another place, so I can’t provoke them. I can’t…
+
+I can’t do it.
+
+I can’t do it anymore. How… How did you do it, father? How did you wrestle with the damned and the impossible and kept yourself calm and rational?
+
+I… I wish I could still hear your advice. I wish I could have a wiser extra pair of hands to look out for the lighthouse. Ones who know better.
+
+I…It was late fall when we heard the news. My father was always a quiet man, earnest. He didn’t tell me over the following months as his situation deteriorated and the inevitable was approaching.
+
+Cancer. A plight that man still fights against.
+
+It’s almost funny. A man like him. Who dealt with ghouls and demons, monsters from somewhere far. To see him fall to something so mundane. So unfortunately, common.
+
+I miss him. He left me and he left me this role. I am the one who tends to the light. I’m not a boy anymore, but I’m not like him. I’m just not.
+
+The only thing that keeps me going these days, is the coming of the Shimmering. Father never let me see it, but I think I know what it is. And I have to make it through till then.
+
+Since my father’s passing, Ezequiel has been coming by. Either out of spiteful glory that his enemy is dead, or out of some misplaced regret over not doing the deed himself, he comes at me with rage. Demanding the same thing of me as he did of my father.
+
+“Turn off the light!” he orders.
+
+I hold still, mimicking my father.
+
+“I have seen the other side. I have done dealings with the Ferryman and seen the sinners of Bocarossa. You are just a boy! LET MINE PASS!” He yells.
+
+He strikes my arm; the hit is clean and swift. I begin to bleed from a cut.
+
+Is this what winning against them is? To suffer their assaults and just stand? I…Surely this can’t be it. I remember my father’s words; they calm down after the Shimmering. I stand back up, I won’t cede to Ezequiel.
+
+I must hold strong.
+
+Over the last week, I have been unable to rest. I try to sleep in my bed. I’m exhausted, I’m tired. I’m at my limit. But there’s a woman who stands on the top of my bed every night. She stares intently, only a hair’s breadth away from me. She comes closer and closer to my face, knowing I can’t move.
+
+Her nails pressing down on my skin so deeply, that it starts to bleed.
+
+She is with Ezequiel. His sultry servant. A woman as beautiful as she is disturbing to look at.
+
+“Turn the light off.” She whispers.
+
+My arms burn, her nails sink deeper into my skin.
+
+“No.” I meekly reply.
+
+Her face contorts in anger.
+
+“You are not as strong as him. You cannot do it. Give up” she taunts.
+
+I pause for a moment. Her words sting my very soul. I don’t…. like lying.
+
+“I… I know.”
+
+But I can’t stop now. I have to make it through. I have to see the Shimmering.
+
+Days have passed since her routinely assaults began, but I hold.  I turn and toss in my bed. Trying to ignore the wounds on my arm as I wait. And finally, one morning at 5:00 a.m. I hear it. The loud horn of a ship that sounds more angelical than man-made.
+
+I stumble off of my bed. Blood still dripping from my arms. I feel nauseous, white-faced, and weak. I get dressed and race towards the top of the lighthouse as fast as I can.
+
+I rely on this one hope. This one opportunity to see if my theory is correct. I cast my faith on the lighthouse, on this job, on the light and on him.
+
+I make it to the top, and there I see it.
+
+The blood on my arms feels dry as I feel my eyes become wet instead.
+
+Out at sea. Inconspicuous and as promised, there is a large white ship. It’s full of people. Young, old, poor and rich. The sick and the healthy.
+
+I catch myself and I point the light and make their path clear.
+
+They look at me. Smiling faces that seem joyous to see me. They recognize me, to them I’m special. I am the lighthouse keeper.
+
+I see them. Souls sometimes unfairly taken from the world and some who just followed Nature’s course. They’re all waving and smiling at me, the lighthouse keeper. And among them is a man. He’s also waving, he’s also smiling.
+
+I draw a smile. A tired smile, one that feels earned.
+
+I see him. A spectral hint of a man from another world, another plane of existence. One that isn’t our own. He looks at me. I hope he’s proud.
+
+I point the light to make a path. I am their guide now.
+
+One day I do hope to live up to him. To cast this light onto better things and to respect what he left behind.
+
+He was a quiet man, earnest, didn’t say much. A lot was left unsaid. But I think he knew.
+
+I’ll pack my things and go to sleep, to light it again tomorrow. I’ll illuminate the ships and I’ll illuminate the sea. I’ll illuminate the monsters and everything in between. And I’ll cast a light on everything that was left to say.
+
+As the Shimmering ends, and all light dissipates. I’ll stand here, and I’ll watch on. I hope you’re at peace.
+
+Thanks for everything.
+
+I love you, dad.
