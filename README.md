@@ -1,258 +1,118 @@
-# I Work at a Lighthouse. Not Everything We Signal at Sea Is a Ship.
-Ever since my dad left me the lighthouse, I’ve been burdened with doing half as good a job as he did, while putting in twice the work. He was a quiet man, earnest. He tried to do what’s best for his family and what’s best for the lighthouse.
+# The New Barista Salted My Espresso. She Told My Head Nurse, "You'll Need That Hand Tonight."
+Content warning: body horror and eye injuries.
 
-When I was a child, he would teach me the inner workings of the lighthouse. Where you store the oil, where to point the light at sea and when not to do it.
+"Go on, try to blink."
 
-Unlike other lighthouse keepers, our job here is sacred. At least that’s what my father used to say.
+The new barista at our hospital café said it as soon as I'd finished the espresso she'd salted in front of me, and I tried, and I couldn't.
 
-As the foggy mist permeates the sea, our guiding light will shine the way.
+I'm a nurse on a locked psychiatric ward in southern Italy, three floors above that café. It was twenty to eight on a Saturday in late October last year, just before my night shift. She'd sprinkled the salt from a twist of paper in her apron pocket. When I asked why, she said it was an old trick to take the bitterness out. I told her the coffee wasn't that bad.
 
-That’s what he used to say, more or less. He thought highly of this job and with good reason. You see we don’t just signal ships to reach land safely.
+"I didn't mean the coffee," she said.
 
-We signal other… things. Things that shouldn’t be. Beings that the sea casts away.
+My eyes stayed open while the air dried them, and I kept swallowing salt that wasn't in my mouth anymore. Nine seconds. The café clock has a red second hand, and with my lids stuck open there was nothing to do but watch it move.
 
-I was just a boy when I first started seeing what my dad did. His hands red and rough, skin brittle from working all day. I should have suspected something. How can you work near the sea and have your hands so dry?
+"There," she said, when they finally closed. "Now you'll see it through."
 
-He would take the oil and put it on the shining light. Cradling it like it was an infant. He would hold it when it was raining and sing it songs to calm it down when there was thunder.
+Her name tag said IDA, a name from my grandmother's generation, and she couldn't have been thirty. She'd started on Monday. My espresso had been on the counter before I reached the register, and I hadn't been in all week.
 
-I used to disregard that as the whimsical consequences of a man afflicted by loneliness. Alternatively, it could be the start of a mental illness.
+Giulia, our nursing assistant on nights, had already let her read her palm. Ida traced one of the lines with a fingernail and said, "You'll sleep tonight. Really sleep, for once." Giulia laughed. She claims she hasn't had a decent night's sleep in four years.
 
-But my father diligently and regularly treated the light like it was his second son. I guess I could have been jealous, but the light did feel special to me too. I never resented it. It felt alive.
+Nunzia was the third of us. She's our head nurse and usually works days. The nurse scheduled to work with me had called in sick, and Nunzia couldn't find anyone to cover. She'd given up her Saturday off rather than bring in someone from another ward. As we were leaving, her elbow caught her empty orange juice glass and knocked it off the counter. She bent for the pieces, and before anyone could move, Ida was around the counter with her hand closed around Nunzia's right wrist. I heard a small dry snap.
 
-Besides, I’m not going to be jealous of a bit of light.
+"Don't," Ida said. "You'll need that hand tonight."
 
-My father started teaching me the ropes when I was a teenager. Tend to the light, watch the sea. Care about the creatures that live in it. He was adamant about telling me about the impossible dealings that occur in those waters. I didn’t believe him then, but now I do.
+Nunzia told me afterward it was a static shock, the doorknob kind, except it went all the way to her elbow. We went upstairs.
 
-The first thing my father taught me about the sea, were the animals. Playful pods of whales would often cross the lighthouse. Frolicking yet calm, majestic animals that would grace the surface of the water with a spout of water and then dive back down to the dark depths.
+A night shift with Nunzia turned out to be exhausting. She had me recount the money in the patients' property envelopes because one had a crease she didn't remember, and sign the fire-safety training sheet again because my September signature looked rushed. She runs that training herself, in the same words every time: in smoke, one hand on the wall, and you don't take it off until you're outside. I signed it with my eyes stinging. Twice that evening I'd realized I hadn't blinked in a while.
 
-They’re beautiful creatures. They make me feel more attuned with Nature, with my instincts, my purpose.
+Around midnight the woman in room 2 couldn't settle, and on our ward one person awake at midnight turns into three by one o'clock. Nunzia sat on the end of her bed and breathed with her, counting out loud, in for four, out for six, until she fell asleep. Back at the nurses' station she told me my handwriting on the observation chart was a disgrace.
 
-The first time my father took me to see the whales properly was at night. He said you couldn’t see them during the day, but the lighthouse can shine light on them and that seems to help them somehow.
+At two Giulia went to the staff kitchen for her hour-long break, with her alarm set for three. My lower back had started its usual complaint about the station chairs, which were chosen by someone who has never sat in one past midnight. Nunzia stayed at the desk with the paper forms while I started my two o'clock rounds. In room 1, both beds had been stripped down to their iron frames. The patients were gone.
 
-I was probably only fifteen when he finally told me about the thing that follows the whales.
+The walls had gone a flat green I'd only ever seen in old photographs of this building, and the light was dim and gray and came from nowhere.
 
-It was perhaps because of my juvenile mind that at the time I didn’t quite understand the size of that beast. Things seem bigger when you’re a child. Your old house, the toys you used to play with, your room.
+Nunzia said my name from the station, in the voice she uses on relatives.
 
-I don’t know why it was different here.
+Four people stood in the corridor between us, very thin, their clothes from different decades. One man wore a gray work coat. A woman had a long dark skirt and her hair tucked into a net. All of them stood still, facing the same way, like people waiting for an elevator. My shoulder found the doorframe and stayed there. For a few seconds the only plan in my body was to back into that bare room and shut the door.
 
-The creature that follows the whales cannot really be described in size in human terms. Seeing an island move seems more akin to a description than anything living and breathing. It trails around the whales, always cautiously distant. It doesn’t seem to want to hurt them. It doesn’t seem to care about much else.
+She said my name again, and I walked down the middle of the corridor between them. As I passed the man in the work coat, he turned his head and followed me with it, slowly, the way a houseplant follows a window. His eyes were open.
 
-It does not like for the light to be pointed directly at it. Like most things at sea, you point it towards the grotto. Both it and the whales then follow the light, and eventually they return to the peaceful place from whence they came.
+Nunzia was at the desk with both hands raised near her face, not touching it. Her eyelids were sewn shut. Black thread, small stitches, close and even, neat as a hem. No blood. I looked at it like a nurse, because that was the only way I could look at it at all.
 
-This passage occurs about once a month.
+"I can't open them," she said. "Matteo, there's something in my lashes."
 
-There are however some less savory people that occupy this sea. A man in fact, a man from another place. Rage and contempt seem to be his only companions in life. He is an enemy of this place. He was an enemy of my father and now he is mine.
+"Don't touch it," I said. "It's thread."
 
-His name is Ezequiel.
+She put both palms flat on the desk, which is what she does when she's decided something. "Describe," she said.
 
-Ezequiel is my father’s white whale. One that he peacefully and diligently stands firm against. Maybe it would be more accurate to call my father Ezequiel’s white whale, since he seems so obsessed with him.
+I described the station, the dead monitor, the paper forms, the green walls. I didn't describe the corridor. When I told her the beds in room 1 were bare, she was quiet, and then she said, "Then the patients aren't here. We are." The other half came to me a second later: if the patients weren't here, nobody was with them.
 
-He passes near the sea in front of us on his ship. Crowded with people that do not speak a single word. Rare are the times he comes to the lighthouse personally; often are the times he stares at the lighthouse with contempt.
+The station phone had no tone. My cell had no signal, but its clock still worked: 2:06. Nunzia came with me, one hand on the wall the whole way, just as she teaches it. Giulia wasn't in the staff kitchen. Where our ward door should have been, there was green plaster. My key turned in the staff fire door to the service stairs, and behind it was a brick wall. We spent nearly half an hour on those two doors before I believed them.
 
-The few times he does come to the lighthouse in person, he brings with him a stormy sky. A flick of thunder and a squally demeanor.
+On our way back past the service corridor, we heard knocking from inside the storage room. Soft and heavy, with a few seconds of silence between knocks.
 
-He hates everything we do here.
+We keep the patients' belongings in a locked section at the back of the storage room. There are shelves, a drawer for the property envelopes, and a tall metal cabinet at the far wall. In the dim light, the shelves stood empty and the cabinet was gone. In its place was a doorway, bricked up to waist height, and the opening above the bricks was black. An old man stood with his face pressed against it.
 
-When he finds my father, he yells at him. The argument is always the same:
+It was the man in the gray work coat. Up close he was so thin I could see the hinges of his jaw. He kept leaning over the bricks into the dark, which stopped him like glass with a soft knock of his forehead. Each time he straightened and tried again. His eyes had gone white, like a fish's on ice, and he had no eyelids left. There were no scars. They looked worn away.
 
-“Turn off the light! Let my own ones pass!” Ezequiel demands.
+"Is it three yet?" he said, toward me, though I hadn't made a sound.
 
-My father refuses. He never turns off the light. Not even during the day.
+My phone said 2:41. "Twenty to three," I told him.
 
-Ezequiel scoffs and hits my father. He falls on the floor but doesn’t retaliate. I never understood why. My father stands solemnly. His pride was stepped on, yet his face hints at a victory. Ezequiel looks at the top of the lighthouse with anger, and then leaves.
+"Then wait." He leaned into the dark again, and the dark knocked him back.
 
-Ezequiel seems incapable of going to the top of the lighthouse himself. He doesn’t seem to be able to get close to the light.
+Behind me, voices passed it along, "twenty to three," one to the next, back up the corridor, quieter each time.
 
-My father, on the other hand, refuses to turn it off.
+The others had moved while I'd been watching him. Now they stood between us and the station. I kept Nunzia close to the wall and led her through. They made room for us. Then they followed. I locked us inside the station, and they gathered on the other side of the glass.
 
-They’re at a stalemate.
+There were five of them now. I'd passed four in the corridor. I counted again, and still got five. Their faces were close to the glass, every one turned toward me and none toward Nunzia. Every so often one would say "Is it three yet," and the knocking from the storage room kept time underneath. Nunzia sat with her palms on the desk and asked me the time every few minutes. I told her, and I didn't tell her about the glass. The woman with the hairnet pressed her fingertips to the glass in front of Nunzia's face. She picked at it, patiently, the way you'd work at a stitch you wanted out. I moved my chair between them, and her face came around to me and stayed there. My thumb kept waking my phone. 2:52. 2:55. At three Giulia's alarm would go off. She'd wake and find us missing. I believed she'd come looking for us the way you believe in the end of a shift. 2:58. 2:59.
 
-I used to question my father. Question why he relented.
+Then it said 2:00.
 
-“Why don’t you strike back and defend yourself?” I asked.
+I'd known it all night, in the part of my head that does the paperwork. I'd put the paper forms out myself. Here in Italy, on the last Sunday of October, the clocks go back from three to two. We chart that repeated hour by hand because our software can't hold the same hour twice. My phone had just handed me another hour of this. Giulia's alarm was still an hour away.
 
-“I’m not supposed to. I’m the keeper of the light. My job is to guide, not strike.”
+Outside the glass, all five turned at once, away from me, toward the storage room. The knocking had stopped. Something at that door had changed.
 
-Pulsing rage filled my core.
+"We're going," I said. "Now." Nunzia was already up, one hand finding the wall, the other knotted in the back of my scrub top, and we went after them.
 
-“But I will not guide that man’s work. And neither will you.” he continued.
+At the back of the storage room, they crowded the half-bricked doorway. The black above the bricks had gone soft. One after another, they leaned into it. It swallowed each face as far as the eyes, then pushed them back out. When the woman in the hairnet covered her eyes, two of the others caught her wrist and pulled her hand away. She tried again, and they dragged her back from the opening. They were keeping each other there.
 
-Why was he like that? I eventually conceded, maybe it was cowardice on his part, but maybe he knew something.
+All of them had their eyes open. Nunzia's were sewn shut, so I reached past them and guided her right hand into the black. It went in to the wrist, as if into cold water. She leaned forward until her whole face was inside, and nothing pushed her back. When she drew her head back, I tried the same. The black let me in up to the eyes and pushed me out, the same as them.
 
-“What do we do then?” I asked.
+The old man found me before I could help her over. His hand closed on my wrist, very cold and very light, like a bundle of pencils. "You can see," he said.
 
-“We use the light. We guide others. And we don’t point the light at them.”
+He brought his white eyes close to my face.
 
-This had always been one of father’s rules. One that I didn’t understand.
+"Did she salt yours too?"
 
-“Why?” I asked.
+I told my lids to close. They stayed where they were. At the café I'd had the red second hand to count by. Here, nothing could tell me how long it would last. I covered my eyes with my free hand. Other hands closed around it, three or four of them, cold and patient, and pulled it down against my side.
 
-He paused, a small smile creeping across his face.
+"The stinging stops," the old man said, as if he were doing me a kindness. "After the first few years."
 
-“Because the light is to guide, not to expose. Shining the light on them is an accusation. A judgment of what they are or what they did.” He explained.
+"Matteo." Nunzia had turned her face toward me. "Are your eyes open?"
 
-“I’m not sure I understand.”
+"I can't close them."
 
-“We don’t judge them, son.”
+She took her hand back out of the dark and put it over my eyes.
 
-I pause, still unsure of what he meant.
+Everything went black and warm and smelled of the hand cream she keeps in the station drawer. Her other hand was on the wall. "One hand on the wall," she said, in her training voice, "and you don't take it off until you're outside."
 
-“Ezequiel gets restless when the Shimmering approaches, he will calm down once it passes. Just have to tend the light”.
+The hands on my other arm let go and came for hers. Fingers hooked under the edge of her palm and tried to pry it off my face. A thumb slipped beneath the heel of her hand and drew down my lower lid, gently, as if checking me for anemia. Voices kept saying "look" and "look at me" against my ear. The old man's hand stayed closed around my wrist. Every hand that grabbed Nunzia's wrist let go with that same small dry snap. None came back. My knee struck brick. Her other hand slid down onto the top row of bricks.
 
-The Shimmering. I’d heard about it all my life but my father never allowed me to see it. Only the lighthouse keeper can witness it. I had only heard the noise that precedes the Shimmering. A loud boat siren that is more akin to an angel singing than a horn.
+"Up," she said. "Over."
 
-Curiosity won me over.
+I got my free hand onto the bricks. Nunzia's shoulder stayed against mine as we climbed. The old man held on all the way up and over, his grip sliding from my wrist to my hand to my fingers. The black was setting around my trailing leg like wet cement. I pulled, and my foot came out and found a floor, and his fingers weren't there anymore.
 
-“What is the Shimmering?”
+When Nunzia lifted her hand from my eyes, we were in the narrow space between the property cabinet and the wall. We pushed the cabinet out a foot and squeezed past, white to the elbows with mortar dust. The shelves were full again, the envelopes in their drawer. Nunzia blinked beside me. My phone said 2:04.
 
-My father remained silent. He seemed reluctant.
+Behind the cabinet, the half-bricked doorway was still there. A trowel was embedded in the top course of bricks, its blade caught in mortar that looked older than I am. Whoever had been sealing it up had stopped halfway.
 
-“It’s a ship. A large white ship, full of people.”
+All twelve patients were asleep in their beds. I checked each one with a flashlight, twice. Giulia was asleep in the staff kitchen with her alarm still nearly an hour away, and it took me three tries to wake her.
 
-I’d heard that before.
+I locked the storage room and called the doctor on call, then the night supervisor. Two nurses came up to cover before Nunzia and I went down to the emergency department, still white with mortar dust. Under the brighter lights I saw rows of tiny red dots along her eyelids, evenly spaced, like a hem with the thread pulled out. They took blood samples and kept us under observation. At five, Nunzia asked what I'd kept from her. I told her, the glass included.
 
-“Yes, you told me this. But what is it? What is it for?”
+Before my next night shift on Sunday, I went back to the café. Ida hadn't shown up. She hadn't called, either, and her week's pay was still waiting. The owner said she'd told him on Monday, before she'd made a single coffee, that she'd only need the job until Saturday.
 
-“Well… it’s….”
+He asked if I wanted my usual and reached under the counter, and I stood very still until he came up with a clean cup.
 
-He stopped for a moment and then smiled.
-
-“It’s where good people go when they’re done.”
-
-“Done with what?”
-
-He put a hand on my shoulder as if to say one day I’d understand. I was left confused. Vague words and cryptic ideas were always his favorite. My father was quite right. Most of his lessons insisted upon the same idea. A sin that one is to avoid.
-
-Do not cast the light on them. Not a flicker.
-
-My father wasn’t lying. He never did. The manifestations out at sea do not like the light. It’s a tool, that can be used to help, or to harm.
-
-It was during one of my first times working the lighthouse that I truly understood that lesson.
-
-It was a foggy afternoon when my father put me in charge of guiding the lighthouse. I was alone, I was cold and I wasn’t focused. The misty fog made the sea conceal itself in pale white, but even that wasn’t enough to hide a small boat that slowly and steadily passed through the water.
-
-A single small boat, with a woman wearing all white came into view. Meek, small and unimposing. A bizarre sight that made the hair on my arms stand straight and made me shiver in the depths of my being.
-
-She wasn’t human. Just another thing cast away from the sea.
-
-I was naive. I was young. And I wasn’t focused. The light strayed, I didn’t hold it properly and it drifted from the water to the woman’s face. She shielded her face from the light, seemingly more indifferent than I expected. I quickly corrected my error and pointed the light away again, trying to absolve my sin by casting a direction for her to follow. But I was too late.
-
-Her face contorted. Angry soulless eyes grew darker and more pronounced as she looked directly at me. I was miles away from her, but I felt her gaze pierce my essence. I took my eyes off her for a second, and that was enough to make her disappear from the small boat she was traveling on.
-
-The next few moments are not my proudest. I cried, I soiled myself and I had to be taken to the hospital.
-
-The woman vanished but only for a moment. Without warning or mercy, something grabbed my legs and started pulling me from the top of the lighthouse through the spiral staircase that led outside. At first, I was confused, there was no one in the lighthouse besides me and my father. I realized it wasn’t a person pulling me, but I had no chance to fight back when it started dragging me down the stairwell.
-
-I’ve been up these steps countless times. My life is quite boring, so when I was a child, I counted them on a whim, so I know exactly how many steps it takes to get to the top of the lighthouse.
-
-199 steps. 199 steps that battered my body as my assailant dragged me down mercilessly.
-
-Each stony step hit me with force. I felt all of them. Every little indentation and flaw on their rocky surface that had worn down with time.
-
-They stung, hit and scraped my body. My head, my back, and every limb were bruised and battered. I was a ragdoll or a child’s toy sent down the stairs against my will.
-
-It didn’t take long for my body to instinctively try to grab on to whatever it could, but it was to no avail. In my brief moments of lucidity, I tried to look at my assailant.
-
-Long, thin stretched-out arms grabbed on steadily to my legs. Arms so long that I saw no end to them, not even elbows. The stairwell didn’t curve sharply, so I should be able to see who was around the bend. But I couldn’t see who was grabbing me, their limbs stretched out further than what was visible.
-
-So, I was taken. Kicking and screaming, pulled against my will, closer and closer to the ground, and to the ocean.
-
-Those seconds felt like hours. The arms were relentless, they didn’t break contact. It didn’t matter how much I screamed, how much I begged. I couldn’t see a face, but I knew who it was.
-
-She didn’t care. I asked forgiveness for illuminating her face, but she didn’t care.
-
-I yelled as I was pulled from the lighthouse and was about to be pulled into the sea. And I lost my breath when I finally felt the hands loosen their grip and let me go. They went back to the misty sea, leaving me only a few inches from dropping down into the water.
-
-I think I was catatonic on the ground for a few seconds, before I heard my father cry out as he came to my aid.
-
-We didn’t discuss that incident for years to come. He was right. The things the sea casts are to be treated with care. One mistake almost cost me my life. If I am to do a good job, I had to take this role seriously.
-
-I had to respect the light, the creatures, the Shimmering. Hell, I even had to respect Ezequiel. They are tortured souls from another place, so I can’t provoke them. I can’t…
-
-I can’t do it.
-
-I can’t do it anymore. How… How did you do it, father? How did you wrestle with the damned and the impossible and kept yourself calm and rational?
-
-I… I wish I could still hear your advice. I wish I could have a wiser extra pair of hands to look out for the lighthouse. Ones who know better.
-
-I…It was late fall when we heard the news. My father was always a quiet man, earnest. He didn’t tell me over the following months as his situation deteriorated and the inevitable was approaching.
-
-Cancer. A plight that man still fights against.
-
-It’s almost funny. A man like him. Who dealt with ghouls and demons, monsters from somewhere far. To see him fall to something so mundane. So unfortunately, common.
-
-I miss him. He left me and he left me this role. I am the one who tends to the light. I’m not a boy anymore, but I’m not like him. I’m just not.
-
-The only thing that keeps me going these days, is the coming of the Shimmering. Father never let me see it, but I think I know what it is. And I have to make it through till then.
-
-Since my father’s passing, Ezequiel has been coming by. Either out of spiteful glory that his enemy is dead, or out of some misplaced regret over not doing the deed himself, he comes at me with rage. Demanding the same thing of me as he did of my father.
-
-“Turn off the light!” he orders.
-
-I hold still, mimicking my father.
-
-“I have seen the other side. I have done dealings with the Ferryman and seen the sinners of Bocarossa. You are just a boy! LET MINE PASS!” He yells.
-
-He strikes my arm; the hit is clean and swift. I begin to bleed from a cut.
-
-Is this what winning against them is? To suffer their assaults and just stand? I…Surely this can’t be it. I remember my father’s words; they calm down after the Shimmering. I stand back up, I won’t cede to Ezequiel.
-
-I must hold strong.
-
-Over the last week, I have been unable to rest. I try to sleep in my bed. I’m exhausted, I’m tired. I’m at my limit. But there’s a woman who stands on the top of my bed every night. She stares intently, only a hair’s breadth away from me. She comes closer and closer to my face, knowing I can’t move.
-
-Her nails pressing down on my skin so deeply, that it starts to bleed.
-
-She is with Ezequiel. His sultry servant. A woman as beautiful as she is disturbing to look at.
-
-“Turn the light off.” She whispers.
-
-My arms burn, her nails sink deeper into my skin.
-
-“No.” I meekly reply.
-
-Her face contorts in anger.
-
-“You are not as strong as him. You cannot do it. Give up” she taunts.
-
-I pause for a moment. Her words sting my very soul. I don’t…. like lying.
-
-“I… I know.”
-
-But I can’t stop now. I have to make it through. I have to see the Shimmering.
-
-Days have passed since her routinely assaults began, but I hold.  I turn and toss in my bed. Trying to ignore the wounds on my arm as I wait. And finally, one morning at 5:00 a.m. I hear it. The loud horn of a ship that sounds more angelical than man-made.
-
-I stumble off of my bed. Blood still dripping from my arms. I feel nauseous, white-faced, and weak. I get dressed and race towards the top of the lighthouse as fast as I can.
-
-I rely on this one hope. This one opportunity to see if my theory is correct. I cast my faith on the lighthouse, on this job, on the light and on him.
-
-I make it to the top, and there I see it.
-
-The blood on my arms feels dry as I feel my eyes become wet instead.
-
-Out at sea. Inconspicuous and as promised, there is a large white ship. It’s full of people. Young, old, poor and rich. The sick and the healthy.
-
-I catch myself and I point the light and make their path clear.
-
-They look at me. Smiling faces that seem joyous to see me. They recognize me, to them I’m special. I am the lighthouse keeper.
-
-I see them. Souls sometimes unfairly taken from the world and some who just followed Nature’s course. They’re all waving and smiling at me, the lighthouse keeper. And among them is a man. He’s also waving, he’s also smiling.
-
-I draw a smile. A tired smile, one that feels earned.
-
-I see him. A spectral hint of a man from another world, another plane of existence. One that isn’t our own. He looks at me. I hope he’s proud.
-
-I point the light to make a path. I am their guide now.
-
-One day I do hope to live up to him. To cast this light onto better things and to respect what he left behind.
-
-He was a quiet man, earnest, didn’t say much. A lot was left unsaid. But I think he knew.
-
-I’ll pack my things and go to sleep, to light it again tomorrow. I’ll illuminate the ships and I’ll illuminate the sea. I’ll illuminate the monsters and everything in between. And I’ll cast a light on everything that was left to say.
-
-As the Shimmering ends, and all light dissipates. I’ll stand here, and I’ll watch on. I hope you’re at peace.
-
-Thanks for everything.
-
-I love you, dad.
+I drank it plain, and I blinked the [whole time.](https://www.reddit.com/u/FireDoor_RN/s/cnJqihGKvA)
