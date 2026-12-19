@@ -1,118 +1,64 @@
-# The New Barista Salted My Espresso. She Told My Head Nurse, "You'll Need That Hand Tonight."
-Content warning: body horror and eye injuries.
+# The world is ending, and it's so quiet.
+When I woke up, the world seemed awfully quiet. I went to turn on my light, only to realize the power was out. It was still dark out.  I went to the bathroom, grabbing a flashlight on the way there. I then went to the basement to check the breaker. I flipped every switch on and off. Nothing. I tried dialing the power company. *It seems like the number you have dialed is no longer in service. Please try again later*. ‘I’ll try again in the morning,’ I thought to myself naively.​
 
-"Go on, try to blink."
+Only then did I hear it. Something loud, something big scraping along the side of my house. Like a giant bear trying to scratch its back. I glanced out the basement window and shone the flashlight through it. It was too dark out to see anything. I shook my head and rubbed my eyes. Surely, I had to be dreaming.
 
-The new barista at our hospital café said it as soon as I'd finished the espresso she'd salted in front of me, and I tried, and I couldn't.
+*BEEP, BEEP, BEEP*. A honk came from outside—a car alarm.
 
-I'm a nurse on a locked psychiatric ward in southern Italy, three floors above that café. It was twenty to eight on a Saturday in late October last year, just before my night shift. She'd sprinkled the salt from a twist of paper in her apron pocket. When I asked why, she said it was an old trick to take the bitterness out. I told her the coffee wasn't that bad.
+I walked back upstairs, my heartbeat never feeling so alien in my chest. I opened up the blinds and looked out the window at the street. The power was out on the whole block. The streetlights, the lights in all the homes– they were all out. Something caught my eye, but it was hard to see in the dark. I slowly made my way outside and down the road. The flashlight beam was the only beacon in the night. Even the moon was hidden behind the clouds. My light caught something, softly reflecting at me.
 
-"I didn't mean the coffee," she said.
+A car sat in the middle of the road, all its doors flung open, bent backward like a piece of paper. Its alarm echoed throughout the eerily silent night.
 
-My eyes stayed open while the air dried them, and I kept swallowing salt that wasn't in my mouth anymore. Nine seconds. The café clock has a red second hand, and with my lids stuck open there was nothing to do but watch it move.
+A loud, gut-wrenching scream echoed down the street from one of the lifeless houses. I turned around and bolted back towards my house. The flashlight beam bathed my once-welcoming home in a sickening, stark white light. Then, the light began to flicker. I heard wood splinter, and between periodic flashes, I saw something massive shoving itself through the doorway. I couldn’t see anything besides a mass of mangy, unkempt hair and a pair of white, vacant eyes, devoid of pupils, devoid of life.
 
-"There," she said, when they finally closed. "Now you'll see it through."
+I turned and ran farther down the street. Though I heard nothing, I knew I dared not turn around. My eyes darted from house to house until they fell on one with an open door. I bolted toward it, nearly tripping on the front steps as I ran up them. I slammed the door behind me and whipped the flashlight around the room. A couch sat in the corner, angled diagonally against the walls. I desperately climbed over the couch and crawled behind it, shut off the light, and buried myself in a cold, encompassing darkness.
 
-Her name tag said IDA, a name from my grandmother's generation, and she couldn't have been thirty. She'd started on Monday. My espresso had been on the counter before I reached the register, and I hadn't been in all week.
+I heard the front door's wood creak and snap as something massive pushed against it. It hit the door repeatedly until it eventually splintered and snapped in half with a loud *CRRRRRACK*. A loud slam came from the entryway as the sound of breaking glass filled the room.
 
-Giulia, our nursing assistant on nights, had already let her read her palm. Ida traced one of the lines with a fingernail and said, "You'll sleep tonight. Really sleep, for once." Giulia laughed. She claims she hasn't had a decent night's sleep in four years.
+I sat in the dark, my hands shaking as beads of sweat ran down my face. I listened as multiple, almost impossibly quiet footsteps trampled through the house. More wood cracked and snapped, glass broke, and things scraped across the floor. Even the couch I was hiding behind was pushed slightly further into the corner, pinning me to the wall.
 
-Nunzia was the third of us. She's our head nurse and usually works days. The nurse scheduled to work with me had called in sick, and Nunzia couldn't find anyone to cover. She'd given up her Saturday off rather than bring in someone from another ward. As we were leaving, her elbow caught her empty orange juice glass and knocked it off the counter. She bent for the pieces, and before anyone could move, Ida was around the counter with her hand closed around Nunzia's right wrist. I heard a small dry snap.
+The footsteps began to dissipate, and before I knew it, all noise was gone from the room. For multiple minutes, there was no crashing, no wood breaking, nothing. Nothing, that is, except for the sound of heavy, yet nearly silent breathing. I slowly lifted my head until I could just barely see over the edge of the couch.
 
-"Don't," Ida said. "You'll need that hand tonight."
+The surrounding darkness was cold and empty, the only light being the little that came from the moon– slipping in through the slightly opened curtains and cracks in the wood. And through them, I saw something waiting there, hiding in the dark. Its full body was still just out of view, but I could tell it was still there. I slowly, and very, very carefully, lowered my head back behind the couch. I waited for what seemed like hours. The night was still, as if time wasn’t moving at all. All the while, my heart kept shouting at me with its incessant beating.
 
-Nunzia told me afterward it was a static shock, the doorknob kind, except it went all the way to her elbow. We went upstairs.
+Time crawled by. I kept wanting to raise my head to see if the thing had left, but my fear held me down; I crouched behind the couch. A soft creak came from the center of the room. Then two more. Its body scraped against the walls, knocking things off them and tipping things over. It pulled loose splinters off the already broken doorframe as it left the house.
 
-A night shift with Nunzia turned out to be exhausting. She had me recount the money in the patients' property envelopes because one had a crease she didn't remember, and sign the fire-safety training sheet again because my September signature looked rushed. She runs that training herself, in the same words every time: in smoke, one hand on the wall, and you don't take it off until you're outside. I signed it with my eyes stinging. Twice that evening I'd realized I hadn't blinked in a while.
+Still, I carefully picked my head up above the couch. Turning on my flashlight felt like the hardest thing I’d ever had to do. But when I did, the living room was empty. I pulled myself back over the couch. Looking around at the room, I saw the state the thing had left it in. It was desecrated, like a poorly gutted fish. Pictures in broken frames lay on the floor, the grandfather clock was split in two like a toothpick, and the floor was cracked from the thing’s sheer weight.
 
-Around midnight the woman in room 2 couldn't settle, and on our ward one person awake at midnight turns into three by one o'clock. Nunzia sat on the end of her bed and breathed with her, counting out loud, in for four, out for six, until she fell asleep. Back at the nurses' station she told me my handwriting on the observation chart was a disgrace.
+I wiped the sweat from my face and took a deep breath. There had to be someone else out there who was alive. After all, I’m nobody special, and I’m still here. Surely someone more capable would be alive. I had to find them.
 
-At two Giulia went to the staff kitchen for her hour-long break, with her alarm set for three. My lower back had started its usual complaint about the station chairs, which were chosen by someone who has never sat in one past midnight. Nunzia stayed at the desk with the paper forms while I started my two o'clock rounds. In room 1, both beds had been stripped down to their iron frames. The patients were gone.
+As I made my way out of the house, checking over my shoulder nearly every second, my foot crunched against a fallen picture frame. I picked it up. It was a photo of a man with his daughter. My stomach churned, and I dropped the photo, then headed back the way I came.
 
-The walls had gone a flat green I'd only ever seen in old photographs of this building, and the light was dim and gray and came from nowhere.
+As I made my way down the street, I hugged the outside walls of the homes in my neighborhood, trying to stay in the dark, using my flashlight sparingly. The one thing I didn’t expect about the end of the world was how quiet it would be. I kept thinking that I’d see one of those things roaming the streets, tearing into homes trying to find someone. But there was nothing. I didn’t even know how many of them there were– if there were even more than one.
 
-Nunzia said my name from the station, in the voice she uses on relatives.
+The number of homes without life behind their windows made dread well up in me. Was I the last person left? That thought echoed in my head, and I hoped and prayed it wasn’t true. I wasn’t a scientist or doctor; I had no survival experience; I was nobody important in the slightest. For the sake of the world, I hoped I wasn’t the last vestige of humanity.
 
-Four people stood in the corridor between us, very thin, their clothes from different decades. One man wore a gray work coat. A woman had a long dark skirt and her hair tucked into a net. All of them stood still, facing the same way, like people waiting for an elevator. My shoulder found the doorframe and stayed there. For a few seconds the only plan in my body was to back into that bare room and shut the door.
+Then, I saw it—my beacon of hope. At the end of the street, a house had one of its upstairs windows lit. I went from walking to running, then from running to sprinting. I had to get there before *it* did. Seeing someone, anyone, would fill me with hope. Even to have another face to look at would be enough. It had only been a few hours, but I missed the comfort of people so dearly. Despite the darkness around me, despite the world ending, I could feel myself beginning to smile.​
 
-She said my name again, and I walked down the middle of the corridor between them. As I passed the man in the work coat, he turned his head and followed me with it, slowly, the way a houseplant follows a window. His eyes were open.
+*BOOM*. An impossibly loud boom echoed down the street and between the houses. For a moment, I stopped. Then I ran faster than I ever had in my entire life—because I knew that sound all too well. It was the sound of a gunshot.
 
-Nunzia was at the desk with both hands raised near her face, not touching it. Her eyelids were sewn shut. Black thread, small stitches, close and even, neat as a hem. No blood. I looked at it like a nurse, because that was the only way I could look at it at all.
+I got to the front door and tried to open it. It was locked. I slammed against it over and over until my shoulder was screaming in pain. I didn’t even know I was crying until tears began running down my face. With one final slam, the door flew open, the lock tearing from the hinge.
 
-"I can't open them," she said. "Matteo, there's something in my lashes."
+*BOOM*. A second shot resounded through the house, causing my ears to ring. I ran through the house and up the stairs. I looked around the hallway, trying every single door. A bathroom. A home office. A kid’s room. In the kid’s room, I noticed a lump underneath the sheets. Blood was seeping through it. I didn’t dare to look. A small trail of blood drops led to the last door I hadn’t checked. Each step sent shivers through my body. When I finally got to the door, I grabbed the handle. Part of me wanted to leave it closed. Part of me wanted to turn around and run as fast and as far as I could. But I knew I wouldn’t make it far. Slowly, I twisted the handle and opened the door.
 
-"Don't touch it," I said. "It's thread."
+A man lay against the wall, his blood and brain spattered across the wall in a gross, macabre painting. The flashlight made him like a beacon in the dark room. A beacon whose light was snuffed by his own hand. A beacon I could no longer reach. His blood ran down the walls, as if trying to get back to its host. His body– the way it was splayed against the wall– it was the most sickening thing I'd ever seen.
 
-She put both palms flat on the desk, which is what she does when she's decided something. "Describe," she said.
+One eye blended into the mess of the brain on the wall, while the other hung from a ripped socket. From the head up, I could hardly tell he was human. It took me minutes to notice that he was tightly holding onto a once-folded piece of paper.
 
-I described the station, the dead monitor, the paper forms, the green walls. I didn't describe the corridor. When I told her the beds in room 1 were bare, she was quiet, and then she said, "Then the patients aren't here. We are." The other half came to me a second later: if the patients weren't here, nobody was with them.
+With my legs of jelly, I made my way over to the unnamed man. I softly pulled open his curled fingers, taking the paper he protected with his life. He relented, not because he wanted to give it up, but because he had no other option.
 
-The station phone had no tone. My cell had no signal, but its clock still worked: 2:06. Nunzia came with me, one hand on the wall the whole way, just as she teaches it. Giulia wasn't in the staff kitchen. Where our ward door should have been, there was green plaster. My key turned in the staff fire door to the service stairs, and behind it was a brick wall. We spent nearly half an hour on those two doors before I believed them.
+Then, something deep inside me spoke, a survival instinct latent within my body. I quickly shut off my flashlight and backed up against the wall, plunging myself into darkness for the last time. A deep, unmeasurable fear filled my entire body. I heard the wood creak once, then twice. Each time closer than the last. The atmosphere shifted; the air became heavier.
 
-On our way back past the service corridor, we heard knocking from inside the storage room. Soft and heavy, with a few seconds of silence between knocks.
+Then, I saw its eyes. Hollow, white eyes. They were wide open and looking straight at me. More like– they seemed to stare through me. Deep, cavernous holes– holes that seemed to disappear into nothing, yet they hold so much behind them. They were almost… beautiful.
 
-We keep the patients' belongings in a locked section at the back of the storage room. There are shelves, a drawer for the property envelopes, and a tall metal cabinet at the far wall. In the dim light, the shelves stood empty and the cabinet was gone. In its place was a doorway, bricked up to waist height, and the opening above the bricks was black. An old man stood with his face pressed against it.
+My hand slipped against the wet, thick blood that stained the wall, and I was dragged back into reality. I held my non-bloodied hand against my mouth, trying to hold in any loose breath that might slip out. Its eyes scanned the room, a dim light resonating from them. The light was so dim that I still could not see anything in the room around me. Just those eyes. They sat far higher than any human’s eyes. At least nine feet above the floor, scanning the room, back and forth.
 
-It was the man in the gray work coat. Up close he was so thin I could see the hinges of his jaw. He kept leaning over the bricks into the dark, which stopped him like glass with a soft knock of his forehead. Each time he straightened and tried again. His eyes had gone white, like a fish's on ice, and he had no eyelids left. There were no scars. They looked worn away.
+I could do nothing but wait. Wait until it left, wait until I could run, wait until– it spoke to me. I heard it speak—a small, almost inconceivable phrase. Slowly, my hand fell from my mouth. What did it say? A drop of blood fell from my hand, and its eyes snapped back to me. However, this time, I wasn’t afraid. I found it strange how my body reacted so differently now. As its eyes stared, I realized now that it was indeed staring at me. Goosebumps ran up and down my body.
 
-"Is it three yet?" he said, toward me, though I hadn't made a sound.
+*Do not be afraid.*
 
-My phone said 2:41. "Twenty to three," I told him.
+Again, I heard it speak to me, this time clearer, and just loud enough to hear. My back peeled off the wall almost instinctively. It did not speak to me again. It just waited for me. I stepped closer. Its eyes, those eyes. I swear, deep inside them, I could see something swirling. Maybe if I got closer, I could see what it was. Another drop of blood fell from my hand. Something moved. I took another step. A figure. That’s what I saw deep in those eyes. But a figure of who? I took another step. A hot, stuffy wind flushed over me. I was close enough to see inside the portal– to see the true reality that lay behind its eyes.
 
-"Then wait." He leaned into the dark again, and the dark knocked him back.
+And as a tear ran down my face and I took that final, unwavering step, I saw who it was. It was her. 
 
-Behind me, voices passed it along, "twenty to three," one to the next, back up the corridor, quieter each time.
-
-The others had moved while I'd been watching him. Now they stood between us and the station. I kept Nunzia close to the wall and led her through. They made room for us. Then they followed. I locked us inside the station, and they gathered on the other side of the glass.
-
-There were five of them now. I'd passed four in the corridor. I counted again, and still got five. Their faces were close to the glass, every one turned toward me and none toward Nunzia. Every so often one would say "Is it three yet," and the knocking from the storage room kept time underneath. Nunzia sat with her palms on the desk and asked me the time every few minutes. I told her, and I didn't tell her about the glass. The woman with the hairnet pressed her fingertips to the glass in front of Nunzia's face. She picked at it, patiently, the way you'd work at a stitch you wanted out. I moved my chair between them, and her face came around to me and stayed there. My thumb kept waking my phone. 2:52. 2:55. At three Giulia's alarm would go off. She'd wake and find us missing. I believed she'd come looking for us the way you believe in the end of a shift. 2:58. 2:59.
-
-Then it said 2:00.
-
-I'd known it all night, in the part of my head that does the paperwork. I'd put the paper forms out myself. Here in Italy, on the last Sunday of October, the clocks go back from three to two. We chart that repeated hour by hand because our software can't hold the same hour twice. My phone had just handed me another hour of this. Giulia's alarm was still an hour away.
-
-Outside the glass, all five turned at once, away from me, toward the storage room. The knocking had stopped. Something at that door had changed.
-
-"We're going," I said. "Now." Nunzia was already up, one hand finding the wall, the other knotted in the back of my scrub top, and we went after them.
-
-At the back of the storage room, they crowded the half-bricked doorway. The black above the bricks had gone soft. One after another, they leaned into it. It swallowed each face as far as the eyes, then pushed them back out. When the woman in the hairnet covered her eyes, two of the others caught her wrist and pulled her hand away. She tried again, and they dragged her back from the opening. They were keeping each other there.
-
-All of them had their eyes open. Nunzia's were sewn shut, so I reached past them and guided her right hand into the black. It went in to the wrist, as if into cold water. She leaned forward until her whole face was inside, and nothing pushed her back. When she drew her head back, I tried the same. The black let me in up to the eyes and pushed me out, the same as them.
-
-The old man found me before I could help her over. His hand closed on my wrist, very cold and very light, like a bundle of pencils. "You can see," he said.
-
-He brought his white eyes close to my face.
-
-"Did she salt yours too?"
-
-I told my lids to close. They stayed where they were. At the café I'd had the red second hand to count by. Here, nothing could tell me how long it would last. I covered my eyes with my free hand. Other hands closed around it, three or four of them, cold and patient, and pulled it down against my side.
-
-"The stinging stops," the old man said, as if he were doing me a kindness. "After the first few years."
-
-"Matteo." Nunzia had turned her face toward me. "Are your eyes open?"
-
-"I can't close them."
-
-She took her hand back out of the dark and put it over my eyes.
-
-Everything went black and warm and smelled of the hand cream she keeps in the station drawer. Her other hand was on the wall. "One hand on the wall," she said, in her training voice, "and you don't take it off until you're outside."
-
-The hands on my other arm let go and came for hers. Fingers hooked under the edge of her palm and tried to pry it off my face. A thumb slipped beneath the heel of her hand and drew down my lower lid, gently, as if checking me for anemia. Voices kept saying "look" and "look at me" against my ear. The old man's hand stayed closed around my wrist. Every hand that grabbed Nunzia's wrist let go with that same small dry snap. None came back. My knee struck brick. Her other hand slid down onto the top row of bricks.
-
-"Up," she said. "Over."
-
-I got my free hand onto the bricks. Nunzia's shoulder stayed against mine as we climbed. The old man held on all the way up and over, his grip sliding from my wrist to my hand to my fingers. The black was setting around my trailing leg like wet cement. I pulled, and my foot came out and found a floor, and his fingers weren't there anymore.
-
-When Nunzia lifted her hand from my eyes, we were in the narrow space between the property cabinet and the wall. We pushed the cabinet out a foot and squeezed past, white to the elbows with mortar dust. The shelves were full again, the envelopes in their drawer. Nunzia blinked beside me. My phone said 2:04.
-
-Behind the cabinet, the half-bricked doorway was still there. A trowel was embedded in the top course of bricks, its blade caught in mortar that looked older than I am. Whoever had been sealing it up had stopped halfway.
-
-All twelve patients were asleep in their beds. I checked each one with a flashlight, twice. Giulia was asleep in the staff kitchen with her alarm still nearly an hour away, and it took me three tries to wake her.
-
-I locked the storage room and called the doctor on call, then the night supervisor. Two nurses came up to cover before Nunzia and I went down to the emergency department, still white with mortar dust. Under the brighter lights I saw rows of tiny red dots along her eyelids, evenly spaced, like a hem with the thread pulled out. They took blood samples and kept us under observation. At five, Nunzia asked what I'd kept from her. I told her, the glass included.
-
-Before my next night shift on Sunday, I went back to the café. Ida hadn't shown up. She hadn't called, either, and her week's pay was still waiting. The owner said she'd told him on Monday, before she'd made a single coffee, that she'd only need the job until Saturday.
-
-He asked if I wanted my usual and reached under the counter, and I stood very still until he came up with a clean cup.
-
-I drank it plain, and I blinked the [whole time.](https://www.reddit.com/u/FireDoor_RN/s/cnJqihGKvA)
+I do not know where I am now. I could not even begin to describe it, even if I wanted to. All I know-- is that I hope by posting this here, I can reach someone, anyone, and let them know just how beautiful this place is.
