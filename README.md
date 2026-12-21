@@ -1,56 +1,101 @@
-# An Octopus Lives in my Stomach
-There is an octopus living inside my stomach. It somehow makes me feel both like a caged animal and a cage containing an animal. I know it sounds like something out of Goosebumps or Courage the Cowardly Dog but it is not as campy as you might think. There is no resolve or “turns out it was just food poisoning” kind of ending. There is a living creature inside of my stomach, not some kind of parasite or metaphor for anxiety. When I lay in bed at night, I attempt to soak in the silence only to hear and feel the swishing and bubbling of this alien navigate my digestive tract like water through a plumbing system. It does not hurt but it feels uncomfortable, like constant constipation.
+# She Called Me While She Was Standing Right in Front of Me
+I walked quickly wherever I went. *Move with a purpose*, Sergeant Matthews said. It was drilled into me day after day during basic. That’s how I moved, confidently, shoulders back, chin up.
 
-A fullness after a holiday dinner is comparable to my constant everyday feeling. I turn in bed to relieve the feeling every single time but sometimes that pisses it off, leading to the suctioning tentacles crawling up my esophagus and into my throat. It feels gross like drinking sludge but it got caught mid-swallow. It is meticulous because it maneuvers in a way that does not suffocate me but causes gagging and heaving that would make food poisoning or morning sickness look pleasant. I remember one time it lasted up to 45 minutes, when I would try to throw up, the octopus would use its’ other tentacle to block my esophagus fully acting like a dam stopping flood waters. It is a disgusting hot feeling, a wave that keeps rising and crashing in my abdomen. I have tried purging the octopus many times.
+Tonight was different. 2 a.m., exiting downtown onto Bathurst Bridge with not a soul in sight. I walked leisurely. The brisk October night air was intoxicating. The moon hung proudly in the night sky, casting shadows over the many rail cars that lay out at rest below. The silhouette of the trees in Fort York Garden reminded me of the netting over my tent, a safe shroud of webbed darkness. The many towering high-rise condos ahead barely flickered with activity.
 
-I have tried the foulest cocktails known to man, laxatives, methods that many would look down upon but given my circumstances I think would at least be somewhat understandable. I have gotten close many times, but it takes those barbs on each suction and drives them into my lining, shredding my stomach along with my esophagus and throat, a sharp pulling that fills my belly with blood. I have gotten my hands on it, half out of my mouth and half inside of it. I tugged so hard the orange tentacles, pure muscle like a snake. I could not take it, through my tears I wanted it out but I could feel blood running down the corners of my mouth as though I were drooling, staining my shirt and dripping onto the carpet. I did not want to let go but I felt as though if I kept pulling, I would be forced out of the cage as well. I did let go, it scurried back into my mouth and dove smoothly down my gullet only to nestle so cozily in my stomach. I fell to the floor, I had practically thrown up blood. Is this the rest of my life? It was not always like this. How do I feel more trapped by it than it does by me?
+*Who the hell could live like that*, I thought idly.
 
-All it took was one absolute scarring incident from me to go from introverted but still fairly outgoing to borderline shut-in. I don’t like being anti-social, I would give anything to be able to go to a bar with my close friends again without beginning to feel utter panic, to feel my vision blur, and my forehead become glazed in sweat. That incident was so utterly horrifying that it makes simple trips to the mailroom of my apartment feel like a walk down death row to the electric chair. I realize the extreme nature of the description but once I both regale the incident and you take into account what it must have been like for me. I think you may have some more understanding as to why I shut myself away.
+As I walked across the bridge, I took a moment to soak in that peace and leaned against the railing.
 
-I was a fairly social person once, I would still say I was introverted but more so that I would love to go bar-hopping or shopping with friends but that I would recharge by cuddling in a warm blanket watching my favorite movies by myself at the end of the day. I used to snack on some trail mix or chips while winding down at the end of the day before the octopus but then when the octopus somehow came to be, every time I ate salty food. It would become very angry. Octopi are mollusks so it would make sense that food high in salt may hurt them. In turn, the octopus would hurt me back by digging those barbs. I looked it up and octopuses aren’t supposed to have barbs, only some squids and cuttlefish are but I also would reason that octopuses aren’t supposed to live in people’s stomachs either. It would dig the barbs into my stomach lining and slowly twist itself clockwise making my stomach stretch and squeeze.
+*Smoke ’em if you got ’em.* My ex-girlfriend’s mom howled in my mind. That pudgy Spanish fella was kind enough to hand me one as I exited the pub just 20 minutes before. Gave me the flipped one too, said something about it being lucky. We shared one more before I made my way to this railing on what I deemed to be a tranquil evening.
 
-It was so painful that it would make me throw up against my wishes due to the octopus’s movements and my body going into distress. After that discovery early on, I’ve tried avoiding food higher in salt. Then came the incident I’ve been alluding to all this time. My best friend’s name is Yuze, her family moved from China over to America when she was 5. We became best friends because we were neighbors. We went to school together, carpooled, played the same sports on the same teams, and even ended up working at the same hospital. Yuze’s parents owned a Chinese restaurant (now closed at the time of writing this due to her father’s declining health).
+A weekend was not enough to see such a sprawling city full of culture and vibrance. It was all I got before I had to head back to base. Who cares about all that anyway? I wasn’t here for culinary excellence and culture. I was here for Claire.
 
-One day after work, Yuze and I decided to get dinner at her family‘a restaurant, I guess more so she convinced me because she was bringing her boyfriend Rick to meet her parents for the first time and she thought me being there would help soften any tension. I was practically another child of theirs so this wasn’t unreasonable, especially since they would always tell Yuze to be more like me (even though I was always somewhat more of a troublemaker than her). I got to the restaurant around 6pm, they followed soon after. It wasn’t awkward being a third wheel since I was meeting Rick for the first time too. I remember sitting across from them in a booth.  
-“Linnea, this is my boyfriend Rick.” Yuze said as she gestured to Rick standing beside her.  
-I got up from my booth seat to shake his hand.  
-“Hey, nice to meet you Rick. I’m Linnea. Yuze has told a bit about you.” I shook his hand firmly.  
-“Same here. I’ve heard about you too. Glad to finally meet in person.” He said cheerfully as he gave a good handshake back.  
-We sat down chatted a bit, Yuze’s father came up to us. He met Rick, he was not pleased but hid it well (Yuze’s father has a clear indicator of when he is not happy. The indicator was lack of eye contact, I think he only looked at Rick once and did not shake his hand even when Rick tried). I tried to lighten the mood with a joke which seemed to make Yuze’s father at least not in complete misery. He took our food order before leaving shaking his head in the way he always does when he is grumpy.  
-We chatted some more. Had drinks and just overall had a good time. The food came. Gosh, I know it sounds horrible but I don’t remember what I ordered. I think my mind blocked it out to prevent me from associating Yuze and everything related to Yuze to that incident. I do remember one thing, the food was very salty and greasy. Don’t get me wrong absolutely delicious but rather just emphasizing that this was the highest caliber of sodium laden food. Initially I was fine. I was assuming because I was in a public place, maybe the octopus would behave more. How wrong I was.
+How sweet it was to meet someone like Claire in the short life we have. Like a confluence of pure, gentle spring water that’s waited to form an unstoppable rushing river all its life. That meeting, that confluence, only lasted a weekend as well, and I was not about to let that slip by. That river was going to form and rush around an eternity.
 
-It started the same initially, the stomach turning with the barbs. I fought it though, as though it were just a normal period cramp and kept a straight face as Yuze explained her most recent patient encounter. I kept a good face. The twisting and squeezing of my stomach went on and on. It felt like my stomach was taffy being stretched by a machine. Pulled then crushed, pulled then crushed. It suddenly stopped. Even though the pain was gone, I just knew something was wrong. Something was about to be very wrong.  
-“I mean why would you drink alcohol on blood thinners? Was that patient looking for a free hospital trip?” Yuze joked. She looked at me with concern.  
-“Linnea, are you ok? You aren’t looking to hot.” Yuze asked me with worry in her voice.  
-I opened my mouth to respond only to feel an explosion of food particles fly out of my mouth. This wasn’t like normal vomit.  
-The tentacles were pushing the food out of my mouth.  
-I could feel the head of the octopus in my mouth, choking me and causing my throat to bulge and my windpipe to clog.  
-I can see each tentacle sprouting from my mouth, as clear as it were my own hand inches away from my face. The tentacles were moving ravenously, throwing food everywhere and grabbing at whatever was on the table to flail as a weapon.
+So there I was, smoking the lucky cigarette and making my own destiny. Claire was just getting off her shift from the hospital and was only a 30-minute walk away from the pub. She should be home by now, but best to let her freshen up quickly before our fiery reunion. Patience was never my strong suit, but tonight wasn’t the night to risk speeding through a perfect moment.
 
-“JESUS CHRIST!” Ricky screamed as he sprinted away from the table toward the bathroom.
+I took one last drag of my cigarette before lazily flicking it over the edge onto the tracks below. Flashes of James Dean movies playing on my grandfather’s shitty TV inspired a level of coolness, albeit fleeting, as I fought the swarm of butterflies in my gut. *Only two directions to go.*
 
-“OH MY GOD!” Yuze shrieked, using her hands to wipe food out of her eyes and mouth as she attempted to leave the booth, only to trip and fall to the floor outside the booth seat.
+I turned to start making my way to Claire’s building when I stopped dead in my tracks.
 
-I grabbed at the tentacles, but they were so slick that they would just slide out of my hands. At one point I tried reaching my hand into my occupied mouth only to have those barbed tentacles with suctions to wrap onto my wrist and twist, which dug into my skin like a nail yet peeled it back as though it were a layer of an onion.
+Standing away from me at the end of the bridge was a woman. Her blonde hair floating on the breeze shrouded her face, especially from this far away. Her red heels glittered in the moonlight with a glimpse of her finely toned yet delicate calf showing her sun-kissed skin, a remnant from that perfect summer. Her favorite pendant catching the moon like a glowing firefly.
 
-My vision began tunneling, I couldn’t breathe. I heard the screams of patrons and their children crying as the octopus rampaged throwing plates and glasses. Yuze’s father emerged to see me. I will never forget our eyes meeting. I’ve never seen a look of a man that embodied fear as much as it did heartbreak in one expression. The frail man ran towards me. Tears running down my cheeks as I strained against the octopus and for air. He grabbed a salt shaker off a nearby table and threw it dead center of where my mouth would be. The octopus didn’t make a sound but I could feel it tensing and shriveling before retracting back into my mouth and falling into my stomach.
+It was her. It was Claire.
 
-I took a giant gasp for air, I fell to my knees crying like a child, drool and bits of food caked around my mouth and chin. It was foul. I never felt like I couldn’t control my body before in that moment I was no more than a machine. It wasn’t the end. I began to vomit, I vomited ink. Black oily substance, like a syrupy waterfall from my mouth on my hands and knees for what felt like hours. Yuze and her mother cleared out the customers, I don’t know what they told them since I had other things going on at that time but whatever they told them must have been convincing since they regained business soon after.
+Funny how all those days of training and building mental toughness fade all in an instant. I wanted to chuckle, but instead found my mouth agape at the sight of the reason I flew all the way here.
 
-They stood at the kitchen doorway as I just continued to let the ink drip from my mouth. I would try to close my mouth but it would only fill like a water balloon before I had to let it flow out so I could breathe. I was on my hands and knees for an hour. I turned their carpet black.
+*Move with a purpose*, I thought as I stepped one foot in front of the other.
 
-After an hour, I finally sat up. I remember the first set of eyes I met was Yuze’s. I just began to ball. I felt so awful not only physically but for everything, for ruining her date and her introducing her boyfriend to her parents. I potentially ruined the reputation of the restaurant they worked so hard to build and the people who were like family to me. I also felt awful because I felt as though I was selfish in that moment, I didn’t even think about the octopus only what I could do to make myself feel as normal as possible when I should have been more cautious.
+*How sweet it will be to hold her again, just like that perfect August night, to press my lips to hers and breathe in her soul as I cup my hands around behind her ears, drinking in as much of her as I can.*
 
-I don’t want to get into every detail since it’s very personal but they now know I have an octopus living in my stomach, Yuze and I are still good friends though we only hang out at my apartment now, Yuze’s parents sometimes drop off food for me (they make sure it’s low sodium food) but they now look at me with more fear. Fear of the octopus or fear for me, it is unclear which. I haven’t been able to look Yuze’s father in the eye since which makes me feel awful but I can never shake the look he gave me, how dreadful it made me feel. Truly, a deer in headlights situation.
+I felt a vibration resonating within me.
 
-Yuze and Ricky broke up a couple of months later and about a month after the incident I got my positions switched to remote so I can work from home. I would give anything to be able to walk back into that restaurant and eat like everybody else. I wish I could be out in public without fear of looking like something out of a nightmare. This octopus has taken so much from me, I wonder what more it will take from me.
+*Wait.* I fumbled through my pocket to realize it was a call. *Odd at this hour. I’m right where I need to be.*
 
-It is a silly scenario; it continues to be. I can't deny as I confess to my situation the absurdity of it being verbalized or typed out. Many of you already know of my struggles, a constant feeling of fullness or a traumatizing incident to keep me contained in my apartment out of fear. Today, I want to tell you of the other things that have been taken from me. Parts of my freedom, pieces of my soul, and slices of my humanity. Each being lessened each and every day. I should clarify one last thing; the octopus may make me feel like I am eight to nine pregnant, but it certainly does not make me look like it. I read somewhere that technically speaking an octopus can squeeze itself into a pickle jar but I cannot confirm it. All I can say is that if you were looking at me, you would never know what lies inside.
+I pulled the phone out to silence it when, flashing brightly in the dim night, my phone showed a photo of a woman. Her smile lit up the center, her green bucket hat playfully resting on her head, lips glistening from freshly applied gloss, striking blue eyes that I got lost in every time I saw them. And in large, bold lettering: Claire.
 
-Exercise, everything from dancing to running even weightlifting are tasks I can no longer do. It is as though I am constantly waterlogged. Last time I tried to run, I could feel the mass of this living creature in my stomach move as a heavy wave hitting the bottom of lungs before bouncing off of what I can only guess to be my bladder based off of the fact the force of it caused me to relieve myself, I remember I bawled so hard because I had to walk home and I could not even control my own bladder as an adult woman. I felt like a giant disgusting baby even though I knew there was nothing I could do, it was not something I wanted to happen. It just did. I used to love dancing, now the movements make me feel as though I am balancing full martini glasses on a tiny tray and I happen to be on roller skates. The movements went from light and freeing to heavy and nauseating. Not to mention, how angry the octopus became after, it would scratch my stomach lining with it's strange barbs to express it's discontentment with my health-improving acts. I gave up exercise though it was a solution for my misery, it also somehow made it worse. Now, I just take walks on a treadmill and eat as healthy as I can.
+Confused, I looked up again. Claire stood right there facing away from me, stoic and confident. But that was her. That had to be her. She knew I was on my way.
 
-Speaking for long periods of time, I have learned as time has gone on that it can hear me. I have no clue as to whether it can understand me but on multiple occasions it has made it clear that I can be too loud for it. I barely speak nowadays. On phone calls, I try to keep it to a 15-minute minimum and most times even that is pushing it. When I talk too long, it slithers one of it's tentacles up my esophagus into my throat and wraps the tentacle around my larynx only to squeeze it tightly, I can feel each fiber of my larynx being pulled like an exercise band being stretched too far. Usual I immediately shut up and have to stay quiet for at least 10 minutes. That includes quiet breathing, no major movements (that includes something as simple as going from sitting to standing), and being as still as possible. In a way, embodying the phrase "walking on eggshells". By extension, I have to listen to music and TV differently, I learned the hard way that it hates when I used headphones or earbuds.
+I looked down again and figured I would play along.
 
-Sneezing and coughing, it absolutely has minimal tolerance for these two. When you sneeze or cough, your core tightens. It would be like a wall in your home suddenly slamming against you. It would make anyone mad, the issue is that it's home is my body. It begins to thrash and push it's tentacles against my stomach stretching my stomach like bread dough being pulled taut. It's painful, it always makes me fall to the ground. It's a gut punch, quite literally. Simple acts such as sneezing cause me immense anxiety because I know what is coming next. Imagine that a woman afraid of her own coughs and sneezes. A woman afraid of her own body, a prisoner to something in her body. I wear a mask inside my home practically 24/7 to reduce sneezes or coughs as much as possible.
+“Well, hello, little angel. Couldn’t wait another 20 meters?”
 
-The biggest one I wanted to touch on was privacy. I am never alone but fully by myself because at least a human would have given me the mercy of death. When I relieve myself, I am reminded of it by the black inky liquid in the toilet bowl. When I take a hot shower, I can feel it gleefully move around my stomach in response to the warmth. Eating is a calculated activity, even the way I get out of bed is an act controlled by something not by me. I am more comparable to a carnal robot being maneuvered than a living human. I am not living anymore, I am simply existing, and I would give nothing more than to live again.
+“Jason, I have to tell you something.”
+
+“Go ahead. I’ll be right behind you shortly.”
+
+“You should go home. I mean. I can’t do this. I’m not ready.” Her voice trembled.
+
+“Wait, what are you—”
+
+“I know how much we’ve become so close since we met. But I realized that I’m not ready for this. I was just starting to be okay alone, but we’ve been moving too fast. You’ve done nothing wrong. I just know that I can’t meet you at the same emotional level of commitment right now, and that’s not fair to you. I’m sorry. Really so sorry. I know you came all this way. I just can’t.”
+
+I stared at Claire’s back, and only just then noticed that her arms hung at her sides, not moving.
+
+“Claire, wait. Why not just face me and we can talk? I’m literally right here. I respect if you don’t want me to come up, but can we not just talk for a second?”
+
+“I really can’t,” she sobbed. “I have to go. My bus is just pulling up.”
+
+Silence.
+
+*There’s no bus around. Just me here and Claire at the end of the bridge. What the fuck is happening? There’s no way after all the hours-long talks we had, this can happen. And what bus? She’s right here.*
+
+A text notification.
+
+*I know you’re close by, but I’m going to stay with my parents. Again, I can’t tell you enough how sorry I am.*
+
+Shuddering, I looked up to see Claire still standing there, unmoving. Only two directions to go.
+
+Despite my confusion, Claire still captivated me just as much as the night I first saw her. The breeze cooled me to the core alongside the unshakable feeling that something was unimaginably off. Her arms hadn’t moved an inch, nor had her delicate frame. *How the hell did she text me? Is this some kind of sick joke?* I couldn’t believe for one moment that Claire would play such an off-colour prank. It wasn’t in her character. And that’s what I loved about her. She wasn’t trying to steal the spotlight. She shone like a perfect rock you find on a beach somewhere after sifting through to find a few good skippers. She cared deeply for those around her and was so in tune with where and who she was. Remembering this and taking her in from only a hundred paces away, I could only recall how I felt when I first saw her on that summer night on the other side of the country.
+
+I started walking toward her. *Move with a purpose.* It was all I could think to keep my head on straight despite what had just happened.
+
+*Move with a purpose.*
+
+I could now make out the base of her slender neck and how much we both loved having my hand there.
+
+*Move with a purpose.*
+
+Only 5 meters to go.
+
+“Jason?” she called, still facing away from me, so I barely registered it as a whisper.
+
+I stopped again. That was her voice. Unmistakably, hers. *What a dumb gag.* Not to mention the night chill had started to turn from refreshing to uncomfortable. Time to savour the moment I flew all this way to have.
+
+I reached out my hand and gently placed it on her shoulder, yet she still did not turn. *Maybe this is a girl thing. Wait until the last moment to maximize the romance or something.*
+
+“Claire, what’s got into you tonight? You had my head spinning for a second back there.”
+
+No response.
+
+*Okay, I get it. Let’s get to the moment we’ve been dreaming about for months now.* 
+
+I slowly turned Claire around and guided her in close to me. She smelled like daisies and vanilla. One more stimulated sense nearly sent me over the edge. As I turned her into me, her head turned to the ground. An overwhelming urge to comfort her swept over me as I placed my hand exactly where I dreamed to place it ever since I arrived. As my cool hand tucked under and behind her ear and through her soft hair, I gently turned her head upward to face me.
+
+It was as if the world stopped turning, the city lights went out, and the ground disappeared beneath us and all that remained was me and her floating in the moonlight. Just inches from her perfect glistening lips, I noticed all but too late that her pale blue eyes did not rise to meet mine. In the place of the gateways to her soul lay nothing but tanned skin.
+
+*Move with a purpose*, I thought in a feeble attempt to steel my panic.
+
+*Move with a p-*
+
