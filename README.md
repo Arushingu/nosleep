@@ -1,101 +1,296 @@
-# She Called Me While She Was Standing Right in Front of Me
-I walked quickly wherever I went. *Move with a purpose*, Sergeant Matthews said. It was drilled into me day after day during basic. That’s how I moved, confidently, shoulders back, chin up.
+# The Woman at the Water's Edge
+There are certain things I only do when I'm on vacation. Little guilty pleasures that remind me of being younger, back when life seemed a little less complicated.
 
-Tonight was different. 2 a.m., exiting downtown onto Bathurst Bridge with not a soul in sight. I walked leisurely. The brisk October night air was intoxicating. The moon hung proudly in the night sky, casting shadows over the many rail cars that lay out at rest below. The silhouette of the trees in Fort York Garden reminded me of the netting over my tent, a safe shroud of webbed darkness. The many towering high-rise condos ahead barely flickered with activity.
+One of those is sneaking away early in the morning with a cup of coffee and a cigarette.
 
-*Who the hell could live like that*, I thought idly.
+I quit smoking years ago, but once or twice a year, usually when I'm somewhere near the ocean, the urge comes back. Maybe it's a Gen X thing. A leftover from the days of grunge music, smoky nightclubs, and staying out until three in the morning without giving much thought to tomorrow.
 
-As I walked across the bridge, I took a moment to soak in that peace and leaned against the railing.
+Whatever the reason, I still enjoy those rare moments. A little time to myself, away from responsibilities, with nothing particularly important to think about.
 
-*Smoke ’em if you got ’em.* My ex-girlfriend’s mom howled in my mind. That pudgy Spanish fella was kind enough to hand me one as I exited the pub just 20 minutes before. Gave me the flipped one too, said something about it being lucky. We shared one more before I made my way to this railing on what I deemed to be a tranquil evening.
+It was a little before five in the morning on Anna Maria Island when I slipped out of our vacation rental. My wife was still asleep, and I had no intention of waking her.
 
-A weekend was not enough to see such a sprawling city full of culture and vibrance. It was all I got before I had to head back to base. Who cares about all that anyway? I wasn’t here for culinary excellence and culture. I was here for Claire.
+I grabbed my coffee, a cigarette, and my phone, then headed toward the beach.
 
-How sweet it was to meet someone like Claire in the short life we have. Like a confluence of pure, gentle spring water that’s waited to form an unstoppable rushing river all its life. That meeting, that confluence, only lasted a weekend as well, and I was not about to let that slip by. That river was going to form and rush around an eternity.
+The island was quiet. Not the peaceful kind of quiet you notice during the day, but that peculiar stillness that settles over a place when nearly everyone is asleep.
 
-So there I was, smoking the lucky cigarette and making my own destiny. Claire was just getting off her shift from the hospital and was only a 30-minute walk away from the pub. She should be home by now, but best to let her freshen up quickly before our fiery reunion. Patience was never my strong suit, but tonight wasn’t the night to risk speeding through a perfect moment.
+Above me, the moon was bright, surprisingly bright. Its light spread across the sand and reflected off the Gulf, illuminating the beach enough that I could clearly make out the waves as they rolled toward shore.
 
-I took one last drag of my cigarette before lazily flicking it over the edge onto the tracks below. Flashes of James Dean movies playing on my grandfather’s shitty TV inspired a level of coolness, albeit fleeting, as I fought the swarm of butterflies in my gut. *Only two directions to go.*
+There was something beautiful about it. The entire beach seemed washed in a pale, silvery light.
 
-I turned to start making my way to Claire’s building when I stopped dead in my tracks.
+I remember thinking I couldn't have picked a better morning to sneak away.
 
-Standing away from me at the end of the bridge was a woman. Her blonde hair floating on the breeze shrouded her face, especially from this far away. Her red heels glittered in the moonlight with a glimpse of her finely toned yet delicate calf showing her sun-kissed skin, a remnant from that perfect summer. Her favorite pendant catching the moon like a glowing firefly.
+Along the beach were several wooden benches set back from the water. Most had little brass plaques attached to them, memorials dedicated to people who had loved this place enough that someone wanted to remember them here.
 
-It was her. It was Claire.
+I picked an empty bench, sat down, and lit my cigarette.
 
-Funny how all those days of training and building mental toughness fade all in an instant. I wanted to chuckle, but instead found my mouth agape at the sight of the reason I flew all the way here.
+I was wearing yesterday's shorts and T-shirt, still a little dirty from sunscreen and sand. I hadn't bothered to shower or change. At five in the morning, who was going to care?
 
-*Move with a purpose*, I thought as I stepped one foot in front of the other.
+I took a sip of coffee, enjoyed that first familiar rush of nicotine, and opened my phone to check the previous day's stock market prices.
 
-*How sweet it will be to hold her again, just like that perfect August night, to press my lips to hers and breathe in her soul as I cup my hands around behind her ears, drinking in as much of her as I can.*
+That's when I noticed her.
 
-I felt a vibration resonating within me.
+A woman walked past my bench, perhaps fifteen feet away, heading directly toward the water.
 
-*Wait.* I fumbled through my pocket to realize it was a call. *Odd at this hour. I’m right where I need to be.*
+She startled me because I hadn't heard her approaching.
 
-I pulled the phone out to silence it when, flashing brightly in the dim night, my phone showed a photo of a woman. Her smile lit up the center, her green bucket hat playfully resting on her head, lips glistening from freshly applied gloss, striking blue eyes that I got lost in every time I saw them. And in large, bold lettering: Claire.
+The moonlight was bright enough that I could make out her profile, although I couldn't see her face clearly.
 
-Confused, I looked up again. Claire stood right there facing away from me, stoic and confident. But that was her. That had to be her. She knew I was on my way.
+What immediately struck me was how she was dressed.
 
-I looked down again and figured I would play along.
+She wore what appeared to be a very nice outfit, something you might wear to church or a formal dinner. Her hair was carefully pulled into a bun. Everything about her looked deliberate and perfectly arranged.
 
-“Well, hello, little angel. Couldn’t wait another 20 meters?”
+It seemed like an awful lot of trouble to go through before sunrise just to walk on the beach.
 
-“Jason, I have to tell you something.”
+I didn't want to make her uncomfortable by staring, especially since we were the only two people out there, so I lowered my eyes and returned to my phone.
 
-“Go ahead. I’ll be right behind you shortly.”
+A few seconds passed.
 
-“You should go home. I mean. I can’t do this. I’m not ready.” Her voice trembled.
+Curiosity got the better of me.
 
-“Wait, what are you—”
+I looked up.
 
-“I know how much we’ve become so close since we met. But I realized that I’m not ready for this. I was just starting to be okay alone, but we’ve been moving too fast. You’ve done nothing wrong. I just know that I can’t meet you at the same emotional level of commitment right now, and that’s not fair to you. I’m sorry. Really so sorry. I know you came all this way. I just can’t.”
+She was farther away now, still walking toward the Gulf. The moon illuminated her figure against the darker water.
 
-I stared at Claire’s back, and only just then noticed that her arms hung at her sides, not moving.
+And then something happened that I still cannot explain.
 
-“Claire, wait. Why not just face me and we can talk? I’m literally right here. I respect if you don’t want me to come up, but can we not just talk for a second?”
+She didn't fall.
 
-“I really can’t,” she sobbed. “I have to go. My bus is just pulling up.”
+She didn't turn.
 
-Silence.
+She didn't walk into the water.
 
-*There’s no bus around. Just me here and Claire at the end of the bridge. What the fuck is happening? There’s no way after all the hours-long talks we had, this can happen. And what bus? She’s right here.*
+She simply...
 
-A text notification.
+Burst.
 
-*I know you’re close by, but I’m going to stay with my parents. Again, I can’t tell you enough how sorry I am.*
+That's the only word I can come up with.
 
-Shuddering, I looked up to see Claire still standing there, unmoving. Only two directions to go.
+There was no sound. No flash of bright white light. Nothing like the special effects you see in movies.
 
-Despite my confusion, Claire still captivated me just as much as the night I first saw her. The breeze cooled me to the core alongside the unshakable feeling that something was unimaginably off. Her arms hadn’t moved an inch, nor had her delicate frame. *How the hell did she text me? Is this some kind of sick joke?* I couldn’t believe for one moment that Claire would play such an off-colour prank. It wasn’t in her character. And that’s what I loved about her. She wasn’t trying to steal the spotlight. She shone like a perfect rock you find on a beach somewhere after sifting through to find a few good skippers. She cared deeply for those around her and was so in tune with where and who she was. Remembering this and taking her in from only a hundred paces away, I could only recall how I felt when I first saw her on that summer night on the other side of the country.
+Instead, her entire figure seemed to break apart into thousands of tiny particles, like someone had set off a silent glitter bomb.
 
-I started walking toward her. *Move with a purpose.* It was all I could think to keep my head on straight despite what had just happened.
+I remember the colors distinctly.
 
-*Move with a purpose.*
+Mustard yellow.
 
-I could now make out the base of her slender neck and how much we both loved having my hand there.
+Magenta.
 
-*Move with a purpose.*
+Tiny specks of both colors scattering outward for what couldn't have been more than a fraction of a second.
 
-Only 5 meters to go.
+And then they were gone.
 
-“Jason?” she called, still facing away from me, so I barely registered it as a whisper.
+So was she.
 
-I stopped again. That was her voice. Unmistakably, hers. *What a dumb gag.* Not to mention the night chill had started to turn from refreshing to uncomfortable. Time to savour the moment I flew all this way to have.
+I sat completely still.
 
-I reached out my hand and gently placed it on her shoulder, yet she still did not turn. *Maybe this is a girl thing. Wait until the last moment to maximize the romance or something.*
+My cigarette burned between my fingers.
 
-“Claire, what’s got into you tonight? You had my head spinning for a second back there.”
+I stared at the exact spot where she had been standing, waiting for my eyes to adjust, waiting for her to reappear, waiting for anything that might explain what I'd just witnessed.
 
-No response.
+Nothing.
 
-*Okay, I get it. Let’s get to the moment we’ve been dreaming about for months now.* 
+Only the Gulf.
 
-I slowly turned Claire around and guided her in close to me. She smelled like daisies and vanilla. One more stimulated sense nearly sent me over the edge. As I turned her into me, her head turned to the ground. An overwhelming urge to comfort her swept over me as I placed my hand exactly where I dreamed to place it ever since I arrived. As my cool hand tucked under and behind her ear and through her soft hair, I gently turned her head upward to face me.
+Only the moonlight shimmering across the waves.
 
-It was as if the world stopped turning, the city lights went out, and the ground disappeared beneath us and all that remained was me and her floating in the moonlight. Just inches from her perfect glistening lips, I noticed all but too late that her pale blue eyes did not rise to meet mine. In the place of the gateways to her soul lay nothing but tanned skin.
+I looked down at my coffee, then at the cigarette.
 
-*Move with a purpose*, I thought in a feeble attempt to steel my panic.
+Had I imagined it? Was I still half asleep? Had the darkness played some trick on my eyes?
 
-*Move with a p-*
+But the moon was so bright. I could see the water clearly. I could make out the individual waves as they broke along the shoreline.
 
+And I had seen her just as clearly.
+
+There was something else.
+
+Just before she disappeared, I thought I'd heard her speak.
+
+One word.
+
+"Carl."
+
+At least, that's what it sounded like.
+
+I didn't know anyone named Carl. I couldn't remember the last time I'd even thought about that name.
+
+Why would she say it?
+
+And more importantly, why had I heard it?
+
+I sat there for several minutes, trying to make sense of everything.
+
+My mind wandered through every possible explanation.
+
+A ghost?
+
+I'd never really given ghosts much thought. I suppose I've always been open to the possibility that there are things in this world we don't fully understand.
+
+But what I saw didn't resemble anything I'd ever heard described as a ghost.
+
+She hadn't been transparent. She hadn't floated above the sand or appeared in some misty white form.
+
+She looked completely real.
+
+Until she wasn't.
+
+Then another possibility occurred to me.
+
+What if she wasn't a ghost at all?
+
+I'd read articles over the years about parallel universes. The idea that our universe might be only one of countless others, existing alongside realities we cannot see or interact with.
+
+What if, somehow, for a brief moment, two of those realities had overlapped?
+
+Maybe the woman had been walking along a beach in another version of Anna Maria Island. A place that looked exactly like ours, with the same sand, the same water, and perhaps even the same moon hanging overhead.
+
+Maybe in her world it wasn't five in the morning.
+
+Maybe it was the afternoon.
+
+Maybe she was dressed for a wedding, or a dinner, or some special occasion.
+
+And for reasons neither of us could possibly understand, I had been allowed to see her.
+
+Just for a few seconds.
+
+Then whatever invisible boundary separated our worlds had snapped back into place.
+
+Was that what the strange burst of color had been?
+
+Not an explosion, but the instant two realities separated?
+
+I wondered whether she had seen me.
+
+Had she noticed a middle-aged man sitting alone on a bench, wearing yesterday's clothes, holding a cigarette and staring at a glowing phone?
+
+Or had I been just as invisible to her as she should have been to me?
+
+The thought bothered me more than the possibility of a ghost.
+
+Because if two universes could briefly touch, even for a fraction of a second, what else might slip through?
+
+Eventually, I put out my cigarette and stood up.
+
+The moon was beginning to sink toward the horizon, and the first faint hints of morning were appearing in the eastern sky.
+
+I walked back to the rental, telling myself that by breakfast I'd probably have convinced myself it was some strange trick of the light.
+
+But I couldn't forget those colors.
+
+Mustard yellow.
+
+Magenta.
+
+And that single word.
+
+Carl.
+
+Two evenings later, my wife and I walked down to the same stretch of beach to watch the sunset.
+
+It was one of those beautiful Florida evenings when the Gulf seems almost motionless, the sky turning shades of orange and pink as the sun slowly disappears into the water.
+
+We found an empty bench and sat together.
+
+I recognized the area immediately.
+
+It was the same row of memorial benches where I'd sat that strange morning, although this one was a couple of benches farther down.
+
+I hadn't told my wife about what I'd seen.
+
+To be truthful, I wasn't sure how to explain it without sounding ridiculous.
+
+We sat talking for a while, watching people stroll along the shoreline. Children were playing in the sand, and a few couples were taking pictures of the sunset.
+
+Everything seemed so ordinary.
+
+Then, as my wife stood to take a photograph, I noticed the little brass plaque attached to the bench.
+
+I leaned forward to read it.
+
+IN LOVING MEMORY OF CARL AND ELEANOR
+
+TOGETHER FOREVER, WHERE THE GULF MEETS THE SHORE
+
+For a moment, I couldn't move.
+
+Carl.
+
+There was that name again.
+
+The name I'd heard—or thought I'd heard—spoken by a woman who had vanished into the moonlight two mornings earlier.
+
+I looked toward the water.
+
+It was almost exactly where she had disappeared.
+
+My wife noticed I had gone quiet.
+
+"What's wrong?" she asked.
+
+"Nothing," I said. "Just reading the plaque."
+
+She glanced at it and smiled.
+
+"That's sweet."
+
+I nodded.
+
+But my mind was racing.
+
+Had the woman been Eleanor?
+
+Had she somehow returned to a place she loved, searching for someone she'd lost?
+
+Or was the explanation something stranger?
+
+What if, in another universe, Carl and Eleanor were still alive?
+
+What if they still came to this beach together, just as my wife and I were doing now?
+
+Perhaps in that other reality, the bench wasn't a memorial at all.
+
+Perhaps Carl was waiting somewhere along the shoreline, and Eleanor had simply been walking toward him.
+
+And maybe, for one brief moment, I'd witnessed a tiny piece of their world.
+
+I looked again at the plaque.
+
+Together forever, where the Gulf meets the shore.
+
+The words seemed different now.
+
+Not necessarily a promise of life after death.
+
+Perhaps a promise that somewhere, in some version of existence, two people who loved each other never really had to say goodbye.
+
+My wife took my hand.
+
+"Ready to go?"
+
+"Yeah," I said. "I'm ready."
+
+We started walking back toward the rental as the last bit of sunlight slipped beneath the horizon.
+
+I glanced over my shoulder one final time.
+
+The bench was empty.
+
+Beyond it, the Gulf stretched endlessly into the fading light.
+
+I still don't know what I saw that morning.
+
+Maybe it was a ghost.
+
+Maybe it was a trick of the moonlight and a tired mind.
+
+Or maybe the universe is far stranger than we realize, and the boundaries between what is real and what is possible aren't quite as solid as we believe.
+
+But there's one thought I haven't been able to shake.
+
+If I really did glimpse another universe that morning, and Eleanor was simply walking along a beach in her own world...
+
+What did she see when she looked back at mine?
+
+And more importantly...
+
+Did she go home that morning and tell Carl about the strange man sitting alone on a bench who vanished in a burst of mustard yellow and magenta light?
