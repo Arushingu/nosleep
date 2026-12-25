@@ -1,102 +1,93 @@
-# I Go to Hell for Ten Minutes Every Night [Part 2]
-[**\[Part 1\]**](https://www.reddit.com/r/nosleep/comments/1xqykdb/i_go_to_hell_for_ten_minutes_every_night/)
+# still here...
+Lets go back a couple of years ago.. 2024. I was 31 years old and a bartender at a small dive bar. I had been working there for a couple of years and I had made some friends, different regulars as well as my coworkers. I met a girl that was my soul best friend there. We did EVERYTHING together, including getting into trouble.
 
-Wow, this got a lot more attention than I thought it would. The comments that I received were helpful and I’m thankful for the support. These last two days have been pretty terrible—I haven’t slept much and when I do sleep my dreams are all about her.
+Well one night in early 2024, we did a fun thing after work and got absolutely wasted! We convinced some guy we had met that it would be fun to ride in the bed of his truck around the neighborhood of the bar. He obliged. We had so much fun until it wasn't fun anymore...
 
-So believe me when I tell you that your kind words meant a lot to me.
+He took a sharp turn and went a little too quickly and we both fell out of the truck. Broken boned and completely wasted, my friend and I lay on the ground. We were both rushed to the hospital where I suffered a broken leg as well as a fractured skull. My friend ended up breaking her ribs. She had tried to hold onto the truck and I had not. 
 
-I need to catch you all up, because so much has happened. Right off the bat I noticed that I messed up. As I rolled back from my desk after writing my first post it hit me. I forgot about her phone!
+She got sent home with instructions on how to care for her ribs, but there was not much the hospital could do for her. For me however, I got to spend a week in the hospital with a leg that needed surgery as well as a major concussion and a fractured skull. Yay! it was horrible! 
 
-We were naked over there because we had slept that way. That meant that her clothes, purse, and phone were all in my apartment. I mean, I saw them that first day and I put them away, but I didn’t mess with anything. That means that it was turned on and pinging from my place for three full days.
+Not only was I out of work for 4 months, but I also was now susceptible to seizures and some memory loss. Not crazy memory loss, thank goodness, but just little things.. like when I put on makeup again for the first time I couldn't remember if I put on foundation first or mascara. It was just little things but it did suck while I was healing. 
 
-Well, it’s off now and I even pulled the SIM like they do in the movies. There were a lot of notifications, and I don’t know if they can track it here or anything like that. I’m absolutely terrible with technology. It’s got me worried, though, because that cop came back by to see me.
+I also was mixing up my words, but the doctor said that it would heal over time and that I would be back to normal while my concussion healed and my fracture healed. It was all still very horrifying because I am an avid reader and it was tricky for me to read for about 4 weeks. 
 
-It was at lunchtime the day before yesterday. I’ve been using my sick days, so I was at home. My laptop was open on the kitchen counter and I was having a chat with an expert (more on him in a minute). That’s when the detective knocked on my door.
+This is when I started to see things.. it started while I was healing in bed and I would see something move in my peripherals.. I would look and nothing was there. I would see my then boyfriend who was taking care of me since I couldn't walk for the first 6 weeks and I would be talking to him from my room into the kitchen because I could have swore I saw him. 
 
-I looked through the peep hole and saw him out there. He’s an older guy, maybe in his late fifties, with a shaved head and a well-groomed beard. He was wearing a tan suit with a brown leather coat.
+Since I was disabled I couldn't just walk into the kitchen so I would keep calling for him and he wouldn't be there. He did have a job and so would be there. When he would get home I would ask him if he had heard me calling for him and he would tell me no babe, I was at work. It would just confuse me so badly. 
 
-“Hey, you are still alive?” he rasped. “Talked to your boss yesterday and she said you were feeling puny. Good to see you up and about.”
+At my first follow up appointment, I told my doctor what I was seeing and he said that it was because of some of the damage I had caused when I fractured my skull, but that it should go away. I told him it was a little scary for me to be seeing these things. He asked me which side I would normally see them from and it was always my right side and he said it was because I damaged my left side of my brain and that was normal. 
 
-“Yeah,” I said. “It’s been a rough few days. You might not want to get too close to me unless you like running to the bathroom.”
+It made me calmer to know that it was normal, but that doesn't mean that it wasn't scary. I was also on some pain killers and that was seeming to take over for a little bit too. Every time I took my medication for pain, I would see much more "normal" figures moving around me. 
 
-“I think I’ll risk it. Mind if I come in?”
+I don't know if any of you have been put on opioids for pain after surgery or anything like that but they are highly addicting. And safe to say that I got addicted and it opened the door for all of the terrible things I did to my body before I went sober. I started doing all sorts of drugs because there was always pain in my body after the accident. 
 
-I stepped aside so he could enter, and Detective Shugart took a moment to turn and look around. As he turned back towards me I saw his eyes linger on my computer. They flicked back my way and he shot me a toothy grin.
+I couldn't run normally, and working out was harder ever after I was healed. I just felt like I messed up my whole life. Drugs and alcohol was a way to get away from it all and just go into a numb state. The only issue was that now these things I was seeing, were coming from all directions and now they were talking, but I was so strung out all the time that I just ignored them or talked back. 
 
-“I like your place, Will. Plenty of space for a young man on his own. What are you, twenty-three?”
+That was when I met this lady named Lisa. I was prompted to go to NA or AA or something like that because I was coming to work piss drunk or out of my mind on drugs. If I didn't get together I would lose everything that I worked for. So I decided to go. I was drunk when I went and listened to all these people and just felt like a stranger. I hated it.
 
-“Twenty-four for a couple of months now. Can I help you with something, Sir?”
+After the meeting I was trying to gather all my things to get out of there as fast as possible when I was approached by Lisa. She's an older woman who was one of the main people there. She was a sponsor and she made it a point to welcome me to the group and that she would love to see me come back. I had anxiety because there was no way you would think I was sober.
 
-His smile only broadened. “Well, I hope so. I wanted to talk to you about our last conversation. You remember, a few days ago. I only ask because, looking back on it, it seems like you might have a condition.”
+But she didn't judge me, she didn't make me feel bad. she didn't point it out that she knew I was drunk. she just smiled at me and told me that it would be nice to see me again whenever I could come back for another meeting. She gave me her number and told me to contact her whenever I needed someone to talk to. 
 
-When I didn’t reply he just went on.
+That was really reassuring but also I felt like I phony. I felt like I would never go back. But then I had these things in my vision, I don't think they are ghosts, but more like nightmares that walk straight through my head and into reality. They looked almost human but something was always slightly off about them. I had gotten so used to them, because the last time I remember being totally sober was the night before I broke my leg. During the hospital I was on pain killers and morphine, all that stuff and then straight after to all the other medications I was on.
 
-“Yeah, you told me it had been a week since you’d seen the girl. You know, Maia? Pretty little thing. She’s your girlfriend, right Will?” He pulled a picture of her out of his pocket and held it up to me. “This girl, right here.”
+Then my addiction and thats all she wrote. Drinking was almost everyday, but drugs were everyday for me. I didn't know how to function without them, but I also knew I was killing myself slowly through treating my body so badly. 
 
-“I mean, we… we’ve gone out a few times.” I remember that I stuttered.
+So, I had to get sober and I had to have people help me. Over time Lisa was so good to me and helped me to get sober. She was there when I was withdrawing, there when I wanted to harm myself, there when I was thinking about just drinking instead of drugs. She helped me through it all and before I knew it I was actually becoming sober. 
 
-“A few, that’s good Will,” he said. “Her mom confirmed that. She said it was three times now, with the last one being four days ago. That’s less than a week, Will. So you can imagine my concern for your uh… faculties.”
+I never thought it possible for me. And these real life nightmares I was seeing started to become fewer and fewer. I was starting to really see a brightness in my life. Thank God. And it really felt good to not feel hungover all the time, and I was also saving a lot of money. 
 
-I couldn’t think of what to say and I just stared at him. I knew that it made me look guilty as hell, but I thought more stammering would be even worse. The cop was good at what he did and he had me rattled. The way he kept saying my name took me right back to high school and every talking to I ever got. I couldn’t stay silent forever, though. I had to say something to get him to back off.
+Then one day I went to collect my 6 month chip and I was so happy to receive it. I texted Lisa and I was so proud to be walking to grab my chip in front of her. But when I got there, she wasn't there. I called and her phone went straight to voicemail. I felt lost all of a sudden. 
 
-“I should have told you the truth, officer,” I said, trying to sound as dumb and immature as I figured he already thought I was. “I’m sorry, but I’m worried out of my mind about her and I was scared because I knew it would make me a suspect. If you were so busy investigating me I was afraid that it might keep you from looking for her.”
+I still walked up to get my chip and that was really nice, but I really wanted to talk to Lisa. Then I went the next day and so on and so on. I couldn't find her. I couldn't reach her and in my head I felt like she was avoiding me or I did something to upset her. 
 
-Shugart’s smile slowly faded as I explained myself and his expression transformed into one of concern. He nodded at me and placed a hand on my shoulder.
+Finally, I reached out to another member of the NA, Matt,  and asked about Lisa and Matt sounded confused, "Lisa? But.. why.." and then the phone got disconnected. I tried to call back and call back and no one was answering me. I didn't know what I was doing wrong. 
 
-“I can understand that, Will,” he said. “But you’ve got to be honest with me. See, I can always tell when someone lies to me. I wouldn’t be good at my job if I couldn’t. Your lie made you suspicious, son, and that gets my hair up. A thing like that slows an investigation for an old bloodhound like me. You made me waste a whole day tracking your trail, Will. If you’d been honest I could have used that time looking elsewhere.”
+The next day I saw Matt at another meeting and I waited until the meeting was over and I pulled him over..
 
-I swallowed hard and let my eyes widen for him. I hoped I wasn’t overplaying it. I could see him watching everything, measuring every tic. When I thought it had been long enough I asked him where they were in the investigation.
+"Matt, I don't know what happened on the phone yesterday but I was asking about Lisa..?"
 
-“It’s coming along. There’s plenty of us working on it, so don’t worry. You didn’t slow us much. Since we’re being truthful now, Will, why don’t you take me through what really happened that night so I can mark you off and move on to the next thing.”
+"Yes, I am wondering what you wanna know about her."
 
-We went over it then, the whole night. I told him about meeting her outside of her work and how we spent a couple of hours walking and talking at the park. He asked me if she had mentioned leaving town and I told him she hadn’t. I went on, telling him about our visit to the noodle place she likes and I even gave him our exact orders. He wrote down everything, asking me for specific details here and there.
+"Well, I am wondering where she is.. I have been calling and texting her and it goes to voicemail and her messages don't seem to go through."
 
-I didn’t lie until the very end. I knew that there could be witnesses at any of those places, and I wasn’t going to take the risk. I admitted that she had come to my apartment that night, but I told him that she left shortly after eleven.
+"Lisa hasn't been in this group in a long time..."
 
-I expected him to grill me then, but he didn’t. He just made a few more notes and gave me his card. I’m not dumb enough to think I’m off the hook, but it was good to get him out of there. As soon as he left I typed it up as well as I could remember what we said. Some of it was for this, but mostly I don’t want to forget the details about what I’ve told him.
+At this point, not only was I feeling confused.. I was also feeling stupid like I had made a huge mistake. Anxiety started humming through my body because I had been seeing things for the last couple of years and I now don't know if Lisa is real or just something from my mind. I didn't wanna ask what he meant and I was starting to get embarrassed so I just said...
 
-I hope it’s the healthy type of paranoia.
+"Oh.. right, I am sorry.. I haven't had much sleep lately, my schedule got changed at work and.. my bad."
 
-Oh, and don’t bother looking up Detective Shugart. It’s not really him. I didn’t even use my own name here. It’s too big of a risk with the investigation and everything else.
+"Well that's okay...but, "
 
-For the next few hours I continued my research. I read up a bit on spirit guardians like someone suggested, but it just led me down a rabbit hole that gave me very few answers. I had found a book the night before, though. I won’t mention the title here, but it’s about something called the Perditious Cluster. It’s not a well-known thing and I haven’t been able to find much about it anywhere.
+I turned and walked out of the room, to my car and straight home. I didn't wanna hear what Matt had to say but I can see his confusion was making me more confused. 
 
-What caught my eye was his description of a dark afterlife shaped as a group of thousands of different hells. He compared it to a pomegranate, saying that the skin is like the barrier between it and our world and the spaces between each aril, or seed if you are a normal person, are the borders. He even describes a few of them, and I’ve been to every one.
+When I got home I tried to call Lisa again and I couldn't get a hold of her. From what Matt said, she hadn't been in that group for a while. But she was! She helped me change my life around. I couldn't have done it without her. 
 
-All of that was super intriguing, but what convinced me to send him a message was what I read in the last chapter of the book. He met a man who visited the hells, on multiple occasions.
+Confused and embarrassed, I cried myself to sleep. I woke up from a crazy dream I was having. Lisa was there in the dream and she was telling me that her work was done and that I didn't need her anymore. In the dream I cried for her and I asked her, begged her not to leave me. She held my hand and smiled softly at me telling me I was going to be okay and that it would all turn out alright. 
 
-Well, that was enough to make me email the guy shortly before the detective showed up. I told him a little about my thing and how it works and asked him if we could talk. That evening he got back to me and offered to meet. I’m supposed to have lunch with him tomorrow.
+The next night I went back to NA, I got there a little early because I had gotten off work a little early and just went straight there. I was in the lobby outside the main meeting room and I was looking at all the announcements on the wall. I was looking at the pictures from when the group first started. 
 
-It got me thinking about the person I talked to on AOL all those years ago. I mean, I don’t think there’s any way to pull any of that up, but there could be something on my old PC. If I have time before the meeting tomorrow I’ll swing by my parents’ house and grab it. Just thinking of myself doing a deep dive on my old hard drive is laughable, but I can cross that bridge when I get to it.
+Then I saw a photo that made no sense to me. I was looking at a camping photo the group had taken from when the group first started. On the frame it said, Lake Tahoe, 1996. In the photo, smack in the middle was Lisa. She looked like how she did now. I started getting hot flashes and I had tears in my eyes. It was then that I realized I was fucking crazy. I always assumed that the things I saw were always out of my own mind. 
 
-The hell that night was one I like to call the Dalí Hell, after the old artist who painted the creepy clocks. It was one of the ones that always bothered me, because everything there is in a continuous state of semi-solidity. I can touch objects when I’m over there, but not the people or spirits or whatever they are. They can’t touch me either. That means that every step in Dalí Hell sends ripples across the ground that cause the trees and buildings and things to warm and drip into each other.
+"I told you its been a while since Lisa has been in this group.."
 
-The tormented souls that exist there make my skin crawl. They suffer in a constant, shifting existence. If they bump into one-another their masses will bleed together like the stuff in a lava lamp. I watched one woman there who turned to look at me and I guess she moved too fast, because her left eye slid over her nose and merged with the other one. I almost threw up. Her eyes were a double-yolk egg that blinked at me.
+I jumped because Matt was standing beside me seeing me looking at the photo. 
 
-My ten minute visit couldn’t end quickly enough after seeing that.
+"I... I"
 
-Not a lot happened yesterday, at least until last night. That morning I got a call from my boss. She told me that the police had come by and spoken to her and the people in HR, and afterwards they had a meeting about it. They basically decided that it might be best if I took a leave of absence until I’m in a better situation to return to work. With everything that’s going on I was happy to agree with it, even though my savings leave a lot to be desired.
+"It's okay," Matt said, "She was a really special lady to this group.. Before you left that night I was going to tell you that Lisa had passed away just about a week before you showed up for your first meeting."
 
-Maia’s sister also texted me a few times. I had met Mina before and she was always pretty nice to me. Her messages skipped all of that entirely, and I understood. She’s worried about Maia, just like me, and she doesn’t know what I know. Hell, how could I tell her?
+"Oh..."
 
-She asked me if I knew anything or if I’d heard from her. When I told her I didn’t and I hadn’t, she didn’t text for a while. Later that evening she sent me one more, a short one. It said, “Well the cops think you do.”
+"Yes, but I want to tell you that it is okay. You are not the only one that sees Lisa around this place. She comes and goes and sometimes she talks to us, sometimes she claps for us. She was one of the founders of this group and I think its her way of continuing the good work that she dedicated her life to."
 
-That left me spiraling, wondering just how bad I had fucked things up with the detective. I haven’t been able to think about that part of it—what would happen to me. My mind is too fuzzy for that, dominated by the image of her stuck over there. She doesn’t even understand what’s happened to her and every bit of it comes back to me and my carelessness. I can’t worry about going to jail when she’s going through that. A prison sentence would be like a tropical vacation by comparison.
+"But I have texts from her.."
 
-Whatever happens to me is okay as long as it brings her back to the people who love her.
+I pulled out my phone and pulled up the messages and saw that it was all one sided. It was only me talking to a number that wasn't even in service. None of the text messages said delivered.. And I was replying to nothing. It was 6 months worth of me talking to no one. That chilled me to the bone; I had seen the messages. I had spoken to her on the phone! 
 
-Speaking of guilt, I need to tell you about last night. When I flipped over I instantly knew I was in the right place. I was back in the black not-water stuff that surrounds the marble island. I could even see it there, ahead of me. It brought a rush of energy flowing into, like I had access to my next three winds, nevermind the second one. I started swimming as hard as I could, willing myself to be faster. I needed to get there quickly enough to have time to search for her.
+"It's okay. I know it seems like a lot right now..."
 
-I never made it to the stone, though. As I drew closer to it I heard what sounded like a sharp burst of wind and something struck me hard from the side. It sent me tumbling and sliding across that oily surf and when I finally skidded to a stop I was even farther away than where I started. I screamed in anguish and looked for the thing that hit me.
+I couldn't listen to anymore, I ran out of there and spent the next couple of days in a bubble in my mind. I was in a complete haze. I really felt like I was going crazy. I am surprised that I haven't turned back to drugs or alcohol. 
 
-It was on me before I even saw it.
+I ended up going to a different meeting in the next city over and I walked in and sat awkwardly messing with a string on my shirt when I looked up and saw Lisa. She was sitting across the room from me and gave me a little wave and a smile. 
 
-A cloud of darkness separated itself from the void and grabbed hold of me. We spun together like a vortex in that murky sea. I saw that its shape was vaguely human even though I couldn’t discern its features. I could see its eyes though. They were filled with hate or hunger, and they shone with a bruised violet light within that shadowy mist.
-
-Somehow I was able to squirm free of the thing and I started to flee from it. I could feel the tingling in my joints that always heralds my departure. It struck one more time before I vanished and I felt white heat on my left forearm as its claws slashed me. A moment later I was lying bleeding on my carpet as I stared up at the clock on my nightstand.
-
-It read 1:30 am.
-
-Something over there touched me last night, and I was there for twelve minutes.
-
-[**\[Part 3\]**](https://www.reddit.com/r/nosleep/comments/1xv5ick/i_go_to_hell_for_ten_minutes_every_night_part_3/)
